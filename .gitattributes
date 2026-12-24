@@ -1,0 +1,6 @@
+# Published files must stay byte-for-byte identical to the Zenodo files: no line-ending changes.
+* -text
+*.gif binary
+*.mp4 binary
+*.png binary
+*.pdf binary

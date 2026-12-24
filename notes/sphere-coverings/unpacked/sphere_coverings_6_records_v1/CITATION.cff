@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these configurations or programs, please cite this deposit as below."
+type: dataset
+title: "Improved best-known coverings of the sphere by N equal caps for 6 values of N: exact certificates and verification programs"
+version: "1.0"
+date-released: "2026-12-24"
+doi: "10.5281/zenodo.25584157"
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - name: "Sami Bouchebaba"
+abstract: >-
+  Explicit configurations of N points on the unit sphere, for N = 62, 63, 65, 67, 81
+  and 96, that were found by a computer search and are not peer-reviewed,
+  and whose covering radius is strictly smaller than the value listed in the covering table of
+  Sloane's tables of point configurations on spheres, maintained by Henry Cohn; optimality is not
+  claimed. The deposit holds the exact rational configurations, two exact verification programs
+  (Python and Ruby) and a script that re-checks every row.
+keywords:
+  - sphere covering
+  - covering radius
+  - spherical caps
+  - point configurations on spheres
+  - computer search
+  - exact arithmetic

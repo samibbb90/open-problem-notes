@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the single note that you use, with its DOI, and not this repository.
+  The notes are listed below under "references".
+title: Mathematical notes written by AI systems
+type: dataset
+authors:
+  - family-names: Bouchebaba
+    given-names: Sami
+abstract: >-
+  Short mathematical notes with their programs, data and animations. The results were found and
+  the notes were written by AI systems, mainly Anthropic's Claude, under the direction of the
+  author, who is not a mathematician. They are not peer-reviewed, and as far as we know no human
+  expert has checked them yet. The official version of every note is on Zenodo.
+license: CC-BY-4.0
+references:
+  - type: article
+    status: preprint
+    title: >-
+      Improved best-known coverings of the sphere by N equal caps for 6 values of N: exact
+      certificates and verification programs
+    authors:
+      - family-names: Bouchebaba
+        given-names: Sami
+    version: "1.0"
+    date-published: 2026-12-24
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.25584157
+    license: CC-BY-4.0
+  - type: article
+    status: preprint
+    title: The 4-move conjecture for 3-bridge knots
+    authors:
+      - family-names: Bouchebaba
+        given-names: Sami
+    version: "1.0"
+    date-published: 2026-12-24
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.25593321
+    license: CC-BY-4.0
+  - type: article
+    status: preprint
+    title: >-
+      A better lower bound and optimal schedules for the constant-distance Travelling Tournament
+      Problem
+    authors:
+      - family-names: Bouchebaba
+        given-names: Sami
+    version: "2.0"
+    date-published: 2026-12-24
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.25589629
+    license: CC-BY-4.0

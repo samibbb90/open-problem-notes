@@ -1,0 +1,28 @@
+reproduce.sh: 6 improved coverings of the sphere by N equal caps (deposit version 1.0)
+table values: certificates/table_values_2026-12-23.txt (fetched 2026-12-23T16:07:36Z)
+PASS integrity: all 31 files listed in SHA256SUMS have the recorded SHA-256
+PASS N=62 V1 exact: R* in [16.4848347680457, 16.4848347680657] deg; R* <= 16.4906597 - 1e-6 deg certified
+PASS N=62 V2 exact: R* in [16.48483476804567, 16.48483476806568] deg; R* < 16.4906597 - 1e-6 deg certified
+PASS N=62 claims: V1 and V2 enclosures agree with the stated [16.4848347680457, 16.4848347680657] deg; listed as 16.4848348 (table 16.4906597); gain 5.825e-03 deg
+PASS N=62 V2 decimal40: cov3-62.txt has the same certified enclosure; R* < 16.4906597 - 1e-6 deg certified
+PASS N=63 V1 exact: R* in [16.3619581061725, 16.3619581061925] deg; R* <= 16.3635589 - 1e-6 deg certified
+PASS N=63 V2 exact: R* in [16.36195810617248, 16.36195810619249] deg; R* < 16.3635589 - 1e-6 deg certified
+PASS N=63 claims: V1 and V2 enclosures agree with the stated [16.3619581061725, 16.3619581061925] deg; listed as 16.3619582 (table 16.3635589); gain 1.601e-03 deg
+PASS N=63 V2 decimal40: cov3-63.txt has the same certified enclosure; R* < 16.3635589 - 1e-6 deg certified
+PASS N=65 V1 exact: R* in [16.1091618722472, 16.1091618722672] deg; R* <= 16.1114062 - 1e-6 deg certified
+PASS N=65 V2 exact: R* in [16.10916187224716, 16.10916187226717] deg; R* < 16.1114062 - 1e-6 deg certified
+PASS N=65 claims: V1 and V2 enclosures agree with the stated [16.1091618722472, 16.1091618722672] deg; listed as 16.1091619 (table 16.1114062); gain 2.244e-03 deg
+PASS N=65 V2 decimal40: cov3-65.txt has the same certified enclosure; R* < 16.1114062 - 1e-6 deg certified
+PASS N=67 V1 exact: R* in [15.8547004900371, 15.8547004900571] deg; R* <= 15.8581808 - 1e-6 deg certified
+PASS N=67 V2 exact: R* in [15.85470049003707, 15.85470049005708] deg; R* < 15.8581808 - 1e-6 deg certified
+PASS N=67 claims: V1 and V2 enclosures agree with the stated [15.8547004900371, 15.8547004900571] deg; listed as 15.8547005 (table 15.8581808); gain 3.480e-03 deg
+PASS N=67 V2 decimal40: cov3-67.txt has the same certified enclosure; R* < 15.8581808 - 1e-6 deg certified
+PASS N=81 V1 exact: R* in [14.3647922714309, 14.3647922714509] deg; R* <= 14.3685811 - 1e-6 deg certified
+PASS N=81 V2 exact: R* in [14.36479227143088, 14.36479227145089] deg; R* < 14.3685811 - 1e-6 deg certified
+PASS N=81 claims: V1 and V2 enclosures agree with the stated [14.3647922714309, 14.3647922714509] deg; listed as 14.3647923 (table 14.3685811); gain 3.789e-03 deg
+PASS N=81 V2 decimal40: cov3-81.txt has the same certified enclosure; R* < 14.3685811 - 1e-6 deg certified
+PASS N=96 V1 exact: R* in [13.2090759994230, 13.2090759994430] deg; R* <= 13.2112887 - 1e-6 deg certified
+PASS N=96 V2 exact: R* in [13.20907599942301, 13.20907599944301] deg; R* < 13.2112887 - 1e-6 deg certified
+PASS N=96 claims: V1 and V2 enclosures agree with the stated [13.2090759994230, 13.2090759994430] deg; listed as 13.2090760 (table 13.2112887); gain 2.213e-03 deg
+PASS N=96 V2 decimal40: cov3-96.txt has the same certified enclosure; R* < 13.2112887 - 1e-6 deg certified
+ALL PASS (25 of 25 checks)

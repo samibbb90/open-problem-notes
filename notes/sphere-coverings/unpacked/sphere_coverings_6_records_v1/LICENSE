@@ -1,0 +1,19 @@
+Text and data: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Sami Bouchebaba
+
+The text and data in this deposit (README.md, NOTE.md, expected_output.txt, CITATION.cff and
+every file under certificates/) are licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+You may copy, redistribute, adapt and build upon this material for any purpose, including
+commercially, provided that you give appropriate credit, provide a link to the licence, and
+indicate if changes were made. The full legal code is at
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+The programs (reproduce.sh and every file under verify/) are licensed separately under the
+MIT licence: see LICENSE-CODE.
+
+The table values in certificates/table_values_2026-12-23.txt are quoted, for comparison, from
+Sloane's tables of point configurations on spheres, maintained by Henry Cohn at
+https://cohn.mit.edu/sloane/ ; credit for them belongs to that source.

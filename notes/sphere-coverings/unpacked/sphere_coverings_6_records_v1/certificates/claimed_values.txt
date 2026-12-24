@@ -1,0 +1,11 @@
+# Values stated in README.md and NOTE.md (Table 1) for the 6 rows.
+# reproduce.sh compares them with what V1 and V2 print.
+# Format: N | certified enclosure of the new covering radius R* (degrees) | the new value as the table would
+#   list it (R* rounded up to 7 decimals) | gain = table value minus the upper end of the enclosure (degrees,
+#   rounded to 4 significant digits, not necessarily down)
+62 | [16.4848347680457, 16.4848347680657] | 16.4848348 | 5.825e-03
+63 | [16.3619581061725, 16.3619581061925] | 16.3619582 | 1.601e-03
+65 | [16.1091618722472, 16.1091618722672] | 16.1091619 | 2.244e-03
+67 | [15.8547004900371, 15.8547004900571] | 15.8547005 | 3.480e-03
+81 | [14.3647922714309, 14.3647922714509] | 14.3647923 | 3.789e-03
+96 | [13.2090759994230, 13.2090759994430] | 13.2090760 | 2.213e-03

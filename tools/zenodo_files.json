@@ -1,0 +1,123 @@
+{
+ "about": "Files of the Zenodo records in notes/*/zenodo/, with the sizes and MD5 checksums given by Zenodo. Made by tools/check_against_zenodo.py --add; please do not edit by hand.",
+ "notes": {
+  "four-move-3-bridge-knots": {
+   "record": 25593321,
+   "doi": "10.5281/zenodo.25593321",
+   "title": "The 4-move conjecture for 3-bridge knots",
+   "version": "1.0",
+   "date": "2026-12-24",
+   "license": "cc-by-4.0",
+   "files": {
+    "README.txt": {
+     "size": 1818,
+     "md5": "e82f4ac34b6d81b90895d87fbbbb8f2a"
+    },
+    "certificate.txt": {
+     "size": 4975,
+     "md5": "db527903c165befdc07b6008e3502435"
+    },
+    "check_bracket.py": {
+     "size": 10011,
+     "md5": "b9e6fabfc49c90529813fe5a2f005195"
+    },
+    "check_graphs.py": {
+     "size": 13494,
+     "md5": "71d52ce0c12a75e1fb82c091fc300c5c"
+    },
+    "four_move_conjecture_3_bridge_knots.pdf": {
+     "size": 697189,
+     "md5": "1c351281dec5f5c90686fcfc67c6faaf"
+    },
+    "graphs.txt": {
+     "size": 72420,
+     "md5": "db2db57b640fab6ae5ed266182e53bac"
+    },
+    "verify.py": {
+     "size": 16336,
+     "md5": "9e8ecf304b513ca0c06aec72ad4b02fe"
+    }
+   }
+  },
+  "sphere-coverings": {
+   "record": 25584157,
+   "doi": "10.5281/zenodo.25584157",
+   "title": "Improved best-known coverings of the sphere by N equal caps for 6 values of N: exact certificates and verification programs",
+   "version": "1.0",
+   "date": "2026-12-24",
+   "license": "cc-by-4.0",
+   "files": {
+    "NOTE.md": {
+     "size": 19630,
+     "md5": "b0841cb3acdcb8367bb30359701ff0eb"
+    },
+    "README.md": {
+     "size": 17881,
+     "md5": "a9c945b7394da69919fd940a17f5601d"
+    },
+    "sphere_coverings_6_records_v1.zip": {
+     "size": 110283,
+     "md5": "1c173f844b840f10bced7ca18b105d9f"
+    }
+   }
+  },
+  "sports-schedules": {
+   "record": 25589629,
+   "doi": "10.5281/zenodo.25589629",
+   "title": "A better lower bound and optimal schedules for the constant-distance Travelling Tournament Problem",
+   "version": "2.0",
+   "date": "2026-12-24",
+   "license": "cc-by-4.0",
+   "files": {
+    "CON18.xml": {
+     "size": 17159,
+     "md5": "0361e6aed98e17b1e704d133ad72c99c"
+    },
+    "CON24.xml": {
+     "size": 30785,
+     "md5": "24ca736929bcca78cec8ba454f9c676a"
+    },
+    "CON26_Mirrored.xml": {
+     "size": 36241,
+     "md5": "7a3fe60b7c64f6dd04b89c42500f2e14"
+    },
+    "CON30.xml": {
+     "size": 48445,
+     "md5": "64b92c940af9086a738c8e5091bb1ffd"
+    },
+    "CON32_Mirrored.xml": {
+     "size": 55285,
+     "md5": "af9a7a5d5b029fe127c8fa128318fbfc"
+    },
+    "CON36.xml": {
+     "size": 70175,
+     "md5": "9fd921130354f8365b5fd1fbc8180a93"
+    },
+    "CON38_Mirrored.xml": {
+     "size": 78319,
+     "md5": "284699bb3cfbfb9adcbf9b60a5eb08d7"
+    },
+    "certificates.txt": {
+     "size": 1066,
+     "md5": "eb232cc69093d1639241a22b3304c285"
+    },
+    "check_schedules.py": {
+     "size": 3082,
+     "md5": "a48f1f6e440fbbae3f90bc779bedac4c"
+    },
+    "constant_distance_ttp.pdf": {
+     "size": 504010,
+     "md5": "7940328e0d73a71853f1a7eaacdd2a81"
+    },
+    "lower_bounds.py": {
+     "size": 11637,
+     "md5": "c0a20d9ab0ff25b68fdb59f194a56823"
+    },
+    "second_check.py": {
+     "size": 11381,
+     "md5": "29457feab1722f3087afbedebffa7307"
+    }
+   }
+  }
+ }
+}

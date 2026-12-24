@@ -1,0 +1,16 @@
+# Table values used by reproduce.sh: the 6 rows of the covering table that this deposit compares with.
+# Source: the covering table ("Coverings by N spherical caps in 3 dimensions") of Sloane’s tables of point
+#   configurations on spheres, maintained by Henry Cohn at https://cohn.mit.edu/sloane/
+# Fetched 2026-12-23T16:07:36Z: HTTP 200 after 1 redirect, 122636 bytes, WordPress modified_gmt 2026-12-22T04:26:23,
+#   SHA-256 of the page 87c5a0f1b2149f5fad147a4c92c062fb6ec6de706390f373f4fc2cf74be5325d.
+# Of the 127 covering rows (N = 4 to 130), three had changed since the 2026-11-26 fetch: N = 63, 64 and 104.
+# The table lists covering radii in degrees, rounded up to 7 decimals ("covering radii are rounded up").
+# An empty third column means no credit: the page attributes such rows to the original 1994 calculations
+#   of R. H. Hardin, N. J. A. Sloane and W. D. Smith.
+# Format (lines copied unchanged from the parsed page): N | covering radius listed in the table | reference column
+62 | 16.4906597° | 
+63 | 16.3635589° | VerifyHash, 2026
+65 | 16.1114062° | 
+67 | 15.8581808° | 
+81 | 14.3685811° | Henry Cohn, 2026
+96 | 13.2112887° | 
