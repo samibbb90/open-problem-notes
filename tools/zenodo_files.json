@@ -1,6 +1,108 @@
 {
  "about": "Files of the Zenodo records in notes/*/zenodo/, with the sizes and MD5 checksums given by Zenodo. Made by tools/check_against_zenodo.py --add; please do not edit by hand.",
  "notes": {
+  "angular-spread": {
+   "record": 25610877,
+   "doi": "10.5281/zenodo.25610877",
+   "title": "The angular spread of a convex polytope can exceed π: counterexamples to a conjecture of Gromov",
+   "version": "1.0",
+   "date": "2026-12-24",
+   "license": "cc-by-4.0",
+   "files": {
+    "README.txt": {
+     "size": 3852,
+     "md5": "64308bebb6eed8fab16cb373bb869852"
+    },
+    "angular_spread_of_polytopes.pdf": {
+     "size": 550420,
+     "md5": "8153bcf806d018a1e56fa7d125c80910"
+    },
+    "check_flat.py": {
+     "size": 2777,
+     "md5": "2a7e73c14583f037578a16dcf7b8fc9d"
+    },
+    "check_flat2.py": {
+     "size": 3277,
+     "md5": "ed45535082a8a5258be1a1f141c1c676"
+    },
+    "check_polytope.py": {
+     "size": 10698,
+     "md5": "a75bb8407bb2fd04c681f4fb9711d182"
+    },
+    "check_table.py": {
+     "size": 7743,
+     "md5": "bf8c542a73cd232d1d29f1185497e935"
+    },
+    "flat_vectors.txt": {
+     "size": 131667,
+     "md5": "677f9b81b63d322020ae2968195badda"
+    }
+   }
+  },
+  "billiards-constant-width": {
+   "record": 25591494,
+   "doi": "10.5281/zenodo.25591494",
+   "title": "Shortest billiard trajectories in bodies of constant width",
+   "version": "1.0",
+   "date": "2026-12-24",
+   "license": "cc-by-4.0",
+   "files": {
+    "shortest_billiard_trajectories.pdf": {
+     "size": 401239,
+     "md5": "6fd538e5f5ea71e0ec0b11def6070e61"
+    }
+   }
+  },
+  "claw-free-treewidth-7": {
+   "record": 25611706,
+   "doi": "10.5281/zenodo.25611706",
+   "title": "The Matthews–Sumner conjecture for graphs of treewidth at most seven",
+   "version": "1.0",
+   "date": "2026-12-24",
+   "license": "cc-by-4.0",
+   "files": {
+    "README.txt": {
+     "size": 4200,
+     "md5": "ec833b580910c9d09a851b60bcb3a0f2"
+    },
+    "check_columns.cpp": {
+     "size": 27696,
+     "md5": "84409ad608547339a9b548ee3d130506"
+    },
+    "check_groups.cpp": {
+     "size": 29529,
+     "md5": "919fdc54dacab183028362d8573ecc9f"
+    },
+    "check_log.txt": {
+     "size": 8621,
+     "md5": "1ae3fea8fc64900ad72d64f0d637e674"
+    },
+    "check_small.py": {
+     "size": 14032,
+     "md5": "e1cfb52b27d280ea09342fe48fd2344e"
+    },
+    "extra_tests.py": {
+     "size": 13727,
+     "md5": "9c30c4ae82d203fa6517df777fc341ab"
+    },
+    "matthews_sumner_treewidth_7.pdf": {
+     "size": 1116217,
+     "md5": "850f275398ba2afea4cc4ec030216b0d"
+    },
+    "pieces_w4.txt": {
+     "size": 177,
+     "md5": "3994a25dfd0aa15f95ab7f2cd17b2652"
+    },
+    "pieces_w5.txt": {
+     "size": 2085,
+     "md5": "b9a3752f58b1bf01d3bba7f818ddf90b"
+    },
+    "pieces_w6_short.txt": {
+     "size": 464009,
+     "md5": "2d830d2015c63bb57c2f35db6b2eb146"
+    }
+   }
+  },
   "four-move-3-bridge-knots": {
    "record": 25593321,
    "doi": "10.5281/zenodo.25593321",
@@ -36,6 +138,78 @@
     "verify.py": {
      "size": 16336,
      "md5": "9e8ecf304b513ca0c06aec72ad4b02fe"
+    }
+   }
+  },
+  "isospectral-drums": {
+   "record": 25591480,
+   "doi": "10.5281/zenodo.25591480",
+   "title": "Isospectral drums with four-sided tiles",
+   "version": "1.0",
+   "date": "2026-12-24",
+   "license": "cc-by-4.0",
+   "files": {
+    "README.txt": {
+     "size": 2317,
+     "md5": "72b1e6f591a2fe44487af9a45507e23a"
+    },
+    "certificate.txt": {
+     "size": 9672,
+     "md5": "11bf9fe06cbbc254dfdd1348772dc767"
+    },
+    "check_drums.py": {
+     "size": 9448,
+     "md5": "159776cd1b09043ff4a893dae6e3d508"
+    },
+    "check_drums_2.py": {
+     "size": 11089,
+     "md5": "cc594ef61281630435aa7f417dcebd22"
+    },
+    "check_patterns.py": {
+     "size": 16782,
+     "md5": "9978805ff7dd0db111bb887b367853e7"
+    },
+    "check_patterns_2.cpp": {
+     "size": 16461,
+     "md5": "655005e72119517d18e3136800406cdf"
+    },
+    "isospectral_drums.pdf": {
+     "size": 684902,
+     "md5": "3b73b669bd0d896f1c04053e2bd7cba5"
+    }
+   }
+  },
+  "orthogonal-chains": {
+   "record": 25614429,
+   "doi": "10.5281/zenodo.25614429",
+   "title": "The Shearer–Kleitman conjecture on orthogonal chain decompositions holds for all sufficiently large n",
+   "version": "2.0",
+   "date": "2026-12-24",
+   "license": "cc-by-4.0",
+   "files": {
+    "README.txt": {
+     "size": 2897,
+     "md5": "ea893d08eccd727166a875d92f63eb98"
+    },
+    "check_families.py": {
+     "size": 3129,
+     "md5": "b8e768ea79a4fca4665a9f374fbd67c3"
+    },
+    "family_14.bin": {
+     "size": 524296,
+     "md5": "25acbccbe40aa6ad3d0bd9283f66690d"
+    },
+    "family_15.bin": {
+     "size": 1048584,
+     "md5": "ef6adb1859e5a91256348a8f735ad4ce"
+    },
+    "shearer_kleitman_large_n.pdf": {
+     "size": 965406,
+     "md5": "45d06da7bd7544db5e4c29333a8fa1ce"
+    },
+    "test_lemmas.py": {
+     "size": 13153,
+     "md5": "f1b5d1e97263c24744e60ba73f5c6548"
     }
    }
   },
@@ -116,6 +290,40 @@
     "second_check.py": {
      "size": 11381,
      "md5": "29457feab1722f3087afbedebffa7307"
+    }
+   }
+  },
+  "torelli-group": {
+   "record": 25612273,
+   "doi": "10.5281/zenodo.25612273",
+   "title": "The minimal number of generators of the Torelli group",
+   "version": "2.0",
+   "date": "2026-12-24",
+   "license": "cc-by-4.0",
+   "files": {
+    "README.txt": {
+     "size": 4350,
+     "md5": "fc373ce238474e4d6d2aa7bbab02e6a6"
+    },
+    "Torelli.lean": {
+     "size": 202468,
+     "md5": "c123a8218a61009ae723dec4d3eb3b6d"
+    },
+    "check_second.py": {
+     "size": 21949,
+     "md5": "77cb0d0cdf188b2b326dfd5ae56970de"
+    },
+    "check_torelli.py": {
+     "size": 23186,
+     "md5": "5a4399b5c2187c619fb3bea4889bd6f9"
+    },
+    "closure_h3.txt": {
+     "size": 13935,
+     "md5": "bfc331cf9446fb7b8949d639c27738ac"
+    },
+    "torelli_minimal_generators.pdf": {
+     "size": 738102,
+     "md5": "2440b1acc99f107c983349253cb097af"
     }
    }
   }

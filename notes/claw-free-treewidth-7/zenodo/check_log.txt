@@ -1,0 +1,158 @@
+Complete runs of the programs for the note "The Matthews-Sumner conjecture for graphs of treewidth at most seven"
+
+24 December 2026, Apple M1 Max, macOS, Apple clang version 21.0.0 (clang-2100.4.1.1) (c++ -O3 -std=c++17), Python 3.9.  Every line that begins with a dollar
+sign is a command; its complete output follows.  SHA-256 digests of the files:
+
+986a626a5701622843e5e21047b936717b018e3022929ab64e8d55243c8fcb6a  pieces_w4.txt
+1f18632d366d2e2cb14d74ec1a60afdf7fe7f4a3ad876dfd8a1a7469d1ac58b4  pieces_w5.txt
+a0941de082c302ac7c5e92c112261272c9dacf085fb23ca4898dbb5ff41ebaf6  pieces_w6_short.txt
+5e3acb121f5f1b1dc80dcb7440ee459c27200467a3047cedfc7838d1b5d50994  check_small.py
+db445cfbfdcc4546982f2d2994ff47f306412e22401dcc54135c7e96f0515424  check_columns.cpp
+a849acef479e78648c19b47124a5bfe9bbbd406a965e5fef5a7bab860c4762d3  check_groups.cpp
+c44a4d5f19860a4ae019c78cabf6cf80563028bd546bd43cbed16a12398b6753  extra_tests.py
+
+CPU time on one core and memory:
+
+    python3 check_small.py                        2 seconds   0.02 GB
+    ./check_columns pieces_w4.txt 4             below 1 second
+    ./check_columns pieces_w5.txt 5             below 1 second
+    ./check_columns pieces_w6_short.txt 6        71 seconds   0.71 GB
+    ./check_groups pieces_w4.txt 4              below 1 second
+    ./check_groups pieces_w5.txt 5              below 1 second
+    ./check_groups pieces_w6_short.txt 6        124 seconds   0.36 GB
+    python3 extra_tests.py                        6 seconds   0.01 GB
+
+$ python3 check_small.py
+W = 4
+pieces with 4 ports                                    4
+pieces with 5 ports                                    0
+words of all pieces                                   94
+claims of all pieces                                   8
+joins                                                729
+  excluded                                           112
+closings with K2                                      96
+  excluded                                            32
+W = 5
+pieces with 4 ports                                    4
+pieces with 5 ports                                   25
+words of all pieces                                 2394
+claims of all pieces                                  90
+joins                                             209277
+  excluded                                         12180
+closings with K2                                      96
+  excluded                                            32
+PASS
+$ ./check_columns pieces_w4.txt 4
+W = 4
+pieces with 4 ports                                    4
+pieces with 5 ports                                    0
+pieces with 6 ports                                    0
+largest number of vertices                            10
+words of all pieces                                   94
+claims of all pieces                                   8
+joins of pieces with                                 number       excluded
+  3 and 3 ports, 1 joined, 4 left                   9              0
+  4 and 4 ports, 2 joined, 4 left                 720            112
+joins                                                729
+  excluded                                           112
+closings with K2                                      96
+  excluded                                            32
+failures                                               0
+PASS
+$ ./check_columns pieces_w5.txt 5
+W = 5
+pieces with 4 ports                                    4
+pieces with 5 ports                                   25
+pieces with 6 ports                                    0
+largest number of vertices                            17
+words of all pieces                                 2394
+claims of all pieces                                  90
+joins of pieces with                                 number       excluded
+  3 and 3 ports, 1 joined, 4 left                   9              0
+  3 and 4 ports, 1 joined, 5 left                  48              0
+  3 and 5 ports, 2 joined, 4 left                1500            306
+  4 and 4 ports, 2 joined, 4 left                 720            112
+  4 and 5 ports, 2 joined, 5 left               12000            424
+  5 and 5 ports, 3 joined, 4 left              195000          11338
+joins                                             209277
+  excluded                                         12180
+closings with K2                                      96
+  excluded                                            32
+failures                                               0
+PASS
+$ ./check_columns pieces_w6_short.txt 6
+W = 6
+pieces with 4 ports                                    4
+pieces with 5 ports                                   27
+pieces with 6 ports                                 3697
+largest number of vertices                            30
+words of all pieces                              1488278
+claims of all pieces                               10942
+joins of pieces with                                 number       excluded
+  3 and 3 ports, 1 joined, 4 left                   9              0
+  3 and 4 ports, 1 joined, 5 left                  48              0
+  3 and 5 ports, 1 joined, 6 left                 405              0
+  3 and 5 ports, 2 joined, 4 left                1620            306
+  3 and 6 ports, 2 joined, 5 left              332730          29796
+  4 and 4 ports, 1 joined, 6 left                 160              0
+  4 and 4 ports, 2 joined, 4 left                 720            112
+  4 and 5 ports, 2 joined, 5 left               12960            424
+  4 and 6 ports, 2 joined, 6 left             2661840          23912
+  4 and 6 ports, 3 joined, 4 left             7098240         304664
+  5 and 5 ports, 2 joined, 6 left               75600            526
+  5 and 5 ports, 3 joined, 4 left              226800          11938
+  5 and 6 ports, 3 joined, 5 left           119782800         760842
+  6 and 6 ports, 4 joined, 4 left         36913066200      185982350
+joins                                        37043260132
+  excluded                                     187114870
+closings with K2                                      96
+  excluded                                            32
+failures                                               0
+PASS
+$ ./check_groups pieces_w4.txt 4
+W = 4
+pieces with 4 ports                                    4
+pieces with 5 ports                                    0
+pieces with 6 ports                                    0
+largest number of vertices                            10
+words of all pieces                                   94
+claims of all pieces                                   8
+joins                                                729
+  excluded                                           112
+closings with K2                                      96
+  excluded                                            32
+failures                                               0
+PASS
+$ ./check_groups pieces_w5.txt 5
+W = 5
+pieces with 4 ports                                    4
+pieces with 5 ports                                   25
+pieces with 6 ports                                    0
+largest number of vertices                            17
+words of all pieces                                 2394
+claims of all pieces                                  90
+joins                                             209277
+  excluded                                         12180
+closings with K2                                      96
+  excluded                                            32
+failures                                               0
+PASS
+$ ./check_groups pieces_w6_short.txt 6
+W = 6
+pieces with 4 ports                                    4
+pieces with 5 ports                                   27
+pieces with 6 ports                                 3697
+largest number of vertices                            30
+words of all pieces                              1488278
+claims of all pieces                               10942
+joins                                        37043260132
+  excluded                                     187114870
+closings with K2                                      96
+  excluded                                            32
+failures                                               0
+PASS
+$ python3 extra_tests.py
+5001 solid multigraphs: expansions: 6413, vertices of degree at least 6: 2668, without a solid splitting off: 86
+G_15: 102 vertices, width of the path decomposition 7, claw-free, 4-connected, closure after 6 steps, v has 13 neighbours
+G_18: 129 vertices, width of the path decomposition 7, claw-free, 4-connected, closure after 15 steps, v has 28 neighbours
+PASS

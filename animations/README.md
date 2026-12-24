@@ -15,6 +15,12 @@ The three arguments are the folder of the note, the name of the scene, and the t
 | [sphere-coverings](../notes/sphere-coverings/) | `SphereCovering` | 4.4 |
 | [four-move-3-bridge-knots](../notes/four-move-3-bridge-knots/) | `FourMove` | 2 |
 | [sports-schedules](../notes/sports-schedules/) | `Tournament` | 23 |
+| [angular-spread](../notes/angular-spread/) | `BentCube` | 13.2 |
+| [billiards-constant-width](../notes/billiards-constant-width/) | `ConstantWidth` | 18 |
+| [claw-free-treewidth-7](../notes/claw-free-treewidth-7/) | `ClawFree` | 15.3 |
+| [isospectral-drums](../notes/isospectral-drums/) | `SameTones` | 12.4 |
+| [orthogonal-chains](../notes/orthogonal-chains/) | `OrthogonalChains` | 8.2 |
+| [torelli-group](../notes/torelli-group/) | `BasicMove` | 7.2 |
 
 The result is `animation.mp4`, `animation.gif` and `still.png` in the folder `media/` of the note. The working files go to `media_build/`, which git ignores and which you can delete.
 
