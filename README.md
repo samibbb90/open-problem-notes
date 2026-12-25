@@ -1,17 +1,19 @@
-# Open problems, AI answers
+# AI-Generated Results on Open Problems in Mathematics
 
-**AI systems took on questions that mathematicians had left open. Can you find a mistake?**
+*Research notes with proofs, programs and data, made available for expert review*
 
-Each answer here is a short mathematical note. AI systems, mainly Anthropic's Claude, found the results and wrote the notes, the programs and the pictures; Sami Bouchebaba, who is not a mathematician, chose the goals, directed the work and decided what to publish. **As far as we know, no human expert has checked any of these notes yet**, so please take every result as a claim that comes with what you need to check it: the published note, its programs, and an explanation in plain English.
+This repository presents research notes on open problems in geometry, topology, graph theory, combinatorics and related fields. The results, proofs, programs and illustrations were produced by AI systems, principally Anthropic's Claude. Sami Bouchebaba, who is not a mathematician, selected the research goals, directed the work and decided what to publish.
+
+**To our knowledge, none of these notes has been verified by a human expert, and none has been peer-reviewed.** Each result should therefore be read as a claim. It is accompanied by the material needed to assess it: the published note, any programs and data used to check it, and an explanation in plain English.
 
 [![A sphere with equal round blue caps around 62 points. The coral spots between the caps are not covered yet. The cap radius is 13.51 degrees.](notes/sphere-coverings/media/still.png)](notes/sphere-coverings/)
 
 *What you see:* equal caps around 62 points on a sphere, still too small to cover it. In the [animation](notes/sphere-coverings/) they grow until no coral spot is left, and at that moment they are slightly smaller than the best caps that were listed before. The picture is drawn from the published points. It illustrates the result and does not prove it.
 
 <!-- videos: begin -->
-## Watch: five short videos
+## Video summaries
 
-They explain five of the notes in plain English, without formulas, in about a minute and a half each. Click a picture to play the video with sound.
+Five short films introduce five of the notes in plain English, without formulas, in about a minute and a half each. Select a picture to play the video with sound.
 
 <table>
 <tr>
