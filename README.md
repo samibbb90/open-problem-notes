@@ -6,6 +6,30 @@ This repository collects short mathematical notes. AI systems, mainly Anthropic'
 
 *What you see:* equal caps around 62 points on a sphere, still too small to cover it. In the [animation](notes/sphere-coverings/) they grow until no coral spot is left, and at that moment they are slightly smaller than the best caps that were listed before. The picture is drawn from the published points. It illustrates the result and does not prove it.
 
+<!-- videos: begin -->
+## Watch: five short videos
+
+They explain five of the notes in plain English, without formulas, in about a minute and a half each. Click a picture to play the video with sound.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="notes/sports-schedules/media/video.mp4"><img src="notes/sports-schedules/media/video_poster.png" width="100%" alt="Video. A map with 18 cities joined by gold lines beside 18 columns of bricks; two red bricks stand above the line marked 23."></a><br><b><a href="notes/sports-schedules/media/video.mp4">The season with the fewest trips</a></b> (1:37)<br>18 teams all visit each other. How few trips can the whole league manage? <a href="notes/sports-schedules/">The&nbsp;note</a></td>
+<td width="50%" valign="top"><a href="notes/sphere-coverings/media/video.mp4"><img src="notes/sphere-coverings/media/video_poster.png" width="100%" alt="Video. A small planet with white fire station pins; blue circles around the stations leave some ground red, and a gold pin marks a house."></a><br><b><a href="notes/sphere-coverings/media/video.mp4">Fire stations on a planet</a></b> (1:29)<br>Where should 62 fire stations stand, so that no house is too far away? <a href="notes/sphere-coverings/">The&nbsp;note</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="notes/four-move-3-bridge-knots/media/video.mp4"><img src="notes/four-move-3-bridge-knots/media/video_poster.png" width="100%" alt="Video. A knotted loop of string, with scissors at the two gold strands on its top; beside it a plain ring, with the words: after one trick."></a><br><b><a href="notes/four-move-3-bridge-knots/media/video.mp4">Can every knot be undone?</a></b> (1:20)<br>Cut, twist, glue: one trick that may undo every knot. <a href="notes/four-move-3-bridge-knots/">The&nbsp;note</a></td>
+<td width="50%" valign="top"><a href="notes/billiards-constant-width/media/video.mp4"><img src="notes/billiards-constant-width/media/video_poster.png" width="100%" alt="Video. A rounded triangle and a rounded solid, each with a closed gold billiard path and a white ball."></a><br><b><a href="notes/billiards-constant-width/media/video.mp4">The shortest billiard path</a></b> (1:25)<br>On a strange table, is there anything shorter than straight across and back? <a href="notes/billiards-constant-width/">The&nbsp;note</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="notes/angular-spread/media/video.mp4"><img src="notes/angular-spread/media/video_poster.png" width="100%" alt="Video. A cube with an arrow on its left side, and a round blue web of lines, with the words: a shadow from dimension 6."></a><br><b><a href="notes/angular-spread/media/video.mp4">Can any shape beat the cube?</a></b> (1:39)<br>An arrow walks over a cube. Can another shape force it to turn even more? <a href="notes/angular-spread/">The&nbsp;note</a></td>
+<td width="50%"></td>
+</tr>
+</table>
+
+The films illustrate the claims and do not prove them. The voice is AI-generated. The spoken words, and what is simplified, are in [videos/README.md](videos/README.md).
+
+<!-- videos: end -->
+
 ## The notes
 
 The sentences say what each note claims. More notes are published on Zenodo; their pages are being added here step by step.

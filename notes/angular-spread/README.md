@@ -8,6 +8,8 @@ This page explains the note [*The angular spread of a convex polytope can exceed
 
 **What you see:** an arrow that always stands upright walks over a cube to the opposite side. It turns at every edge, and the bar adds up these angles: 180°. Then every face is bent into a low pyramid, and the arrow walks back. The two big turns (blue) are smaller now, but a zigzag around the tip adds small ones (gold). **In 3D this is not enough:** 173.30°. By symmetry, the other pairs of sides give the same number. The dimensions 4 to 6 cannot be drawn; the film only shows their computed totals, as bars cut at the left. It illustrates the result and does not prove it. (Click it for the video.)
 
+**Video with sound (1:39), in plain English:** [Can any shape beat the cube?](media/video.mp4) · [the words](../../videos/README.md#can-any-shape-beat-the-cube)
+
 ## The question
 
 Take a body with flat faces and without dents, such as a cube, and walk on it from one face to another, across edges but never over a corner. At every edge your upright direction turns by some angle. The smallest possible sum of these angles is the *distance* of the two faces. Opposite sides of a cube have the distance 90° + 90° = 180°, or π in radians.

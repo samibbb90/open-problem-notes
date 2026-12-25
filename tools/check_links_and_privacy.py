@@ -9,7 +9,8 @@
    PDF files (the pages of a PDF file are not read): folders of a personal computer, e-mail
    addresses, keys and tokens.  FILE is your own list, one word or phrase per line; # starts a
    comment line, and * at the end of a word stands for any ending.  Words with less than five
-   letters are only searched in text, because they occur by chance in the data of a picture.
+   letters are only searched in text, because they occur by chance in the data of a picture; the
+   same is true for e-mail addresses with only one or two letters before the @ or after it.
    Keep this list outside the repository.
 2. Links and pictures in all Markdown files: a relative link must lead to an existing file, written
    with the same capital letters, and to an existing heading; a picture must have a description.
@@ -49,6 +50,7 @@ PRIVATE = [
      r"|(?i:api_?key|secret|token|password)\w*[\"']?\s*[:=]\s*[\"'][^\"'\s]{12,}[\"']"),
 ]
 HARMLESS = re.compile(r"noreply|no-reply|^git@", re.I)
+BY_CHANCE = re.compile(r"[^@]{1,2}@|[^@]+@[^.]{1,2}\.\w+$")     # such short "addresses" occur by chance in the data of a video
 
 # The parts of the README.md of a note, in this order.
 PARTS = [
@@ -159,7 +161,7 @@ def search_private(name, data, patterns, lines=True):
         for label, pattern, short in patterns:
             for match in pattern.finditer(text) if sure or not short else ():
                 found = match.group().strip()
-                if HARMLESS.search(found) or (label, found) in seen:
+                if HARMLESS.search(found) or (label, found) in seen or (not sure and label == "e-mail address" and BY_CHANCE.match(found)):
                     continue
                 seen.add((label, found))
                 line = text.count("\n", 0, match.start()) + 1 if lines and number == 0 else None

@@ -8,6 +8,8 @@ This page explains the note [*Shortest billiard trajectories in bodies of consta
 
 **What you see:** three closed billiard paths, each laid out as a bar; the white line marks 2 widths. Small white lines and discs show the wall at each bounce. The flat shape is also a slice of the solid, and the path with four bounces does not lie in one plane. Simplified: these are three computed examples, not from the note, and more than three dimensions cannot be drawn. The film illustrates the result; it does not prove it. (Click it for the video.)
 
+**Video with sound (1:25), in plain English:** [The shortest billiard path](media/video.mp4) · [the words](../../videos/README.md#the-shortest-billiard-path)
+
 ## The question
 
 A billiard ball leaves the edge of the table at the same angle at which it came. If it returns to its starting point in the starting direction, it repeats the same way for ever: a closed path. **How short can a closed path be?**

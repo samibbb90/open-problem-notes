@@ -10,6 +10,8 @@ This page explains the note [*The 4-move conjecture for 3-bridge knots*](zenodo/
 
 **What you see:** the knot 8₅, which needs three bridges (the gold arcs). Where the string has a gap, it passes behind. Bending alone never turns this knot into a circle, but after one 4-move on its left column bending is enough. This is an easy example, chosen by us: other knots can need several 4-moves, with bending in between. The film illustrates the result; it does not prove it. (Click it for the video.)
 
+**Video with sound (1:20), in plain English:** [Can every knot be undone?](media/video.mp4) · [the words](../../videos/README.md#can-every-knot-be-undone)
+
 ## The question
 
 A knot, for mathematicians, is a closed loop of string. If it is really knotted, no bending and stretching turns it into a plain circle, the *unknot*. Now allow one more kind of step, the **4-move**: take two pieces of the string that run side by side, cut both, turn the two ends on one side of the cut together by four half turns, in either direction, and glue the ends together again. In short: cut, turn, glue. Between these steps you may bend and stretch the string as you like, but it must not pass through itself.
