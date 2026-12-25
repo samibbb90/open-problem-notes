@@ -1,6 +1,6 @@
 # Open Problems in Mathematics
 
-*An independent project in AI-generated mathematical research, made available for expert review*
+*An experiment in AI-driven mathematical research, open to expert review*
 
 **26 research notes · 6 entries in an external record table · 9 illustrated explanations · 5 short films**
 
