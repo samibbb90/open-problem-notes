@@ -8,7 +8,9 @@ This page explains the note [*Shortest billiard trajectories in bodies of consta
 
 **What you see:** three closed billiard paths, each laid out as a bar; the white line marks 2 widths. Small white lines and discs show the wall at each bounce. The flat shape is also a slice of the solid, and the path with four bounces does not lie in one plane. Simplified: these are three computed examples, not from the note, and more than three dimensions cannot be drawn. The film illustrates the result; it does not prove it. (Click it for the video.)
 
-**Video with sound (1:25), in plain English:** [The shortest billiard path](media/video.mp4) · [the words](../../videos/README.md#the-shortest-billiard-path)
+**Video with sound (1:25), in plain English:** The shortest billiard path · [the words](../../videos/README.md#the-shortest-billiard-path)
+
+https://github.com/user-attachments/assets/bbf37414-f4de-4388-9f56-580ae2505ca9
 
 ## The question
 

@@ -13,19 +13,19 @@ This repository presents research notes on open problems in geometry, topology, 
 <!-- videos: begin -->
 ## Video summaries
 
-Five short films introduce five of the notes in plain English, without formulas, in about a minute and a half each. Select a picture to play the video with sound.
+Five short films introduce five of the notes in plain English, without formulas, in about a minute and a half each. They have sound.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="notes/sports-schedules/media/video.mp4"><img src="notes/sports-schedules/media/video_poster.png" width="100%" alt="Video. A map with 18 cities joined by gold lines beside 18 columns of bricks; two red bricks stand above the line marked 23."></a><br><b><a href="notes/sports-schedules/media/video.mp4">The season with the fewest trips</a></b> (1:37)<br>18 teams all visit each other. How few trips can the whole league manage? <a href="notes/sports-schedules/">The&nbsp;note</a></td>
-<td width="50%" valign="top"><a href="notes/sphere-coverings/media/video.mp4"><img src="notes/sphere-coverings/media/video_poster.png" width="100%" alt="Video. A small planet with white fire station pins; blue circles around the stations leave some ground red, and a gold pin marks a house."></a><br><b><a href="notes/sphere-coverings/media/video.mp4">Fire stations on a planet</a></b> (1:29)<br>Where should 62 fire stations stand, so that no house is too far away? <a href="notes/sphere-coverings/">The&nbsp;note</a></td>
+<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/b4bfa672-f703-45f0-bfed-12c84a9c1ff7" controls></video><br><b>The season with the fewest trips</b> (1:37)<br>18 teams all visit each other. How few trips can the whole league manage? <a href="notes/sports-schedules/">Read&nbsp;more</a></td>
+<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/a33442c3-bc7f-4109-9bf3-1a9cb3fce22c" controls></video><br><b>Fire stations on a planet</b> (1:29)<br>Where should 62 fire stations stand, so that no house is too far away? <a href="notes/sphere-coverings/">Read&nbsp;more</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="notes/four-move-3-bridge-knots/media/video.mp4"><img src="notes/four-move-3-bridge-knots/media/video_poster.png" width="100%" alt="Video. A knotted loop of string, with scissors at the two gold strands on its top; beside it a plain ring, with the words: after one trick."></a><br><b><a href="notes/four-move-3-bridge-knots/media/video.mp4">Can every knot be undone?</a></b> (1:20)<br>Cut, twist, glue: one trick that may undo every knot. <a href="notes/four-move-3-bridge-knots/">The&nbsp;note</a></td>
-<td width="50%" valign="top"><a href="notes/billiards-constant-width/media/video.mp4"><img src="notes/billiards-constant-width/media/video_poster.png" width="100%" alt="Video. A rounded triangle and a rounded solid, each with a closed gold billiard path and a white ball."></a><br><b><a href="notes/billiards-constant-width/media/video.mp4">The shortest billiard path</a></b> (1:25)<br>On a strange table, is there anything shorter than straight across and back? <a href="notes/billiards-constant-width/">The&nbsp;note</a></td>
+<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/9383efa1-488a-4aa1-b197-d80a34222780" controls></video><br><b>Can every knot be undone?</b> (1:20)<br>Cut, twist, glue: one trick that may undo every knot. <a href="notes/four-move-3-bridge-knots/">Read&nbsp;more</a></td>
+<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/bbf37414-f4de-4388-9f56-580ae2505ca9" controls></video><br><b>The shortest billiard path</b> (1:25)<br>On a strange table, is there anything shorter than straight across and back? <a href="notes/billiards-constant-width/">Read&nbsp;more</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="notes/angular-spread/media/video.mp4"><img src="notes/angular-spread/media/video_poster.png" width="100%" alt="Video. A cube with an arrow on its left side, and a round blue web of lines, with the words: a shadow from dimension 6."></a><br><b><a href="notes/angular-spread/media/video.mp4">Can any shape beat the cube?</a></b> (1:39)<br>An arrow walks over a cube. Can another shape force it to turn even more? <a href="notes/angular-spread/">The&nbsp;note</a></td>
+<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/39fc7c0b-5e85-412a-b752-39862f97a4ec" controls></video><br><b>Can any shape beat the cube?</b> (1:39)<br>An arrow walks over a cube. Can another shape force it to turn even more? <a href="notes/angular-spread/">Read&nbsp;more</a></td>
 <td width="50%"></td>
 </tr>
 </table>
@@ -34,9 +34,50 @@ The films illustrate the claims and do not prove them. The voice is AI-generated
 
 <!-- videos: end -->
 
-## The notes
+<!-- publications: begin -->
+## Publications
 
-The sentences say what each note claims. More notes are published on Zenodo; their pages are being added here step by step.
+All 26 notes are published on Zenodo, which holds the official version of each. Every title links to its record, with the text, the programs and the data.
+
+| Publication | DOI | Explained here |
+|---|---|---|
+| **Discrete and convex geometry** | | |
+| [The angular spread of a convex polytope can exceed π: counterexamples to a conjecture of Gromov](https://doi.org/10.5281/zenodo.25610877) | [10.5281/zenodo.25610877](https://doi.org/10.5281/zenodo.25610877) | [Page](notes/angular-spread/) |
+| [Normal angles and the combinatorial spread of convex polytopes: on a conjecture of Gromov](https://doi.org/10.5281/zenodo.25590618)<br>*A revised version with corrected credits is in preparation.* | [10.5281/zenodo.25590618](https://doi.org/10.5281/zenodo.25590618) | In&nbsp;preparation |
+| [Convex polyhedra with many faces and dihedral angles at most 120° − ε are needles](https://doi.org/10.5281/zenodo.25590370) | [10.5281/zenodo.25590370](https://doi.org/10.5281/zenodo.25590370) | In&nbsp;preparation |
+| [Convex bodies homothetic to one of their illumination bodies](https://doi.org/10.5281/zenodo.25590795) | [10.5281/zenodo.25590795](https://doi.org/10.5281/zenodo.25590795) | In&nbsp;preparation |
+| [Shortest billiard trajectories in bodies of constant width](https://doi.org/10.5281/zenodo.25591494) | [10.5281/zenodo.25591494](https://doi.org/10.5281/zenodo.25591494) | [Page](notes/billiards-constant-width/) |
+| [On a conjecture of Bezdek and Lángi about arrangements of great circles](https://doi.org/10.5281/zenodo.25586756) | [10.5281/zenodo.25586756](https://doi.org/10.5281/zenodo.25586756) | In&nbsp;preparation |
+| [Extremal distributions of seven and eight great circles](https://doi.org/10.5281/zenodo.25589639) | [10.5281/zenodo.25589639](https://doi.org/10.5281/zenodo.25589639) | In&nbsp;preparation |
+| [Improved bounds for the sausage catastrophe in dimension four](https://doi.org/10.5281/zenodo.25589633) | [10.5281/zenodo.25589633](https://doi.org/10.5281/zenodo.25589633) | In&nbsp;preparation |
+| [Improved best-known coverings of the sphere by N equal caps for 6 values of N: exact certificates and verification programs](https://doi.org/10.5281/zenodo.25584157) | [10.5281/zenodo.25584157](https://doi.org/10.5281/zenodo.25584157) | [Page](notes/sphere-coverings/) |
+| [Periodic tilings and tiles with forbidden symmetries](https://doi.org/10.5281/zenodo.25593610)<br>*A revised version with corrected credits is in preparation.* | [10.5281/zenodo.25593610](https://doi.org/10.5281/zenodo.25593610) | In&nbsp;preparation |
+| **Topology: knots, strings and surfaces** | | |
+| [The minimal number of generators of the Torelli group](https://doi.org/10.5281/zenodo.25612273)<br>Version 2.0; earlier version: [25591868](https://doi.org/10.5281/zenodo.25591868) | [10.5281/zenodo.25612273](https://doi.org/10.5281/zenodo.25612273) | [Page](notes/torelli-group/) |
+| [The 4-move conjecture for 3-bridge knots](https://doi.org/10.5281/zenodo.25593321) | [10.5281/zenodo.25593321](https://doi.org/10.5281/zenodo.25593321) | [Page](notes/four-move-3-bridge-knots/) |
+| [Two conjectures of Przytycki on oriented 3-bridge links](https://doi.org/10.5281/zenodo.25596352) | [10.5281/zenodo.25596352](https://doi.org/10.5281/zenodo.25596352) | In&nbsp;preparation |
+| [Turaev's group of open virtual strings is not abelian](https://doi.org/10.5281/zenodo.25584149) | [10.5281/zenodo.25584149](https://doi.org/10.5281/zenodo.25584149) | In&nbsp;preparation |
+| [Slice flat knots with at most eight crossings](https://doi.org/10.5281/zenodo.25589635) | [10.5281/zenodo.25589635](https://doi.org/10.5281/zenodo.25589635) | In&nbsp;preparation |
+| **Graph theory** | | |
+| [The Matthews–Sumner conjecture for graphs of treewidth at most seven](https://doi.org/10.5281/zenodo.25611706) | [10.5281/zenodo.25611706](https://doi.org/10.5281/zenodo.25611706) | [Page](notes/claw-free-treewidth-7/) |
+| [Thomassen's line graph conjecture for treewidth at most seven](https://doi.org/10.5281/zenodo.25595468)<br>Version 2.0; earlier version: [25590046](https://doi.org/10.5281/zenodo.25590046) | [10.5281/zenodo.25595468](https://doi.org/10.5281/zenodo.25595468) | In&nbsp;preparation |
+| [A second Hamiltonian cycle in graphs of minimum degree four and small carving width](https://doi.org/10.5281/zenodo.25590134) | [10.5281/zenodo.25590134](https://doi.org/10.5281/zenodo.25590134) | In&nbsp;preparation |
+| [Berge–Fulkerson covers of cubic graphs of small carving width](https://doi.org/10.5281/zenodo.25584151) | [10.5281/zenodo.25584151](https://doi.org/10.5281/zenodo.25584151) | In&nbsp;preparation |
+| **Combinatorics and scheduling** | | |
+| [The Shearer–Kleitman conjecture on orthogonal chain decompositions holds for all sufficiently large n](https://doi.org/10.5281/zenodo.25614429)<br>Version 2.0; earlier version: [25610666](https://doi.org/10.5281/zenodo.25610666) | [10.5281/zenodo.25614429](https://doi.org/10.5281/zenodo.25614429) | [Page](notes/orthogonal-chains/) |
+| [Many pairwise orthogonal chain decompositions of the Boolean lattice](https://doi.org/10.5281/zenodo.25593969) | [10.5281/zenodo.25593969](https://doi.org/10.5281/zenodo.25593969) | In&nbsp;preparation |
+| [The possible numbers of bases of a matroid](https://doi.org/10.5281/zenodo.25587724)<br>*A revised version with corrected credits is in preparation.* | [10.5281/zenodo.25587724](https://doi.org/10.5281/zenodo.25587724) | In&nbsp;preparation |
+| [A better lower bound and optimal schedules for the constant-distance Travelling Tournament Problem](https://doi.org/10.5281/zenodo.25589629)<br>Version 2.0; earlier version: [25584155](https://doi.org/10.5281/zenodo.25584155) | [10.5281/zenodo.25589629](https://doi.org/10.5281/zenodo.25589629) | [Page](notes/sports-schedules/) |
+| **Matrices, differential equations and spectra** | | |
+| [Matrices whose powers are P-matrices: a parity law, two negative answers, and the main question for real matrices up to order 7](https://doi.org/10.5281/zenodo.25611560) | [10.5281/zenodo.25611560](https://doi.org/10.5281/zenodo.25611560) | In&nbsp;preparation |
+| [The probability that a random linear differential equation is stable](https://doi.org/10.5281/zenodo.25593740) | [10.5281/zenodo.25593740](https://doi.org/10.5281/zenodo.25593740) | In&nbsp;preparation |
+| [Isospectral drums with four-sided tiles](https://doi.org/10.5281/zenodo.25591480) | [10.5281/zenodo.25591480](https://doi.org/10.5281/zenodo.25591480) | [Page](notes/isospectral-drums/) |
+
+<!-- publications: end -->
+
+## Notes explained in this repository
+
+Each of these notes has its own page, with an explanation in plain English and an animation. The sentences say what each note claims. Pages for the other publications are being added step by step.
 
 | Note | The&nbsp;result&nbsp;in&nbsp;one&nbsp;sentence | How&nbsp;to&nbsp;check&nbsp;it | Status |
 |---|---|---|---|

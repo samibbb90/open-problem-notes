@@ -8,7 +8,9 @@ How small can 62 equal round caps be if they cover a whole ball? For six numbers
 
 **What you see:** equal caps grow around the 62 published points; coral is what no cap covers yet. The round lens on the right shows two of the last gaps 4.5 times larger, and small rings mark all of them. At 16.4848348° they close, all at the same moment. Simplified: only the front half of the ball is drawn. The picture illustrates the result; it does not prove it. (Click it for the video.)
 
-**Video with sound (1:29), in plain English:** [Fire stations on a planet](media/video.mp4) · [the words](../../videos/README.md#fire-stations-on-a-planet)
+**Video with sound (1:29), in plain English:** Fire stations on a planet · [the words](../../videos/README.md#fire-stations-on-a-planet)
+
+https://github.com/user-attachments/assets/a33442c3-bc7f-4109-9bf3-1a9cb3fce22c
 
 ## The question
 
