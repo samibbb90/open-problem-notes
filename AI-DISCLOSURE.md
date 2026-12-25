@@ -8,7 +8,7 @@
 
 **Sami Bouchebaba**, the author, chose the goals, directed the AI systems, and decided what to publish.
 
-**Claude** (Anthropic) searched for open problems, found the results and the proofs, wrote and ran the programs, and wrote the notes. It also made the pages, the animations and the narrated videos of this repository, including this page. The voice in the videos was generated with ElevenLabs. Other sessions of Claude, which had not written the text, were the first readers. That helps to find slips, but it is not an independent opinion, because it is the same AI system.
+**Claude** (Anthropic) searched for open problems, found most of the results and proofs, and wrote most of the programs and notes. It also made the pages, the animations and the narrated videos of this repository, including this page. The voice in the videos was generated with ElevenLabs. Other sessions of Claude, which had not written the text, were the first readers. That helps to find slips, but it is not an independent opinion, because it is the same AI system.
 
 **GPT-6.3 Astra** (OpenAI) is a second AI system from another company. It was used as a second reader and checker. What it did differs from note to note:
 

@@ -4,9 +4,9 @@ Five films explain five of the notes to people without mathematical training. Th
 
 ## The season with the fewest trips
 
-https://github.com/user-attachments/assets/b4bfa672-f703-45f0-bfed-12c84a9c1ff7
+https://github.com/user-attachments/assets/83ea258d-49fe-4ed5-878b-a28ba9378f6f
 
-1:37 minutes · [The page of the note](../notes/sports-schedules/) · [The file](../notes/sports-schedules/media/video.mp4) (to download)
+1:38 minutes · [The page of the note](../notes/sports-schedules/) · [The file](../notes/sports-schedules/media/video.mp4) (to download)
 
 **The words:** Eighteen teams, in eighteen cities. In one season, every team visits every other team once. On the road, a team can go straight from one city to the next. But after three away games in a row, at the latest, it must play at home again. Every journey from one city to another counts as one trip. How few trips can the whole league manage? Look at one team. It has seventeen visits to make, and it has to go home at least six times. That makes twenty-three trips. Eighteen teams, twenty-three trips each: four hundred and fourteen. But can all the teams manage that in the same season? No. An AI system has written a proof: at least two extra trips are needed. So the best possible season has four hundred and sixteen, and here it is. The same idea worked for six more leagues, with up to thirty-eight teams. For thirty-six teams, the new season saves four trips against the best one we could find. Real leagues also care about distances, stadiums and television. But puzzles like this one are a standard test for the programs that plan a season. Computer programs have checked the schedules, and a second AI system has checked the proof. No human expert has confirmed it yet.
 
@@ -14,9 +14,9 @@ https://github.com/user-attachments/assets/b4bfa672-f703-45f0-bfed-12c84a9c1ff7
 
 ## Fire stations on a planet
 
-https://github.com/user-attachments/assets/a33442c3-bc7f-4109-9bf3-1a9cb3fce22c
+https://github.com/user-attachments/assets/101b137c-227a-4fcd-8958-502d4db5664b
 
-1:29 minutes · [The page of the note](../notes/sphere-coverings/) · [The file](../notes/sphere-coverings/media/video.mp4) (to download)
+1:30 minutes · [The page of the note](../notes/sphere-coverings/) · [The file](../notes/sphere-coverings/media/video.mp4) (to download)
 
 **The words:** Imagine a small round planet with sixty-two fire stations. Where should they stand, so that even the farthest house is as close as possible to a station? Here is a way to test a plan. Draw a circle around every station, and let all the circles grow at the same speed. When the last gap closes, every house is covered. The smaller the circles at that moment, the better the plan. It sounds easy, but nobody has proved which plan is the best. So there is a public list of the best plans found so far. For sixty-two stations, the plan on that list was from nineteen ninety-four. Now an AI system has found a better one. How much better? On a planet as big as the Earth, the farthest house is now about six hundred and fifty metres closer to a station. That is tiny, out of more than a thousand kilometres. But it beats a record that stood for thirty-two years, and five other numbers of stations got new records, too. Computer programs have checked the new plans, and they are now on the public list. But are they the best possible? Nobody knows.
 
@@ -24,9 +24,9 @@ https://github.com/user-attachments/assets/a33442c3-bc7f-4109-9bf3-1a9cb3fce22c
 
 ## Can every knot be undone?
 
-https://github.com/user-attachments/assets/9383efa1-488a-4aa1-b197-d80a34222780
+https://github.com/user-attachments/assets/924e5159-110e-4b83-a2ff-8a78f301b7a3
 
-1:20 minutes · [The page of the note](../notes/four-move-3-bridge-knots/) · [The file](../notes/four-move-3-bridge-knots/media/video.mp4) (to download)
+1:21 minutes · [The page of the note](../notes/four-move-3-bridge-knots/) · [The file](../notes/four-move-3-bridge-knots/media/video.mp4) (to download)
 
 **The words:** Take a piece of string, tie a knot in it, and glue the two ends together. Now pull it and bend it as much as you like: the knot will never come out. So let us allow one trick. Find a place where two strands run side by side, and cut them both. Twist the loose ends around each other, four half turns, and glue everything back together. Used in the right place, this trick can make a knot simpler. Here, after one trick, the knot falls open. But can it undo every knot? In nineteen seventy-nine, the mathematician Yasutaka Nakanishi guessed: yes. Nobody has proved it. So let us start with one family: the knots you can arrange so that the string goes up and down only three times. For all of these, an AI system has now written a proof: with enough tricks in the right places, and some bending in between, every one falls open. A second AI system has checked the proof, but no human expert has confirmed it yet. And whether it works for every knot is still an open question.
 
@@ -34,9 +34,9 @@ https://github.com/user-attachments/assets/9383efa1-488a-4aa1-b197-d80a34222780
 
 ## The shortest billiard path
 
-https://github.com/user-attachments/assets/bbf37414-f4de-4388-9f56-580ae2505ca9
+https://github.com/user-attachments/assets/1dbda738-ba2e-45a0-a4a6-4278a0ff49db
 
-1:25 minutes · [The page of the note](../notes/billiards-constant-width/) · [The file](../notes/billiards-constant-width/media/video.mp4) (to download)
+1:26 minutes · [The page of the note](../notes/billiards-constant-width/) · [The file](../notes/billiards-constant-width/media/video.mp4) (to download)
 
 **The words:** Hit a billiard ball, and it bounces from wall to wall. Aim just right, and it repeats the same path forever. What is the shortest path that does this? That depends on the table. Ours is a strange one: it is not round, but it is equally wide in every direction, like a British fifty pence coin. The simplest path goes straight across and back again. That makes two widths. Is there a shortcut? Let us try three bounces. On some tables, that would be shorter. On ours, it is longer. For tables like ours, this has been known since nineteen eighty-nine: there is no shortcut. But what if the ball flies around inside a hollow shape, also equally wide in every direction? In twenty fourteen, mathematicians asked exactly that. Now an AI system has written a proof: there is no shortcut there, either. A second AI system has checked the proof, but no human expert has confirmed it yet. If it is right, then in every such shape, nothing beats the simplest path: straight across, and back.
 
@@ -44,9 +44,9 @@ https://github.com/user-attachments/assets/bbf37414-f4de-4388-9f56-580ae2505ca9
 
 ## Can any shape beat the cube?
 
-https://github.com/user-attachments/assets/39fc7c0b-5e85-412a-b752-39862f97a4ec
+https://github.com/user-attachments/assets/c081da23-c971-401b-9afe-2337cefe7d04
 
-1:39 minutes · [The page of the note](../notes/angular-spread/) · [The file](../notes/angular-spread/media/video.mp4) (to download)
+1:40 minutes · [The page of the note](../notes/angular-spread/) · [The file](../notes/angular-spread/media/video.mp4) (to download)
 
 **The words:** This arrow walks over a cube to the opposite side. How much must it turn on the way, at the very least? It always points straight out of the surface, so it turns ninety degrees at one edge, and ninety at the next: one hundred and eighty in all. Could a shape without dents force more turning than the cube, between every pair of opposite sides? The mathematician Misha Gromov guessed: never, in any dimension. Here is the idea for beating the cube, drawn in three dimensions: bend every face a little. That has a price: the two big turns become smaller. But now the creases run diagonally, so the arrow cannot swing straight across: it must zigzag, and that adds extra turns. In three dimensions, the extra turns are too few. But each new dimension closes more of the gap, and from six on, the arrow must turn more than on the cube. Another mathematician had publicly asked for such a shape, and an AI system found one. It lives in six dimensions, so we can only show its shadow. If it is right, Gromov's guess was wrong. Programs and a second AI system have checked it, but no human expert has confirmed it yet. And in dimensions three, four and five, the question is still open: can any shape beat the cube?
 

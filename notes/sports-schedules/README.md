@@ -6,9 +6,9 @@ This page explains the note [*A better lower bound and optimal schedules for the
 
 **What you see:** the note's schedule for 18 teams, trip by trip. A dot is a team, an oval is a city, and every trip puts one brick on the column of the team: bright for a visit, dark for a trip home. One team is gold so that you can follow it. The white line marks 23 trips, the least that a single team needs. At the end, gold marks the two extra trips and the two teams that make them. Simplified: the places on the circle, the travel times and the order of the trips within a round mean nothing. The picture illustrates the result; it does not prove it. (Click it for the video.)
 
-**Video with sound (1:37), in plain English:** The season with the fewest trips · [the words](../../videos/README.md#the-season-with-the-fewest-trips)
+**Video with sound (1:38), in plain English:** The season with the fewest trips · [the words](../../videos/README.md#the-season-with-the-fewest-trips)
 
-https://github.com/user-attachments/assets/b4bfa672-f703-45f0-bfed-12c84a9c1ff7
+https://github.com/user-attachments/assets/83ea258d-49fe-4ed5-878b-a28ba9378f6f
 
 ## The question
 

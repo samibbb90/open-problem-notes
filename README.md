@@ -1,118 +1,127 @@
-# AI-Generated Results on Open Problems in Mathematics
+# Open Problems in Mathematics
 
-*Research notes with proofs, programs and data, made available for expert review*
+*An independent project in AI-generated mathematical research, made available for expert review*
 
-This repository presents research notes on open problems in geometry, topology, graph theory, combinatorics and related fields. The results, proofs, programs and illustrations were produced by AI systems, principally Anthropic's Claude. Sami Bouchebaba, who is not a mathematician, selected the research goals, directed the work and decided what to publish.
+**26 research notes · 6 entries in an external record table · 9 illustrated explanations · 5 short films**
 
-**To our knowledge, none of these notes has been verified by a human expert, and none has been peer-reviewed.** Each result should therefore be read as a claim. It is accompanied by the material needed to assess it: the published note, any programs and data used to check it, and an explanation in plain English.
+Can AI systems make original contributions to open problems in mathematics? This project examines the question with proposed proofs, explicit constructions and programs that anyone can run. The notes cover geometry, topology, graph theory, combinatorics and related fields. AI systems, principally Anthropic's Claude, produced the results, the proofs and the programs; [Sami Bouchebaba](#about-this-project) directed the work.
 
-[![A sphere with equal round blue caps around 62 points. The coral spots between the caps are not covered yet. The cap radius is 13.51 degrees.](notes/sphere-coverings/media/still.png)](notes/sphere-coverings/)
+> **Status.** None of the notes has been peer-reviewed, and to our knowledge no human expert has checked any of the proofs. Every result is a claim, offered for scrutiny. Corrections, counterexamples and references to earlier work are welcome.
 
-*What you see:* equal caps around 62 points on a sphere, still too small to cover it. In the [animation](notes/sphere-coverings/) they grow until no coral spot is left, and at that moment they are slightly smaller than the best caps that were listed before. The picture is drawn from the published points. It illustrates the result and does not prove it.
+## Six entries in the table of best known sphere coverings
 
-<!-- videos: begin -->
-## Video summaries
+<a href="notes/sphere-coverings/"><img src="notes/sphere-coverings/media/animation.gif" width="640" alt="Animation: equal blue caps grow around 62 points on a sphere until the last uncovered spots vanish, all at the same moment."></a>
 
-Five short films introduce five of the notes in plain English, without formulas, in about a minute and a half each. They have sound.
+How small can equal round caps be if a given number of them must cover a sphere? [Sloane's tables](https://cohn.mit.edu/sloane/), maintained by Henry Cohn, list the best arrangements found so far. Since 24 December 2026 they include six from this project, for 62, 63, 65, 67, 81 and 96 caps. Four of them replace values from 1994.
+
+The improvements are small, below 0.04 % of the radius, and the arrangements are not claimed to be optimal. The listing is an external record and not a peer review. [Explanation](notes/sphere-coverings/) · [Publication](https://doi.org/10.5281/zenodo.25584157)
+
+## Selected research claims
+
+These results need different kinds of scrutiny, because the evidence for them differs.
+
+| Claim | Evidence available |
+|---|---|
+| **[Gromov's angular spread conjecture](notes/angular-spread/)** (2022) fails in every dimension from 6 on, as printed in the main text of the arXiv version. A weaker version, suggested by a footnote there, remains open. | Written proof; explicit example in dimension 6, checked by a program in seconds |
+| **[The Torelli group](notes/torelli-group/)** of a closed orientable surface of genus g ≥ 3 needs exactly (4g³ − g)/3 generators, which answers a question of Johnson (1983). | Written proof; the algebraic part of one step is checked in Lean, the rest is not |
+| **[The Shearer–Kleitman conjecture](notes/orthogonal-chains/)** (1979) on orthogonal chain decompositions holds for all sufficiently large n. | Written proof, without a computed bound on n; a program checks only the separate cases n = 14 and 15 |
+| **[The 4-move conjecture](notes/four-move-3-bridge-knots/)** (1979) holds for all 3-bridge knots. | Written proof; its finite facts are checked by a program |
+| **[Travelling tournaments](notes/sports-schedules/)**: schedules with the fewest possible trips for 18, 24, 30 and 36 teams and, among mirrored schedules, for 26, 32 and 38, if all distances are equal and no team plays more than three home or away games in a row. | Explicit schedules; lower bounds by a written proof with certificates that programs check |
+
+## Short films
+
+Five films introduce five of the notes in plain English, in about a minute and a half each. They illustrate the claims and do not prove them. The voice is AI-generated. The [spoken words](videos/README.md) are available, too.
 
 <table>
 <tr>
-<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/b4bfa672-f703-45f0-bfed-12c84a9c1ff7" controls></video><br><b>The season with the fewest trips</b> (1:37)<br>18 teams all visit each other. How few trips can the whole league manage? <a href="notes/sports-schedules/">Read&nbsp;more</a></td>
-<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/a33442c3-bc7f-4109-9bf3-1a9cb3fce22c" controls></video><br><b>Fire stations on a planet</b> (1:29)<br>Where should 62 fire stations stand, so that no house is too far away? <a href="notes/sphere-coverings/">Read&nbsp;more</a></td>
+<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/83ea258d-49fe-4ed5-878b-a28ba9378f6f" controls></video><br><b>The season with the fewest trips</b> (1:38)<br>18 teams all visit each other. How few trips can the whole league manage? <a href="notes/sports-schedules/">Read&nbsp;more</a></td>
+<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/101b137c-227a-4fcd-8958-502d4db5664b" controls></video><br><b>Fire stations on a planet</b> (1:30)<br>Where should 62 fire stations stand, so that no house is too far away? <a href="notes/sphere-coverings/">Read&nbsp;more</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/9383efa1-488a-4aa1-b197-d80a34222780" controls></video><br><b>Can every knot be undone?</b> (1:20)<br>Cut, twist, glue: one trick that may undo every knot. <a href="notes/four-move-3-bridge-knots/">Read&nbsp;more</a></td>
-<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/bbf37414-f4de-4388-9f56-580ae2505ca9" controls></video><br><b>The shortest billiard path</b> (1:25)<br>On a strange table, is there anything shorter than straight across and back? <a href="notes/billiards-constant-width/">Read&nbsp;more</a></td>
+<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/924e5159-110e-4b83-a2ff-8a78f301b7a3" controls></video><br><b>Can every knot be undone?</b> (1:21)<br>Cut, twist, glue: one trick that may undo every knot. <a href="notes/four-move-3-bridge-knots/">Read&nbsp;more</a></td>
+<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/1dbda738-ba2e-45a0-a4a6-4278a0ff49db" controls></video><br><b>The shortest billiard path</b> (1:26)<br>On a strange table, is there anything shorter than straight across and back? <a href="notes/billiards-constant-width/">Read&nbsp;more</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/39fc7c0b-5e85-412a-b752-39862f97a4ec" controls></video><br><b>Can any shape beat the cube?</b> (1:39)<br>An arrow walks over a cube. Can another shape force it to turn even more? <a href="notes/angular-spread/">Read&nbsp;more</a></td>
+<td width="50%" valign="top"><video src="https://github.com/user-attachments/assets/c081da23-c971-401b-9afe-2337cefe7d04" controls></video><br><b>Can any shape beat the cube?</b> (1:40)<br>An arrow walks over a cube. Can another shape force it to turn even more? <a href="notes/angular-spread/">Read&nbsp;more</a></td>
 <td width="50%"></td>
 </tr>
 </table>
 
-The films illustrate the claims and do not prove them. The voice is AI-generated. The spoken words, and what is simplified, are in [videos/README.md](videos/README.md).
+## All publications
 
-<!-- videos: end -->
+Zenodo holds the official version of every note. Each title links to its record, with the text, the programs and the data. The sentences state what each note claims.
 
-<!-- publications: begin -->
-## Publications
+### Discrete and convex geometry
 
-All 26 notes are published on Zenodo, which holds the official version of each. Every title links to its record, with the text, the programs and the data.
+| Publication | Claim |
+|---|---|
+| [Improved best-known coverings of the sphere by N equal caps for 6 values of N: exact certificates and verification programs](https://doi.org/10.5281/zenodo.25584157)<br>[Explanation and animation](notes/sphere-coverings/) | Arrangements of 62, 63, 65, 67, 81 and 96 equal caps that cover the sphere, with smaller caps than the best ones listed on 23 December 2026. They are not claimed to be optimal. |
+| [The angular spread of a convex polytope can exceed π: counterexamples to a conjecture of Gromov](https://doi.org/10.5281/zenodo.25610877)<br>[Explanation and animation](notes/angular-spread/) | Counterexamples in every dimension from 6 on to Gromov’s conjecture that the angular spread of a convex polytope is at most π, as printed in the main text of the arXiv version. Dimensions 3 to 5 and a weaker version remain open. |
+| [Shortest billiard trajectories in bodies of constant width](https://doi.org/10.5281/zenodo.25591494)<br>[Explanation and animation](notes/billiards-constant-width/) | In a body of constant width, in any dimension, every shortest closed billiard trajectory (with bounces at corners allowed) runs back and forth between two points. The case of the plane was known. |
+| [Normal angles and the combinatorial spread of convex polytopes: on a conjecture of Gromov](https://doi.org/10.5281/zenodo.25590618)<br>*revision with corrected credits in preparation* | A bound that Gromov conjectured for simple polytopes: if opposite sides are many steps apart, the polytope hardly bends at some of its faces. For faces of codimension 2, Gromov proved it for all convex polytopes; for faces of lower dimension, general polytopes satisfy only a weaker bound. |
+| [Convex polyhedra with many faces and dihedral angles at most 120° − ε are needles](https://doi.org/10.5281/zenodo.25590370) | For fixed ε > 0, a convex polyhedron with sufficiently many faces, all of whose dihedral angles are at most 120° − ε, must be long and extremely thin. This concerns a question of Gromov. |
+| [Convex bodies homothetic to one of their illumination bodies](https://doi.org/10.5281/zenodo.25590795) | In every dimension from 3 on, some smooth bodies other than ellipsoids are homothetic to one of their illumination bodies. This contradicts one part of a conjecture of Werner and Ye (2011). |
+| [On a conjecture of Bezdek and Lángi about arrangements of great circles](https://doi.org/10.5281/zenodo.25586756) | The arrangements of 5, 6, 9 and 15 great circles that leave room for the largest equal caps in all pieces of the sphere. The cases 6, 9 and 15 were conjectured by K. Bezdek and Z. Lángi. |
+| [Extremal distributions of seven and eight great circles](https://doi.org/10.5281/zenodo.25589639) | The same question for 7 and 8 great circles: two optimal arrangements for 7 circles, and one for 8. |
+| [Improved bounds for the sausage catastrophe in dimension four](https://doi.org/10.5281/zenodo.25589633) | In dimension four, a compact cluster of equal balls has a convex hull of smaller volume than a straight row for 326,277 balls and for every number from 327,781 on. |
+| [Periodic tilings and tiles with forbidden symmetries](https://doi.org/10.5281/zenodo.25593610)<br>*revision with corrected credits in preparation* | A doubly periodic tiling of the plane by polygons, with finitely many tiles per period, cannot consist only of tiles with five-fold, seven-fold or higher rotational symmetry. For other tilings, the question remains open. |
 
-| Publication | DOI | Explained here |
-|---|---|---|
-| **Discrete and convex geometry** | | |
-| [The angular spread of a convex polytope can exceed π: counterexamples to a conjecture of Gromov](https://doi.org/10.5281/zenodo.25610877) | [10.5281/zenodo.25610877](https://doi.org/10.5281/zenodo.25610877) | [Page](notes/angular-spread/) |
-| [Normal angles and the combinatorial spread of convex polytopes: on a conjecture of Gromov](https://doi.org/10.5281/zenodo.25590618)<br>*A revised version with corrected credits is in preparation.* | [10.5281/zenodo.25590618](https://doi.org/10.5281/zenodo.25590618) | In&nbsp;preparation |
-| [Convex polyhedra with many faces and dihedral angles at most 120° − ε are needles](https://doi.org/10.5281/zenodo.25590370) | [10.5281/zenodo.25590370](https://doi.org/10.5281/zenodo.25590370) | In&nbsp;preparation |
-| [Convex bodies homothetic to one of their illumination bodies](https://doi.org/10.5281/zenodo.25590795) | [10.5281/zenodo.25590795](https://doi.org/10.5281/zenodo.25590795) | In&nbsp;preparation |
-| [Shortest billiard trajectories in bodies of constant width](https://doi.org/10.5281/zenodo.25591494) | [10.5281/zenodo.25591494](https://doi.org/10.5281/zenodo.25591494) | [Page](notes/billiards-constant-width/) |
-| [On a conjecture of Bezdek and Lángi about arrangements of great circles](https://doi.org/10.5281/zenodo.25586756) | [10.5281/zenodo.25586756](https://doi.org/10.5281/zenodo.25586756) | In&nbsp;preparation |
-| [Extremal distributions of seven and eight great circles](https://doi.org/10.5281/zenodo.25589639) | [10.5281/zenodo.25589639](https://doi.org/10.5281/zenodo.25589639) | In&nbsp;preparation |
-| [Improved bounds for the sausage catastrophe in dimension four](https://doi.org/10.5281/zenodo.25589633) | [10.5281/zenodo.25589633](https://doi.org/10.5281/zenodo.25589633) | In&nbsp;preparation |
-| [Improved best-known coverings of the sphere by N equal caps for 6 values of N: exact certificates and verification programs](https://doi.org/10.5281/zenodo.25584157) | [10.5281/zenodo.25584157](https://doi.org/10.5281/zenodo.25584157) | [Page](notes/sphere-coverings/) |
-| [Periodic tilings and tiles with forbidden symmetries](https://doi.org/10.5281/zenodo.25593610)<br>*A revised version with corrected credits is in preparation.* | [10.5281/zenodo.25593610](https://doi.org/10.5281/zenodo.25593610) | In&nbsp;preparation |
-| **Topology: knots, strings and surfaces** | | |
-| [The minimal number of generators of the Torelli group](https://doi.org/10.5281/zenodo.25612273)<br>Version 2.0; earlier version: [25591868](https://doi.org/10.5281/zenodo.25591868) | [10.5281/zenodo.25612273](https://doi.org/10.5281/zenodo.25612273) | [Page](notes/torelli-group/) |
-| [The 4-move conjecture for 3-bridge knots](https://doi.org/10.5281/zenodo.25593321) | [10.5281/zenodo.25593321](https://doi.org/10.5281/zenodo.25593321) | [Page](notes/four-move-3-bridge-knots/) |
-| [Two conjectures of Przytycki on oriented 3-bridge links](https://doi.org/10.5281/zenodo.25596352) | [10.5281/zenodo.25596352](https://doi.org/10.5281/zenodo.25596352) | In&nbsp;preparation |
-| [Turaev's group of open virtual strings is not abelian](https://doi.org/10.5281/zenodo.25584149) | [10.5281/zenodo.25584149](https://doi.org/10.5281/zenodo.25584149) | In&nbsp;preparation |
-| [Slice flat knots with at most eight crossings](https://doi.org/10.5281/zenodo.25589635) | [10.5281/zenodo.25589635](https://doi.org/10.5281/zenodo.25589635) | In&nbsp;preparation |
-| **Graph theory** | | |
-| [The Matthews–Sumner conjecture for graphs of treewidth at most seven](https://doi.org/10.5281/zenodo.25611706) | [10.5281/zenodo.25611706](https://doi.org/10.5281/zenodo.25611706) | [Page](notes/claw-free-treewidth-7/) |
-| [Thomassen's line graph conjecture for treewidth at most seven](https://doi.org/10.5281/zenodo.25595468)<br>Version 2.0; earlier version: [25590046](https://doi.org/10.5281/zenodo.25590046) | [10.5281/zenodo.25595468](https://doi.org/10.5281/zenodo.25595468) | In&nbsp;preparation |
-| [A second Hamiltonian cycle in graphs of minimum degree four and small carving width](https://doi.org/10.5281/zenodo.25590134) | [10.5281/zenodo.25590134](https://doi.org/10.5281/zenodo.25590134) | In&nbsp;preparation |
-| [Berge–Fulkerson covers of cubic graphs of small carving width](https://doi.org/10.5281/zenodo.25584151) | [10.5281/zenodo.25584151](https://doi.org/10.5281/zenodo.25584151) | In&nbsp;preparation |
-| **Combinatorics and scheduling** | | |
-| [The Shearer–Kleitman conjecture on orthogonal chain decompositions holds for all sufficiently large n](https://doi.org/10.5281/zenodo.25614429)<br>Version 2.0; earlier version: [25610666](https://doi.org/10.5281/zenodo.25610666) | [10.5281/zenodo.25614429](https://doi.org/10.5281/zenodo.25614429) | [Page](notes/orthogonal-chains/) |
-| [Many pairwise orthogonal chain decompositions of the Boolean lattice](https://doi.org/10.5281/zenodo.25593969) | [10.5281/zenodo.25593969](https://doi.org/10.5281/zenodo.25593969) | In&nbsp;preparation |
-| [The possible numbers of bases of a matroid](https://doi.org/10.5281/zenodo.25587724)<br>*A revised version with corrected credits is in preparation.* | [10.5281/zenodo.25587724](https://doi.org/10.5281/zenodo.25587724) | In&nbsp;preparation |
-| [A better lower bound and optimal schedules for the constant-distance Travelling Tournament Problem](https://doi.org/10.5281/zenodo.25589629)<br>Version 2.0; earlier version: [25584155](https://doi.org/10.5281/zenodo.25584155) | [10.5281/zenodo.25589629](https://doi.org/10.5281/zenodo.25589629) | [Page](notes/sports-schedules/) |
-| **Matrices, differential equations and spectra** | | |
-| [Matrices whose powers are P-matrices: a parity law, two negative answers, and the main question for real matrices up to order 7](https://doi.org/10.5281/zenodo.25611560) | [10.5281/zenodo.25611560](https://doi.org/10.5281/zenodo.25611560) | In&nbsp;preparation |
-| [The probability that a random linear differential equation is stable](https://doi.org/10.5281/zenodo.25593740) | [10.5281/zenodo.25593740](https://doi.org/10.5281/zenodo.25593740) | In&nbsp;preparation |
-| [Isospectral drums with four-sided tiles](https://doi.org/10.5281/zenodo.25591480) | [10.5281/zenodo.25591480](https://doi.org/10.5281/zenodo.25591480) | [Page](notes/isospectral-drums/) |
+### Topology: knots, strings and surfaces
 
-<!-- publications: end -->
+| Publication | Claim |
+|---|---|
+| [The minimal number of generators of the Torelli group](https://doi.org/10.5281/zenodo.25612273)<br>[Explanation and animation](notes/torelli-group/) · version 2 ([version 1](https://doi.org/10.5281/zenodo.25591868)) | For g ≥ 3, the smallest number of generators of the Torelli group of a closed orientable surface of genus g is (4g³ − g)/3. Johnson proved the case g = 3 and asked about the others in 1983. |
+| [The 4-move conjecture for 3-bridge knots](https://doi.org/10.5281/zenodo.25593321)<br>[Explanation and animation](notes/four-move-3-bridge-knots/) | Every 3-bridge knot can be untied by 4-moves. Nakanishi conjectured this for all knots in 1979; the general case remains open. |
+| [Two conjectures of Przytycki on oriented 3-bridge links](https://doi.org/10.5281/zenodo.25596352) | Every oriented 3-bridge link can be turned into a trivial link by adding or removing three half twists of parallel strands or four half twists of antiparallel strands. Przytycki conjectured this for all oriented links in 1986; as far as we know, the general case remains open. |
+| [Turaev's group of open virtual strings is not abelian](https://doi.org/10.5281/zenodo.25584149) | When open virtual strings are joined end to end, the order matters, even up to cobordism. This answers a question of Turaev (2004). |
+| [Slice flat knots with at most eight crossings](https://doi.org/10.5281/zenodo.25589635) | Of the 1,289,741 non-trivial flat knots with at most eight crossings, exactly 42,168 are slice (reversed and mirrored copies count as one). |
 
-## Notes explained in this repository
+### Graph theory
 
-Each of these notes has its own page, with an explanation in plain English and an animation. The sentences say what each note claims. Pages for the other publications are being added step by step.
+| Publication | Claim |
+|---|---|
+| [The Matthews–Sumner conjecture for graphs of treewidth at most seven](https://doi.org/10.5281/zenodo.25611706)<br>[Explanation and animation](notes/claw-free-treewidth-7/) | Every 4-connected claw-free graph of treewidth at most 7 has a Hamiltonian cycle. Matthews and Sumner conjectured this without a bound on the treewidth in 1984; that remains open. |
+| [Thomassen's line graph conjecture for treewidth at most seven](https://doi.org/10.5281/zenodo.25595468)<br>version 2 ([version 1](https://doi.org/10.5281/zenodo.25590046)) | Every 4-connected line graph of a simple graph has a Hamiltonian cycle if its treewidth is at most 7. Thomassen’s conjecture of 1986, without such a bound, remains open. |
+| [A second Hamiltonian cycle in graphs of minimum degree four and small carving width](https://doi.org/10.5281/zenodo.25590134) | In a simple graph with minimum degree at least 4 and carving width at most 6, a Hamiltonian cycle is never the only one. Sheehan’s conjecture of 1975 for all 4-regular graphs remains open. |
+| [Berge–Fulkerson covers of cubic graphs of small carving width](https://doi.org/10.5281/zenodo.25584151) | Every bridgeless cubic graph of carving width at most 6 has six perfect matchings that together contain every edge exactly twice. The Berge–Fulkerson conjecture, without such a bound, remains open. |
 
-| Note | The&nbsp;result&nbsp;in&nbsp;one&nbsp;sentence | How&nbsp;to&nbsp;check&nbsp;it | Status |
-|---|---|---|---|
-| **Geometry:<br>spheres&nbsp;and&nbsp;balls** | | | |
-| [Covering&nbsp;a sphere&nbsp;with equal&nbsp;caps](notes/sphere-coverings/)<br>[Zenodo](https://doi.org/10.5281/zenodo.25584157) | The note gives arrangements of 62, 63, 65, 67, 81 and 96 equal round caps that cover a whole sphere, with slightly smaller caps than the best ones that the standard record table listed on 23 December 2026; they are not claimed to be the best possible. | [Program](notes/sphere-coverings/unpacked/sphere_coverings_6_records_v1/reproduce.sh): under a minute (Python 3 and Ruby) | Checked&nbsp;by programs&nbsp;of two&nbsp;AI&nbsp;systems; now&nbsp;in&nbsp;the [record&nbsp;table](https://cohn.mit.edu/sloane/); no&nbsp;expert review&nbsp;yet |
-| **Geometry:<br>convex&nbsp;bodies** | | | |
-| [Cubes&nbsp;with bent&nbsp;faces (conjecture of&nbsp;Gromov)](notes/angular-spread/)<br>[Zenodo](https://doi.org/10.5281/zenodo.25610877) | The angular spread of a convex polytope measures how far its opposite sides are apart if every step from face to face counts as much as the angle between the two faces; Gromov conjectured that it is never larger than π, its value for the cube, and the note gives counterexamples in every dimension from 6 on, while the dimensions 3, 4 and 5 and a weaker version of the conjecture are still open. | 10&nbsp;pages; [program for one example](notes/angular-spread/zenodo/check_polytope.py): 3&nbsp;seconds | Read&nbsp;by&nbsp;two AI&nbsp;systems; no&nbsp;human expert&nbsp;yet |
-| [Shortest billiard&nbsp;paths in&nbsp;bodies&nbsp;of constant&nbsp;width](notes/billiards-constant-width/)<br>[Zenodo](https://doi.org/10.5281/zenodo.25591494) | In a convex body that is equally wide in all directions, in any dimension, every shortest closed billiard path simply runs back and forth between two points; this was known in the plane and was asked for higher dimensions in 2014. | 6&nbsp;pages, no&nbsp;computer&nbsp;needed | Read&nbsp;by&nbsp;two AI&nbsp;systems; no&nbsp;human expert&nbsp;yet |
-| **Tilings&nbsp;and&nbsp;drums** | | | |
-| [Different&nbsp;drums with&nbsp;the&nbsp;same sound](notes/isospectral-drums/)<br>[Zenodo](https://doi.org/10.5281/zenodo.25591480) | The note describes two pairs of polygons that have different shapes and, as drums, exactly the same tones; each polygon is made of 15 copies of a four-sided tile that are glued along all four sides, while in the classical examples only three sides are glued. | 11&nbsp;pages; programs for [the polygons](notes/isospectral-drums/zenodo/check_drums.py) and [the patterns](notes/isospectral-drums/zenodo/check_patterns.py): 5&nbsp;seconds | Read&nbsp;by&nbsp;two AI&nbsp;systems; no&nbsp;human expert&nbsp;yet |
-| **Knots&nbsp;and&nbsp;surfaces** | | | |
-| [Untying&nbsp;knots with&nbsp;4-moves](notes/four-move-3-bridge-knots/)<br>[Zenodo](https://doi.org/10.5281/zenodo.25593321) | Every 3-bridge knot can be untied by 4-moves, which replace two parallel strands by four half twists, or the reverse; Nakanishi conjectured in 1979 that this works for every knot, and that is still open. | 8&nbsp;pages; [program](notes/four-move-3-bridge-knots/zenodo/check_graphs.py): 1&nbsp;second | Read&nbsp;by&nbsp;two AI&nbsp;systems; no&nbsp;human expert&nbsp;yet |
-| [Generators&nbsp;of the&nbsp;Torelli group (question of&nbsp;Johnson)](notes/torelli-group/)<br>[Zenodo](https://doi.org/10.5281/zenodo.25612273) | The Torelli group of a closed surface with g&nbsp;≥&nbsp;3 holes can be generated by (4g³&nbsp;−&nbsp;g)/3 elements and not by fewer; Johnson had proved this for g&nbsp;=&nbsp;3 and asked in 1983 whether it is true for all larger g. | 14&nbsp;pages, no&nbsp;computer&nbsp;needed; [one part in Lean](notes/torelli-group/zenodo/Torelli.lean); [test of the formulas](notes/torelli-group/zenodo/check_torelli.py) | Read&nbsp;by&nbsp;two AI&nbsp;systems; one&nbsp;part checked&nbsp;with Lean; no&nbsp;human expert&nbsp;yet |
-| **Networks&nbsp;(graphs)** | | | |
-| [Round&nbsp;trips in&nbsp;claw-free networks (Matthews and&nbsp;Sumner)](notes/claw-free-treewidth-7/)<br>[Zenodo](https://doi.org/10.5281/zenodo.25611706) | A network is claw-free if no point has three neighbours without connections among them; every 4-connected claw-free network (it stays in one piece when any three points are removed) has a round trip through all its points if its treewidth is at most 7, which means that it is built like a tree from small parts; Matthews and Sumner conjectured in 1984 that no bound on the treewidth is needed, and that is still open. | 22&nbsp;pages; [program](notes/claw-free-treewidth-7/zenodo/check_columns.cpp): 2&nbsp;minutes; [two smaller cases](notes/claw-free-treewidth-7/zenodo/check_small.py): 3&nbsp;seconds | Read&nbsp;by&nbsp;two AI&nbsp;systems; no&nbsp;human expert&nbsp;yet |
-| **Counting<br>and&nbsp;arranging** | | | |
-| [Splitting&nbsp;all subsets into&nbsp;chains (Shearer and&nbsp;Kleitman)](notes/orthogonal-chains/)<br>[Zenodo](https://doi.org/10.5281/zenodo.25614429) | The subsets of an n-element set can be split into the least possible number of growing chains in several ways so that no two subsets lie in a common chain twice; Shearer and Kleitman conjectured in 1979 that there are always ⌊n/2⌋&nbsp;+&nbsp;1 such ways, the most that are possible, and the note claims a proof for all n from an astronomically large, not computed number on; from n&nbsp;=&nbsp;16 up to there it is still open. | 19&nbsp;pages, no&nbsp;computer&nbsp;needed; [program](notes/orthogonal-chains/zenodo/check_families.py) for n&nbsp;=&nbsp;14&nbsp;and&nbsp;15: 1&nbsp;second | Read&nbsp;by&nbsp;two AI&nbsp;systems; no&nbsp;human expert&nbsp;yet |
-| [League schedules with&nbsp;the fewest&nbsp;trips](notes/sports-schedules/)<br>[Zenodo](https://doi.org/10.5281/zenodo.25589629) | The note gives schedules for leagues of 18, 24, 30 and 36 teams, and mirrored ones for 26, 32 and 38 teams, and proves that no schedule under the same rules needs fewer trips when all distances are equal. | 8&nbsp;pages; two programs ([schedules](notes/sports-schedules/zenodo/check_schedules.py), [proof](notes/sports-schedules/zenodo/lower_bounds.py)): 1&nbsp;second each | Read&nbsp;by&nbsp;two AI&nbsp;systems; no&nbsp;human expert&nbsp;yet |
+### Combinatorics and scheduling
 
-The two AI systems are Claude (Anthropic), which also wrote the notes, and GPT-6.3 Astra (OpenAI). That is not peer review. [AI-DISCLOSURE.md](AI-DISCLOSURE.md) says who did what, and what would change the status.
+| Publication | Claim |
+|---|---|
+| [The Shearer–Kleitman conjecture on orthogonal chain decompositions holds for all sufficiently large n](https://doi.org/10.5281/zenodo.25614429)<br>[Explanation and animation](notes/orthogonal-chains/) · version 2 ([version 1](https://doi.org/10.5281/zenodo.25610666)) | For n = 14, n = 15 and all sufficiently large n, the subsets of an n-element set have ⌊n/2⌋ + 1 pairwise orthogonal decompositions into the smallest possible number of chains, as Shearer and Kleitman conjectured in 1979. Between 16 and a large, not computed bound, this remains open. |
+| [Many pairwise orthogonal chain decompositions of the Boolean lattice](https://doi.org/10.5281/zenodo.25593969) | Explicit decompositions that settle the same conjecture for every n up to 13, and at least seven such decompositions for every n from 192 on. |
+| [The possible numbers of bases of a matroid](https://doi.org/10.5281/zenodo.25587724)<br>*revision with corrected credits in preparation* | For every size and rank, each number from 1 up to the maximum is the number of bases of some matroid, with a single exception. This is Welsh’s conjecture (1969) as corrected by Mayhew and Royle. |
+| [A better lower bound and optimal schedules for the constant-distance Travelling Tournament Problem](https://doi.org/10.5281/zenodo.25589629)<br>[Explanation and animation](notes/sports-schedules/) · version 2 ([version 1](https://doi.org/10.5281/zenodo.25584155)) | Schedules with the fewest possible trips for 18, 24, 30 and 36 teams and, among mirrored schedules, for 26, 32 and 38 teams, if all distances are equal and no team plays more than three home or away games in a row. |
 
-Every folder has the same parts: a page that explains the idea, with an animation, and in `zenodo/` the exact files that are published on Zenodo. If you are an expert, the quickest way to help is to answer one of the two or three questions on the page of a note.
+### Matrices, differential equations and spectra
 
-## Is something wrong?
+| Publication | Claim |
+|---|---|
+| [Matrices whose powers are P-matrices: a parity law, two negative answers, and the main question for real matrices up to order 7](https://doi.org/10.5281/zenodo.25611560) | If all powers of a real matrix of order at most 7 are P-matrices, then all its eigenvalues are positive. From order 8 on, this question from 1986 is open as far as we know, because Xie (2026) found a gap in a proof published in 2024. |
+| [The probability that a random linear differential equation is stable](https://doi.org/10.5281/zenodo.25593740) | For linear differential equations whose constant coefficients are drawn independently from the standard normal distribution, the probability of stability at least halves when the order grows by one. An asymptotic formula describes large orders. This answers two questions of Gasull (2021). |
+| [Isospectral drums with four-sided tiles](https://doi.org/10.5281/zenodo.25591480)<br>[Explanation and animation](notes/isospectral-drums/) | Two pairs of non-congruent polygons with the same Dirichlet and Neumann spectra, each made of 15 copies of a four-sided tile that are glued along all four sides. |
 
-Please [open an issue](../../issues) and say which note, which page or line, and what is wrong. You do not have to be sure, and one sentence is enough. If you know earlier work that we missed, please tell us that, too.
+## How to check the work
 
-## How to cite
+- **Read a proof.** Each illustrated page explains the main idea, says what is not claimed, credits earlier work, and ends with two or three questions for an expert. An answer to one of them is the quickest way to help.
+- **Run a program.** Each illustrated page gives the command, the expected output and the time. Most checks take seconds; the longest take minutes.
+- **Compare the files.** `python3 tools/check_against_zenodo.py` compares the files here with a stored list of the checksums on Zenodo; with `--live` it asks Zenodo itself.
+
+Programs check only the finite parts of an argument. They do not replace a reader.
+
+## Corrections
+
+Please [open an issue](../../issues) if you find a mistake or know of earlier work that is missing. One sentence is enough, and you do not have to be sure. Corrected notes appear as new versions on Zenodo, and all corrections are listed in [AI-DISCLOSURE.md](AI-DISCLOSURE.md#mistakes).
+
+## About this project
+
+Sami Bouchebaba, who is not a mathematician, chose the goals, directed the AI systems and decided what to publish. Claude (Anthropic) found most of the results and wrote most of the notes and programs. GPT-6.3 Astra (OpenAI) was a second reader and checker; it also supplied some arguments and, for the note on Berge–Fulkerson covers, the published proof and the checking program. Reading by AI systems is not peer review: both can miss the same gap. [AI-DISCLOSURE.md](AI-DISCLOSURE.md) says what each system did for each illustrated note.
+
+## Citation and licence
 
 Please cite the single note with its DOI, not this repository. For example:
 
 > Sami Bouchebaba, *The 4-move conjecture for 3-bridge knots*, version 1.0, Zenodo, 24 December 2026, https://doi.org/10.5281/zenodo.25593321
 
-Zenodo has the official version of every note. `python3 tools/check_against_zenodo.py` compares the files here with the checksums given there.
-
-## Licence
-
-Everything here may be used and changed under [CC BY 4.0](LICENSE) if you name the author; some programs are under the MIT licence. Details are in [LICENSES.md](LICENSES.md).
+Everything here may be used and changed under [CC BY 4.0](LICENSE) if you name the author; [LICENSES.md](LICENSES.md) lists the exceptions.

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: >-
   Please cite the single note that you use, with its DOI, and not this repository.
   The notes are listed below under "references".
-title: AI-Generated Results on Open Problems in Mathematics
+title: Open Problems in Mathematics
 type: dataset
 authors:
   - family-names: Bouchebaba

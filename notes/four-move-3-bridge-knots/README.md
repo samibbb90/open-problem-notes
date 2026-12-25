@@ -10,9 +10,9 @@ This page explains the note [*The 4-move conjecture for 3-bridge knots*](zenodo/
 
 **What you see:** the knot 8₅, which needs three bridges (the gold arcs). Where the string has a gap, it passes behind. Bending alone never turns this knot into a circle, but after one 4-move on its left column bending is enough. This is an easy example, chosen by us: other knots can need several 4-moves, with bending in between. The film illustrates the result; it does not prove it. (Click it for the video.)
 
-**Video with sound (1:20), in plain English:** Can every knot be undone? · [the words](../../videos/README.md#can-every-knot-be-undone)
+**Video with sound (1:21), in plain English:** Can every knot be undone? · [the words](../../videos/README.md#can-every-knot-be-undone)
 
-https://github.com/user-attachments/assets/9383efa1-488a-4aa1-b197-d80a34222780
+https://github.com/user-attachments/assets/924e5159-110e-4b83-a2ff-8a78f301b7a3
 
 ## The question
 
