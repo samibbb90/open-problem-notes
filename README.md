@@ -1,6 +1,8 @@
-# Mathematical notes written by AI systems
+# Open problems, AI answers
 
-This repository collects short mathematical notes. AI systems, mainly Anthropic's Claude, found the results and wrote the notes, the programs and the pictures; Sami Bouchebaba, who is not a mathematician, chose the goals, directed the work and decided what to publish. **As far as we know, no human expert has checked any of these notes yet**, so please take every result as a claim that comes with what you need to check it: the published note, its programs, and an explanation in plain English.
+**AI systems took on questions that mathematicians had left open. Can you find a mistake?**
+
+Each answer here is a short mathematical note. AI systems, mainly Anthropic's Claude, found the results and wrote the notes, the programs and the pictures; Sami Bouchebaba, who is not a mathematician, chose the goals, directed the work and decided what to publish. **As far as we know, no human expert has checked any of these notes yet**, so please take every result as a claim that comes with what you need to check it: the published note, its programs, and an explanation in plain English.
 
 [![A sphere with equal round blue caps around 62 points. The coral spots between the caps are not covered yet. The cap radius is 13.51 degrees.](notes/sphere-coverings/media/still.png)](notes/sphere-coverings/)
 
