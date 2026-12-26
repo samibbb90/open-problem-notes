@@ -1,6 +1,6 @@
 # Covering a sphere with equal caps
 
-How small can 62 equal round caps be if they cover a whole ball? For six numbers of caps between 62 and 96, this note gives an arrangement with slightly smaller caps than the best one that the standard [record table](https://cohn.mit.edu/sloane/) listed before. The table has listed the new ones since 24 December 2026.
+How small can 62 equal round caps be if they cover a whole ball? For six numbers of caps between 62 and 96, this note gives an arrangement with slightly smaller caps than the best one that the standard [record table](https://cohn.mit.edu/sloane/) listed before. On 24 December 2026 the table listed all six. Five were still listed on 26 December 2026; for 67 caps, somebody else has a better arrangement now.
 
 [The note](zenodo/NOTE.md) (a text file) · [official version on Zenodo](https://doi.org/10.5281/zenodo.25584157) · As far as we know, no human expert has checked it yet.
 
@@ -35,7 +35,7 @@ For six numbers of points, the note gives an arrangement with a smaller covering
 
 The radii are rounded up, as in the table. **The gains are tiny**, less than 0.04 % of the radius. On a ball as big as the Earth, each of the 62 caps would have a radius of about 1833 km, and the gain would be about 650 metres.
 
-Four of the six old values had stood since 1994. The new ones are records, not final answers: a better arrangement may exist for each of the six numbers. The table has listed them since 24 December 2026, but that is not a peer review (see [Status](#status-version-files-citation)).
+Four of the six old values had stood since 1994. The new ones are records, not final answers: a better arrangement may exist for each of the six numbers. This has already happened for 67: on 26 December 2026 the table listed 15.8529825°, found by [Arun Kishore Ramakrishnan](https://github.com/arunkishore/sphere-coverings). The other five were still listed. A listing is not a peer review (see [Status](#status-version-files-citation)).
 
 ## The main idea
 
@@ -115,7 +115,7 @@ These programs show that the listed points cover the sphere with smaller caps th
 
 ## Questions for an expert
 
-1. **Is it new?** Do you know a paper or a list with a covering radius for 62, 63, 65, 67, 81 or 96 points that is as small as ours, or smaller?
+1. **Is it new?** Do you know a paper or a list with a covering radius for 62, 63, 65, 81 or 96 points that is as small as ours, or smaller? (For 67 points, there is one now; see above.)
 2. **Can it be improved?** The six arrangements are already the end of a local optimisation, so a local optimiser that starts from them will probably not get further. Does your global search, with big jumps, find a smaller radius for one of the six numbers? Our [files with 40 decimals](unpacked/sphere_coverings_6_records_v1/certificates/decimal40/) have the same format as the data set of the table.
 3. **Is the proof complete?** It is in Section 3 of the note and is short. The point to look at is the upper bound for the Python program (V1): a closed surface of triangles that all have the same orientation, seen from the centre, covers every direction at least once. Is the degree argument for this complete as written?
 
@@ -125,7 +125,7 @@ If you can answer one of them, please [open an issue](../../../../issues). One s
 
 **Status (24 December 2026).** The note is not peer-reviewed, and as far as we know, no human expert has checked the proof or the programs. AI systems (Anthropic's Claude) made the search, the programs and the text; Sami Bouchebaba, who is not a mathematician, directed the work. One of the AI agents that reviewed the result wrote a third exact program, which does not use step 4. GPT-6.3 Astra, an AI system of another company (OpenAI), checked all six arrangements with two programs of its own, written without reading ours; both agree with the values above. These three programs are not published. More is in Sections 5 to 7 of the note and in [AI-DISCLOSURE.md](../../AI-DISCLOSURE.md).
 
-**The record table.** On 24 December 2026 (20:45 UTC) [the table](https://cohn.mit.edu/sloane/) listed all six values of this note, credited to "Sami Bouchebaba, 2026", with a link to the Zenodo record, and its [data set](https://hdl.handle.net/1721.1/147004) contained our six files with 40 decimals, byte for byte. A listing is not a peer review: we do not know what was checked before the values were entered.
+**The record table.** On 24 December 2026 (20:45 UTC) [the table](https://cohn.mit.edu/sloane/) listed all six values of this note, credited to "Sami Bouchebaba, 2026", with a link to the Zenodo record, and its [data set](https://hdl.handle.net/1721.1/147004) contained our six files with 40 decimals, byte for byte. On 26 December 2026 it still listed five of them; the row for 67 points had a smaller value by Arun Kishore Ramakrishnan. A listing is not a peer review: we do not know what was checked before the values were entered.
 
 **Version.** 1.0 of 24 December 2026, [10.5281/zenodo.25584157](https://doi.org/10.5281/zenodo.25584157). There are no older versions.
 

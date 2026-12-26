@@ -2,17 +2,17 @@
 
 *An experiment in AI-driven mathematical research, open to expert review*
 
-**26 research notes · 6 entries in an external record table · 9 illustrated explanations · 5 short films**
+**26 research notes · 5 entries in an external record table · 9 illustrated explanations · 5 short films**
 
 Can AI systems make original contributions to open problems in mathematics? This project examines the question with proposed proofs, explicit constructions and programs that anyone can run. The notes cover geometry, topology, graph theory, combinatorics and related fields. AI systems, principally Anthropic's Claude, produced the results, the proofs and the programs; [Sami Bouchebaba](#about-this-project) directed the work.
 
-> **Status.** None of the notes has been peer-reviewed, and to our knowledge no human expert has checked any of the proofs. Every result is a claim, offered for scrutiny. Corrections, counterexamples and references to earlier work are welcome.
+> **Status.** Six of our sphere coverings were accepted into Sloane's tables of best known arrangements, which the mathematician Henry Cohn maintains; five were still listed on 26 December 2026. That is an outside record for one of the 26 notes. None of the notes has been peer-reviewed, and to our knowledge no human expert has checked any of the proofs. Every result is a claim, offered for scrutiny. Corrections, counterexamples and references to earlier work are welcome.
 
-## Six entries in the table of best known sphere coverings
+## Entries in the table of best known sphere coverings
 
 <a href="notes/sphere-coverings/"><img src="notes/sphere-coverings/media/animation.gif" width="640" alt="Animation: equal blue caps grow around 62 points on a sphere until the last uncovered spots vanish, all at the same moment."></a>
 
-How small can equal round caps be if a given number of them must cover a sphere? [Sloane's tables](https://cohn.mit.edu/sloane/), maintained by Henry Cohn, list the best arrangements found so far. Since 24 December 2026 they include six from this project, for 62, 63, 65, 67, 81 and 96 caps. Four of them replace values from 1994.
+How small can equal round caps be if a given number of them must cover a sphere? [Sloane's tables](https://cohn.mit.edu/sloane/), maintained by Henry Cohn, list the best arrangements found so far. On 24 December 2026 they included six from this project. Five of them, for 62, 63, 65, 81 and 96 caps, were still listed on 26 December 2026; three of these replace values from 1994. For 67 caps, the tables now list a better arrangement by [Arun Kishore Ramakrishnan](https://github.com/arunkishore/sphere-coverings).
 
 The improvements are small, below 0.04 % of the radius, and the arrangements are not claimed to be optimal. The listing is an external record and not a peer review. [Explanation](notes/sphere-coverings/) · [Publication](https://doi.org/10.5281/zenodo.25584157)
 
