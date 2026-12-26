@@ -2,7 +2,7 @@
 
 - The results, the proofs, the programs, the texts and the pictures were made by AI systems.
 - The author is not a mathematician and has not checked the proofs or the programs.
-- As of 24 December 2026, none of the notes is peer-reviewed, and as far as we know no human expert has checked any of them.
+- As of 26 December 2026, none of the notes is peer-reviewed, and as far as we know no human expert has checked any of them.
 
 ## Who did what
 
@@ -32,7 +32,7 @@ One result has been taken up outside: since 24 December 2026 the [record table](
 
 Reading by AI systems is not peer review. Both systems can miss the same gap, and a wrong proof can sound convincing. Errors are possible in every note.
 
-The programs check only what is finite: a list of cases, a schedule, a set of points. You can run them yourself. They do not check the argument that leads from the theorem to the list, and they were written by an AI system, too.
+With one exception (see below), the programs check only what is finite: a list of cases, a schedule, a set of points. You can run them yourself. They do not check the argument that leads from the theorem to the list, and they were written by an AI system, too.
 
 When a note says that we know of no earlier proof, this rests on searches made by AI systems. Such searches can miss things.
 
@@ -40,7 +40,7 @@ When a note says that we know of no earlier proof, this rests on searches made b
 
 - A human expert reads a note, or one step of it, and says what they found.
 - A journal accepts the note after peer review.
-- A proof assistant such as Lean checks the proof.
+- A proof assistant such as Lean checks the whole proof. So far this is so for one note, [the possible numbers of bases of a matroid](https://doi.org/10.5281/zenodo.25647666). There it remains for a reader to confirm that the formal statement says the same as the conjecture.
 - Somebody else writes a program that repeats the computation.
 
 The page of the note will then say what was checked and by whom, if they agree to be named.
@@ -52,5 +52,8 @@ Please report them as an [issue](../../issues). If a mistake is found in a publi
 **Corrections so far:**
 
 - *Generators of the Torelli group:* version 1 credited the lower bound to the wrong paper of Dennis Johnson (1985 instead of 1980). Version 2 corrects the history. The theorems are the same.
+- *Normal angles and the combinatorial spread of convex polytopes:* version 1 presented a proof of Gromov's angular spread theorem as new. Karim Adiprasito had published a short elementary proof with a much better bound on 13 September 2026. [Version 2](https://doi.org/10.5281/zenodo.25647656) says so. The theorems are the same.
+- *Periodic tilings and tiles with forbidden symmetries:* version 1 did not mention that an important special case follows from a theorem of P. Kalugin and A. Katz (2019), and it contained a wrong remark on tilings without periods. [Version 2](https://doi.org/10.5281/zenodo.25647659) corrects both. The theorems are the same.
+- *The possible numbers of bases of a matroid:* version 1 did not mention an earlier partial result of A. Vázquez Velasco, public since 22 December 2026. [Version 2](https://doi.org/10.5281/zenodo.25647666) gives this credit and adds a formal proof in Lean. The theorem is the same.
 
 The second versions of the notes on league schedules and on chains of subsets have stronger results than the first ones; they do not correct an error in a theorem.
