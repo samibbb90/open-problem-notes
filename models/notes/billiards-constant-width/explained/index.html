@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shortest billiard paths in bodies of constant width | Open Problems in Mathematics</title>
+<meta name="description" content="An illustrated explanation. Not peer-reviewed. In a body of constant width, in any dimension, every shortest closed billiard trajectory (with bounces at corners allowed) runs back and forth between two points. The case of the plane was known.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/billiards-constant-width/explained/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Shortest billiard paths in bodies of constant width">
+<meta property="og:description" content="An illustrated explanation. Not peer-reviewed. In a body of constant width, in any dimension, every shortest closed billiard trajectory (with bounces at corners allowed) runs back and forth between two points. The case of the plane was known.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/models/notes/billiards-constant-width/explained/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/models/share/billiards-constant-width.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Shortest billiard trajectories in bodies of constant width">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191A" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.className="js";try{var c={print:"light",plate:"dark"}[localStorage.getItem("sheet")];if(c)document.documentElement.dataset.colours=c}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="../../../assets/icon.svg">
+<link rel="preload" href="../../../assets/fonts/notes-schola-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../assets/fonts/notes-schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/site.css?v=a7f2c6d2">
+<script defer src="../../../assets/site.js?v=a7f2c6d2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+<a class="name" href="../../../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+<span>Open Problems in Mathematics</span></a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../../" aria-current="true">Notes</a></li>
+<li><a href="../../../how-this-works/">How this works</a></li>
+<li><a href="../../../for-experts/">For experts</a></li>
+<li><a href="../../../about/">About</a></li>
+</ul>
+</nav>
+<nav class="designs" aria-label="Design of this site">
+<span aria-hidden="true">Design</span>
+<ul>
+<li><a href="../../../../notes/billiards-constant-width/explained/"><svg class="ball" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6" d="M5 50a45 45 0 1 0 90 0a45 45 0 1 0-90 0z"/><path fill="none" stroke="currentColor" stroke-width="5.5" d="M21 20Q50 34 79 20M8 37Q50 60 92 37M6 55Q50 82 94 55M15 75Q50 96 85 75"/></svg>
+Engraving</a></li>
+<li><a href="./" aria-current="true"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<button class="lamp" type="button" aria-label="Dark colours" aria-pressed="false" title="Light or dark colours" hidden></button>
+</header>
+<main id="main" class="paper explained">
+<div class="note">
+<header class="title">
+<p class="no"><span>No. 16</span> <a href="../">Explained with pictures</a></p>
+<h1>Shortest billiard paths in bodies of constant width</h1>
+<p class="friendly">This page explains the note <a href="../">Shortest billiard trajectories in bodies of constant width</a>.</p>
+</header>
+<div class="side">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fY" fill="#F3D793" d="M1819 1659l5-8 4-9 4-11 5-14 5-16 5-22 5-25 4-31 3-37 1-42-1-48-4-53-8-58-12-63-16-67-20-69-26-71-30-73-34-72-39-71-42-69-45-66-48-62-49-58-50-52-49-47-49-42-47-35-44-31-40-25-38-20-33-16-28-12-25-8-21-7-17-4-14-2-12-2-10-1-9 0-9 0-10 1-12 2-14 2-17 4-21 7-25 8-28 12-33 16-38 20-40 25-44 31-47 35-49 42-49 47-50 52-49 58-48 62-45 66-42 69-39 71-34 72-30 73-26 71-20 69-16 67-12 63-8 58-4 53-1 48 1 42 3 37 4 31 5 25 5 22 5 16 5 14 4 11 4 9 5 8 5 8 5 8 7 9 10 11 12 13 16 15 20 17 24 19 31 21 36 22 42 23 48 23 54 22 60 21 66 20 70 17 75 13 77 11 80 6 81 2 81-2 80-6 77-11 75-13 70-17 66-20 60-21 54-22 48-23 42-23 36-22 31-21 24-19 20-17 16-15 12-13 10-11 7-9 5-8z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1819 1659l5-8 4-9 4-11 5-14 5-16 5-22 5-25 4-31 3-37 1-42-1-48-4-53-8-58-12-63-16-67-20-69-26-71-30-73-34-72-39-71-42-69-45-66-48-62-49-58-50-52-49-47-49-42-47-35-44-31-40-25-38-20-33-16-28-12-25-8-21-7-17-4-14-2-12-2-10-1-9 0-9 0-10 1-12 2-14 2-17 4-21 7-25 8-28 12-33 16-38 20-40 25-44 31-47 35-49 42-49 47-50 52-49 58-48 62-45 66-42 69-39 71-34 72-30 73-26 71-20 69-16 67-12 63-8 58-4 53-1 48 1 42 3 37 4 31 5 25 5 22 5 16 5 14 4 11 4 9 5 8 5 8 5 8 7 9 10 11 12 13 16 15 20 17 24 19 31 21 36 22 42 23 48 23 54 22 60 21 66 20 70 17 75 13 77 11 80 6 81 2 81-2 80-6 77-11 75-13 70-17 66-20 60-21 54-22 48-23 42-23 36-22 31-21 24-19 20-17 16-15 12-13 10-11 7-9 5-8z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1670 799l-1340 0 670 1161z"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1743 941l-1571 701"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1743 941l-1571 701"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1691 941a52 52 0 1 0 104 0a52 52 0 1 0-104 0zM120 1642a52 52 0 1 0 104 0a52 52 0 1 0-104 0z"/></svg>
+
+</div>
+<div class="label">
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+<p class="go"><a class="button" href="../">The page of the note</a></p>
+<p class="go"><a href="../../../../notes/billiards-constant-width/billiards-constant-width.pdf">PDF, 6 pages</a></p>
+</div>
+</div>
+<figure class="abstract screen">
+<video controls muted loop playsinline preload="none" width="1280" height="720" poster="../../../../notes/billiards-constant-width/still.jpg" aria-label="Animation without sound. A rounded triangle that has the same width in every direction. A ball runs straight across and back, and its path is laid out as a gold bar, 2 widths long; a white line marks this length. A path with three bounces gives a longer bar, 2.34. Then the shape turns and becomes a slice of a solid. A path with four bounces in this solid gives the longest bar, 2.58.">
+<source src="../../../../notes/billiards-constant-width/animation.mp4" type="video/mp4">
+</video>
+<figcaption><p>Three closed billiard paths, each laid out as a bar; the white line marks 2 widths. Small white lines and discs show the wall at each bounce. The flat shape is also a slice of the solid, and the path with four bounces does not lie in one plane. Simplified: these are three computed examples, not from the note, and more than three dimensions cannot be drawn. The film illustrates the result; it does not prove it.</p></figcaption>
+</figure>
+</div>
+<div class="text long">
+<h2 id="the-question">The question</h2>
+<p>A billiard ball leaves the edge of the table at the same angle at which it came. If it returns to its starting point in the starting direction, it repeats the same way for ever: a closed path. <strong>How short can a closed path be?</strong></p>
+<p>The note studies tables of <em>constant width</em>: equally wide in every direction, like a circle, or like the <a href="https://en.wikipedia.org/wiki/Curve_of_constant_width">British 50p coin</a>, which is not round. There the ball can run straight across and back, and this closed path is two widths long. Is a path with more bounces ever shorter?</p>
+<p>For flat tables the answer is no; this goes back to 1989. But a ball can also fly inside a solid, and the question makes sense in any dimension. From dimension three on, it was <a href="https://doi.org/10.4171/OWR/2014/40">asked in 2014</a> and later <a href="https://arxiv.org/abs/2204.06209">stated as a conjecture</a>.</p>
+<h2 id="the-result">The result</h2>
+<blockquote><p><strong>Claim.</strong> In every convex body of constant width, in any number of dimensions, the shortest closed billiard paths run back and forth between two points. They are two widths long, and every closed path with more bounces is longer.</p></blockquote>
+<p>(<em>Convex</em> means: without dents. A bounce at a corner is allowed if it obeys the law for some plane that touches the body there.)</p>
+<p>The note contains more, for specialists:</p>
+<ul>
+<li><strong>Theorem 1.</strong> The same is true for every convex body that is an intersection of balls whose radius is the smallest width of the body.</li>
+<li><strong>Theorem 2 and Corollary 1.</strong> A formula for D. Tsodikovich’s <em>billiard product</em> in every dimension. With Theorem 1 it shows that all bodies of constant width reach the value 16; Tsodikovich had proved that this is the maximum and that no other body reaches it.</li>
+<li><strong>Theorem 3.</strong> A proof of a <a href="https://arxiv.org/abs/1110.4324">conjecture of D. Bezdek and K. Bezdek</a> (2009) on rounded <span class="nb">disk-polygons</span> in the plane.</li>
+</ul>
+<h2 id="the-main-idea">The main idea</h2>
+<ol>
+<li>Let the ball run with speed 1 and look at its velocity, an arrow of length 1; the ball comes back to its start, so the average arrow is zero.</li>
+<li>The length of the path is a sum of <em>costs</em>, one for each bounce, and a cost depends only on the change of the arrow and on the body.</li>
+<li>Costs obey the triangle inequality, so the four changes between any four moments cost together at most the length of the path.</li>
+<li>The new step is the choice of these moments: a random one, the one half a round later, and a random one in each half. Because the average arrow is zero, the squares of the four changes add up to 8 on average, and so to at least 8 for some choice.</li>
+<li>At constant width, a change and its opposite cost together the width times the size of the change; with the <span class="nb">Cauchy–Schwarz</span> inequality, “at least 8” then gives “at least two widths”.</li>
+</ol>
+<p>Back and forth is the limiting case: two changes of size 2, and <span class="nb">2<sup>2</sup> + 2<sup>2</sup> = 8</span>. A closer look shows that paths with more bounces are longer.</p>
+<h2 id="written-argument--checked-by-programs">Written argument / checked by programs</h2>
+<p><strong>Written argument:</strong> everything. For constant width the proof takes about one and a half pages: the paragraph before (2) on page 1, Section 2, and parts of Section 3.</p>
+<p><strong>Checked by programs:</strong> nothing.</p>
+<h2 id="check-it-yourself">Check it yourself</h2>
+<p>Checking this proof means reading. Start with “Idea of the proof” on page 2.</p>
+<p>There is also a small experiment with the solid of the film; it is not part of the note. Download the repository (green button <em>Code</em> on its main page, then <em>Download ZIP</em>), unpack it, open a terminal in the folder <code>notes/billiards-constant-width</code>, and run (Python 3.8 or later, nothing else is needed):</p>
+<pre><code>python3 animation/paths.py</code></pre>
+<p>It takes 5 seconds on an Apple M1 Max (tested on macOS with Python 3.9 and 3.12) and prints:</p>
+<pre><code>The paths of the film (1 is the width of the solid)
+  2 bounces: length 2.000000, largest error in the law of reflection 4e-16
+  3 bounces: length 2.338269, largest error in the law of reflection 7e-16
+  4 bounces: length 2.584792, largest error in the law of reflection 3e-16
+More closed paths in the solid, from 80 random starts each
+  3 bounces: found  4 different lengths, the shortest of them 2.33827
+  4 bounces: found  8 different lengths, the shortest of them 2.58479
+  5 bounces: found 12 different lengths, the shortest of them 2.86807
+  6 bounces: found 16 different lengths, the shortest of them 3.00075
+None of them is as short as 2</code></pre>
+<p>The program starts at random, and it does not find all closed paths. It could find a counterexample, but it cannot show that there is none. (The tiny errors can differ on another computer.)</p>
+<h2 id="what-is-not-claimed">What is not claimed</h2>
+<ul>
+<li><strong>Other shapes.</strong> In which convex bodies do the shortest closed paths have two bounces? Not in all: in a triangle with three equal sides, the path through the midpoints of the sides is only 1.73 times as long as the smallest width. In general this question of <a href="https://doi.org/10.1007/PL00001633">S. Zelditch</a> (2000) is open.</li>
+<li><strong>Priority.</strong> For three or more dimensions we know of no earlier proof, but our search (24 December 2026) may have missed something.</li>
+</ul>
+<h2 id="earlier-work-and-credit">Earlier work and credit</h2>
+<ul>
+<li><strong>The plane:</strong> <a href="https://doi.org/10.1080/00029890.1989.11972283">K. Bezdek and R. Connelly (1989)</a>, in the language of covering curves; see also <a href="https://arxiv.org/abs/1110.4324">D. Bezdek and K. Bezdek (2009)</a> and <a href="https://arxiv.org/abs/1409.5782">A. Balitskiy (2016)</a>.</li>
+<li><strong>The question in higher dimensions:</strong> A. Akopyan, A. Balitskiy, R. Karasev and A. Sharipova in a <a href="https://doi.org/10.4171/OWR/2014/40">report of 2014</a> (page 2242), and <a href="https://arxiv.org/abs/2204.06209">D. Tsodikovich (2024)</a>, who also introduced the billiard product.</li>
+<li><strong>Another class of bodies:</strong> <a href="https://doi.org/10.1007/s00039-004-0458-7">M. Ghomi (2004)</a> proved that two bounces are best if the inscribed ball touches the wall at two opposite points.</li>
+<li><strong>One estimate of the proof:</strong> the first part of inequality (6), for all bounces instead of four moments, is already in <a href="https://github.com/AlecKriebel/Math/pull/471">public work of A. Kriebel</a> (3 October 2026, Attempt 4), which leaves the problem open.</li>
+</ul>
+<p>The years are those of the journals; the complete list is in the note.</p>
+<h2 id="questions-for-an-expert">Questions for an expert</h2>
+<ol>
+<li><strong>Is it new?</strong> Do you know a proof for bodies of constant width in three or more dimensions, perhaps in another language: closed curves covered by a translate of a body (Corollary 2), or the Ekeland–Hofer–Zehnder capacity (Corollary 3)?</li>
+<li><strong>Lemma 2</strong> (pages 2 and 3, a third of a page) is the new step. Does each of the four changes really have the expected square 2? There a random arc, up to half a round long, is compared with the shorter arc between two random points.</li>
+<li><strong>Equality</strong> (page 4): is this part complete, also for bodies with corners?</li>
+</ol>
+<p>If you can answer one of them, please <a href="https://github.com/samibbb90/open-problem-notes/issues">open an issue</a>. One sentence is enough.</p>
+</div>
+</main>
+<footer class="foot">
+<div class="cols">
+<div>
+<p><b>Sami Bouchebaba</b><br>Texts, programs and pictures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+</div>
+<ul>
+<li><a href="../../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../../feed.xml">Feed of new notes</a></li>
+</ul>
+<p class="fine">Every model is computed from the data or the statements of its note, or from an example that its caption names. It is an illustration, not a proof. The site sets no cookies and loads nothing from other sites. Typeface: TeX Gyre Schola.</p>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shortest billiard trajectories in bodies of constant width | Open Problems in Mathematics</title>
+<meta name="description" content="Not peer-reviewed. In a body of constant width, in any dimension, every shortest closed billiard trajectory (with bounces at corners allowed) runs back and forth between two points. The case of the plane was known.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/billiards-constant-width/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25591494">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Shortest billiard trajectories in bodies of constant width">
+<meta property="og:description" content="Not peer-reviewed. In a body of constant width, in any dimension, every shortest closed billiard trajectory (with bounces at corners allowed) runs back and forth between two points. The case of the plane was known.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/models/notes/billiards-constant-width/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/models/share/billiards-constant-width.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Shortest billiard trajectories in bodies of constant width">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191A" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.className="js";try{var c={print:"light",plate:"dark"}[localStorage.getItem("sheet")];if(c)document.documentElement.dataset.colours=c}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="../../assets/icon.svg">
+<link rel="preload" href="../../assets/fonts/notes-schola-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/notes-schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=a7f2c6d2">
+<script defer src="../../assets/site.js?v=a7f2c6d2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+<a class="name" href="../../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+<span>Open Problems in Mathematics</span></a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../" aria-current="true">Notes</a></li>
+<li><a href="../../how-this-works/">How this works</a></li>
+<li><a href="../../for-experts/">For experts</a></li>
+<li><a href="../../about/">About</a></li>
+</ul>
+</nav>
+<nav class="designs" aria-label="Design of this site">
+<span aria-hidden="true">Design</span>
+<ul>
+<li><a href="../../../notes/billiards-constant-width/"><svg class="ball" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6" d="M5 50a45 45 0 1 0 90 0a45 45 0 1 0-90 0z"/><path fill="none" stroke="currentColor" stroke-width="5.5" d="M21 20Q50 34 79 20M8 37Q50 60 92 37M6 55Q50 82 94 55M15 75Q50 96 85 75"/></svg>
+Engraving</a></li>
+<li><a href="./" aria-current="true"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<button class="lamp" type="button" aria-label="Dark colours" aria-pressed="false" title="Light or dark colours" hidden></button>
+</header>
+<main id="main" class="paper">
+<article>
+<div class="note">
+<header class="title">
+<p class="no"><span>No. 16</span> <a href="../#geometry">Discrete and convex geometry</a></p>
+<h1>Shortest billiard trajectories in bodies of constant width</h1>
+<p class="friendly">The shortest billiard path</p>
+<p class="by">Sami Bouchebaba, 24 December 2026, version 1.0</p>
+</header>
+<div class="side">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fY" fill="#F3D793" d="M1819 1659l5-8 4-9 4-11 5-14 5-16 5-22 5-25 4-31 3-37 1-42-1-48-4-53-8-58-12-63-16-67-20-69-26-71-30-73-34-72-39-71-42-69-45-66-48-62-49-58-50-52-49-47-49-42-47-35-44-31-40-25-38-20-33-16-28-12-25-8-21-7-17-4-14-2-12-2-10-1-9 0-9 0-10 1-12 2-14 2-17 4-21 7-25 8-28 12-33 16-38 20-40 25-44 31-47 35-49 42-49 47-50 52-49 58-48 62-45 66-42 69-39 71-34 72-30 73-26 71-20 69-16 67-12 63-8 58-4 53-1 48 1 42 3 37 4 31 5 25 5 22 5 16 5 14 4 11 4 9 5 8 5 8 5 8 7 9 10 11 12 13 16 15 20 17 24 19 31 21 36 22 42 23 48 23 54 22 60 21 66 20 70 17 75 13 77 11 80 6 81 2 81-2 80-6 77-11 75-13 70-17 66-20 60-21 54-22 48-23 42-23 36-22 31-21 24-19 20-17 16-15 12-13 10-11 7-9 5-8z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1819 1659l5-8 4-9 4-11 5-14 5-16 5-22 5-25 4-31 3-37 1-42-1-48-4-53-8-58-12-63-16-67-20-69-26-71-30-73-34-72-39-71-42-69-45-66-48-62-49-58-50-52-49-47-49-42-47-35-44-31-40-25-38-20-33-16-28-12-25-8-21-7-17-4-14-2-12-2-10-1-9 0-9 0-10 1-12 2-14 2-17 4-21 7-25 8-28 12-33 16-38 20-40 25-44 31-47 35-49 42-49 47-50 52-49 58-48 62-45 66-42 69-39 71-34 72-30 73-26 71-20 69-16 67-12 63-8 58-4 53-1 48 1 42 3 37 4 31 5 25 5 22 5 16 5 14 4 11 4 9 5 8 5 8 5 8 7 9 10 11 12 13 16 15 20 17 24 19 31 21 36 22 42 23 48 23 54 22 60 21 66 20 70 17 75 13 77 11 80 6 81 2 81-2 80-6 77-11 75-13 70-17 66-20 60-21 54-22 48-23 42-23 36-22 31-21 24-19 20-17 16-15 12-13 10-11 7-9 5-8z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1670 799l-1340 0 670 1161z"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1743 941l-1571 701"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1743 941l-1571 701"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1691 941a52 52 0 1 0 104 0a52 52 0 1 0-104 0zM120 1642a52 52 0 1 0 104 0a52 52 0 1 0-104 0z"/></svg>
+
+</div>
+<div class="label">
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+<p class="go"><a class="button" href="../../../notes/billiards-constant-width/billiards-constant-width.pdf">Read the note <span>PDF, 6 pages</span></a></p>
+<p class="go"><a href="#plain">In plain words</a> <a href="#film">Film</a> <a href="#pictures">Pictures</a></p>
+<p class="q"><i>The claim.</i> In a body of constant width, in any dimension, every shortest closed billiard trajectory (with bounces at corners allowed) runs back and forth between two points. The case of the plane was known.</p>
+</div>
+</div>
+<section class="abstract" aria-labelledby="abstract">
+<h2 id="abstract">Abstract</h2>
+<p>We prove that in every convex body of constant width w in R<sup>n</sup> the shortest closed billiard trajectories have length 2w and exactly two bounce points. (As usual, bounces are also allowed at boundary points that are not smooth.) In the plane this goes back to Bezdek and Connelly (1989). In higher dimensions it was asked by Akopyan, Balitskiy, Karasev and Sharipova (Oberwolfach Report 40/2014) and stated as a conjecture by Tsodikovich (“An analogue of the <span class="nb">Blaschke–Santaló</span> inequality for billiard dynamics”, 2024, Remark 2 after Theorem 2). More generally, the theorem holds for every convex body that is an intersection of balls whose radius is the minimal width of the body. This includes the higher-dimensional analogues of the “fat <span class="nb">disk-polygons</span>” of the plane, for which K. Bezdek asked in 2008 (“From the <span class="nb">Kneser–Poulsen</span> conjecture to <span class="nb">ball-polyhedra</span>”, Section 10). The proof is short and needs no computer: a suitable random quadrilateral inscribed in the closed polygon of velocities has an expected sum of squared side lengths of 8, and the rest is the <span class="nb">Cauchy–Schwarz</span> inequality.</p>
+<p>The same quadrilateral shows that Tsodikovich’s billiard product is <span class="nb">β(K) = 8α(K)/diam(K)</span> in every dimension, so that <span class="nb">β(K) ≤ 16</span>, with equality if and only if K has constant width. The note also proves Conjecture 1.4 of D. Bezdek and K. Bezdek (“Shortest billiard trajectories”, 2009) on rounded <span class="nb">disk-polygons</span> in the plane. The general question of Zelditch, in which convex bodies the shortest closed trajectories have two bounce points, remains open.</p>
+</section>
+<div class="caption">
+<p><i>The model.</i> A shape that has the same width in every direction. The shortest closed path, red, runs straight across and back. A path with three bounces, thin, is longer. An illustration, not a proof.</p>
+<p><i>Official version.</i> <a href="https://doi.org/10.5281/zenodo.25591494">doi.org/10.5281/zenodo.25591494</a></p>
+</div>
+</div>
+
+<section class="plain" aria-labelledby="plain">
+<h2 id="plain">In plain words</h2>
+<dl class="four">
+<div><dt>The question</dt><dd>A billiard ball bounces around inside a shape that has the same width in every direction. Some paths repeat forever. Is any of them shorter than going straight across and back?</dd></div>
+<div><dt>The claim</dt><dd>No. In a body of constant width, in any dimension, every shortest closed billiard trajectory (with bounces at corners allowed) runs back and forth between two points. The case of the plane was known.</dd></div>
+<div><dt>What stays open</dt><dd>For shapes of other kinds: in which bodies without dents do the shortest closed paths have exactly two bounces? This question of S. Zelditch is open in general.</dd></div>
+<div><dt>Evidence</dt><dd>Short written proof without a computer.<p class="tags"><a href="../../how-this-works/#kinds" title="The argument is written out in full, by AI systems.">written proof</a> </p></dd></div>
+</dl>
+</section>
+
+
+<section class="dark" aria-labelledby="film">
+<div class="cinema">
+<div class="say">
+<h2 id="film">The film: The shortest billiard path</h2>
+<p class="no">1:26 minutes, with captions</p>
+<p>The films illustrate the claims and prove nothing. The voice is AI-generated.</p>
+<p><i>Simplified.</i> The ball is a point, never slows down, and flies without gravity. The claim covers every dimension; the film shows two and three. The paths are computed examples.</p>
+</div>
+<div class="screen">
+<video controls preload="none" playsinline width="1280" height="720" poster="../../../notes/billiards-constant-width/film.jpg" aria-label="The shortest billiard path">
+<source src="../../../notes/billiards-constant-width/film.mp4" type="video/mp4">
+<track kind="captions" src="../../../notes/billiards-constant-width/film.vtt" srclang="en" label="English">
+</video>
+<details>
+<summary>The spoken words</summary>
+<p>Hit a billiard ball, and it bounces from wall to wall. Aim just right, and it repeats the same path forever. What is the shortest path that does this? That depends on the table. Ours is a strange one: it is not round, but it is equally wide in every direction, like a British fifty pence coin. The simplest path goes straight across and back again. That makes two widths. Is there a shortcut? Let us try three bounces. On some tables, that would be shorter. On ours, it is longer. For tables like ours, this has been known since nineteen eighty-nine: there is no shortcut. But what if the ball flies around inside a hollow shape, also equally wide in every direction? In twenty fourteen, mathematicians asked exactly that. Now an AI system has written a proof: there is no shortcut there, either. A second AI system has checked the proof, but no human expert has confirmed it yet. If it is right, then in every such shape, nothing beats the simplest path: straight across, and back.</p>
+</details>
+</div>
+</div>
+</section>
+
+<section class="dark pictures" aria-labelledby="pictures">
+<div class="cinema">
+<div class="say">
+<h2 id="pictures">Explained with pictures</h2>
+<p>Shortest billiard paths in bodies of constant width</p>
+<p class="go"><a href="explained/">Read the explanation</a></p>
+</div>
+<a class="screen" href="explained/" tabindex="-1"><img src="../../../notes/billiards-constant-width/still.jpg" width="1280" height="720" alt="Three billiard paths in shapes of constant width, each laid out as a bar: straight across and back 2.00 widths, three bounces 2.34 widths, four bounces in a solid 2.58 widths." loading="lazy"></a>
+</div>
+</section>
+
+<section class="pair" aria-labelledby="made">
+<h2 id="made">How it was made and checked</h2>
+<div class="text">
+<p>The proofs were found and the note was written by an AI system (Anthropic’s Claude) working under the author’s direction. A second AI system (OpenAI’s GPT-6.3 Astra) refereed an earlier manuscript. It found the proofs of Theorems 1 and 3 correct, and for Theorem 2 a gap in the definitions, which has been repaired. Some proofs were rewritten after this review; the same system then read the rewritten passages as well and asked for no changes, and a separate session of Claude checked the final text. The author is not a mathematician; no human expert has checked the proofs, and the note is not <span class="nb">peer-reviewed</span>. Reports of errors are welcome.</p>
+
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="versions">
+<h2 id="versions">Versions and files</h2>
+<div class="text">
+<ul class="plainlist">
+<li>Version 1.0, 24 December 2026: <a href="https://doi.org/10.5281/zenodo.25591494">10.5281/zenodo.25591494</a>, with all files</li>
+</ul>
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="cite">
+<h2 id="cite">How to cite</h2>
+<div class="text">
+<p>Sami Bouchebaba, <cite>Shortest billiard trajectories in bodies of constant width</cite>, version 1.0, Zenodo, 24 December 2026, <a href="https://doi.org/10.5281/zenodo.25591494">https://doi.org/10.5281/zenodo.25591494</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@misc{bouchebaba2026billiards-constant-width,
+  author    = {Bouchebaba, Sami},
+  title     = {{Shortest billiard trajectories in bodies of constant width}},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25591494},
+  url       = {https://doi.org/10.5281/zenodo.25591494},
+  note      = {Preprint, not peer-reviewed}
+}
+</code></pre>
+<p><a href="../../../notes/billiards-constant-width/billiards-constant-width.bib">Download the file</a></p>
+</details>
+<p class="keys"><i>Keywords.</i> billiards, constant width, closed trajectories, convex bodies</p>
+</div>
+</section>
+</article>
+
+<section class="near" aria-labelledby="near">
+<h2 id="near">Beside it on the shelf</h2>
+<ul class="shelf">
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="o j" fill="none" stroke="#1B1B1A" stroke-width="10.6" vector-effect="non-scaling-stroke" d="M208 590l5 27 13 28 23 28 28 28 34 28 36 27 36 28 33 28 29 28 22 28 14 27 5 28-5 28-14 28-22 28-29 27-33 28-36 28-36 28-34 28-28 27-23 28-13 28-5 28 5 28 13 27 23 28 28 28 34 28 36 28 36 27 33 28 29 28 22 28 14 28 5 27 2 27 5 26 10 25 13 24 16 21 19 19 21 16 23 13 26 9 26 6 26 2 27-2 26-6 25-9 24-13 21-16 19-19 16-21 13-24 9-25 6-26 2-27 2-27 6-28 11-28 14-28 17-28 20-27 21-28 24-28 24-28 24-28 24-27 21-28 20-28 17-28 14-28 11-27 6-28 2-28-2-28-6-28-11-27-14-28-17-28-20-28-21-28-24-27-24-28-24-28-24-28-21-28-20-27-17-28-14-28-11-28-6-28-2-27-2-27-6-26-9-25-13-24-16-21-19-19-21-16-24-13-25-9-26-6-27-2-26 2-26 6-26 9-23 13-21 16-19 19-16 21-13 24-10 25-5 26-2 27-5 27-14 28-22 28-29 28-33 28-36 27-36 28-34 28-28 28-23 28-13 27-5 28 5 28 13 28 23 28 28 27 34 28 36 28 36 28 33 28 29 27 22 28 14 28 5 28-5 28-14 27-22 28-29 28-33 28-36 28-36 27-34 28-28 28-23 28-13 28-5 27 2 45 5 32 10 28 13 25 17 23 20 21 24 20 28 19 31 17 35 15 39 14 42 13 45 11 49 10 54 8 57 7 62 5 69 4 78 2 112 1 112-1 78-2 69-4 62-5 57-7 54-8 49-10 45-11 42-13 39-14 35-15 31-17 28-19 24-20 20-21 17-23 13-25 10-28 5-32 2-45-5-27-13-28-23-28-28-28-34-28-36-27-36-28-33-28-29-28-22-28-14-27-5-28 5-28 14-28 22-28 29-27 33-28 36-28 36-28 34-28 28-27 23-28 13-28 5-28-5-28-13-27-23-28-28-28-34-28-36-28-36-27-33-28-29-28-22-28-14-28-5-27-2-27-5-26-10-25-13-24-16-21-19-19-21-16-23-13-26-9-26-6-26-2-27 2-26 6-25 9-24 13-21 16-19 19-16 21-13 24-9 25-6 26-2 27-2 27-6 28-11 28-14 28-17 28-20 27-21 28-24 28-24 28-24 28-24 27-21 28-20 28-17 28-14 28-11 27-6 28-2 28 2 28 6 28 11 27 14 28 17 28 20 28 21 28 24 27 24 28 24 28 24 28 21 28 20 27 17 28 14 28 11 28 6 28 2 27 2 27 6 26 9 25 13 24 16 21 19 19 21 16 24 13 25 9 26 6 27 2 26-2 26-6 26-9 23-13 21-16 19-19 16-21 13-24 10-25 5-26 2-27 5-27 14-28 22-28 29-28 33-28 36-27 36-28 34-28 28-28 23-28 13-27 5-28-5-28-13-28-23-28-28-27-34-28-36-28-36-28-33-28-29-27-22-28-14-28-5-28 5-28 14-27 22-28 29-28 33-28 36-28 36-27 34-28 28-28 23-28 13-28 5-27-2-45-5-32-10-28-13-25-17-23-20-21-24-20-28-19-31-17-35-15-39-14-42-13-45-11-49-10-54-8-57-7-62-5-69-4-78-2-112-1-112 1-78 2-69 4-62 5-57 7-54 8-49 10-45 11-42 13-39 14-35 15-31 17-28 19-24 20-20 21-17 23-13 25-10 28-5 32z"/><path class="cb j" fill="none" stroke="#2F6690" stroke-width="8.0" vector-effect="non-scaling-stroke" d="M208 590l5 27 13 28 23 28 28 28 34 28 36 27 36 28 33 28 29 28 22 28 14 27 5 28-5 28-14 28-22 28-29 27-33 28-36 28-36 28-34 28-28 27-23 28-13 28-5 28 5 28 13 27 23 28 28 28 34 28 36 28 36 27 33 28 29 28 22 28 14 28 5 27 2 27 5 26 10 25 13 24 16 21 19 19 21 16 23 13 26 9 26 6 26 2 27-2 26-6 25-9 24-13 21-16 19-19 16-21 13-24 9-25 6-26 2-27 2-27 6-28 11-28 14-28 17-28 20-27 21-28 24-28 24-28 24-28 24-27 21-28 20-28 17-28 14-28 11-27 6-28 2-28-2-28-6-28-11-27-14-28-17-28-20-28-21-28-24-27-24-28-24-28-24-28-21-28-20-27-17-28-14-28-11-28-6-28-2-27-2-27-6-26-9-25-13-24-16-21-19-19-21-16-24-13-25-9-26-6-27-2-26 2-26 6-26 9-23 13-21 16-19 19-16 21-13 24-10 25-5 26-2 27-5 27-14 28-22 28-29 28-33 28-36 27-36 28-34 28-28 28-23 28-13 27-5 28 5 28 13 28 23 28 28 27 34 28 36 28 36 28 33 28 29 27 22 28 14 28 5 28-5 28-14 27-22 28-29 28-33 28-36 28-36 27-34 28-28 28-23 28-13 28-5 27 2 45 5 32 10 28 13 25 17 23 20 21 24 20 28 19 31 17 35 15 39 14 42 13 45 11 49 10 54 8 57 7 62 5 69 4 78 2 112 1 112-1 78-2 69-4 62-5 57-7 54-8 49-10 45-11 42-13 39-14 35-15 31-17 28-19 24-20 20-21 17-23 13-25 10-28 5-32 2-45-5-27-13-28-23-28-28-28-34-28-36-27-36-28-33-28-29-28-22-28-14-27-5-28 5-28 14-28 22-28 29-27 33-28 36-28 36-28 34-28 28-27 23-28 13-28 5-28-5-28-13-27-23-28-28-28-34-28-36-28-36-27-33-28-29-28-22-28-14-28-5-27-2-27-5-26-10-25-13-24-16-21-19-19-21-16-23-13-26-9-26-6-26-2-27 2-26 6-25 9-24 13-21 16-19 19-16 21-13 24-9 25-6 26-2 27-2 27-6 28-11 28-14 28-17 28-20 27-21 28-24 28-24 28-24 28-24 27-21 28-20 28-17 28-14 28-11 27-6 28-2 28 2 28 6 28 11 27 14 28 17 28 20 28 21 28 24 27 24 28 24 28 24 28 21 28 20 27 17 28 14 28 11 28 6 28 2 27 2 27 6 26 9 25 13 24 16 21 19 19 21 16 24 13 25 9 26 6 27 2 26-2 26-6 26-9 23-13 21-16 19-19 16-21 13-24 10-25 5-26 2-27 5-27 14-28 22-28 29-28 33-28 36-27 36-28 34-28 28-28 23-28 13-27 5-28-5-28-13-28-23-28-28-27-34-28-36-28-36-28-33-28-29-27-22-28-14-28-5-28 5-28 14-27 22-28 29-28 33-28 36-28 36-27 34-28 28-28 23-28 13-28 5-27-2-45-5-32-10-28-13-25-17-23-20-21-24-20-28-19-31-17-35-15-39-14-42-13-45-11-49-10-54-8-57-7-62-5-69-4-78-2-112-1-112 1-78 2-69 4-62 5-57 7-54 8-49 10-45 11-42 13-39 14-35 15-31 17-28 19-24 20-20 21-17 23-13 25-10 28-5 32z"/><path class="o j" fill="none" stroke="#1B1B1A" stroke-width="10.6" stroke-linecap="butt" vector-effect="non-scaling-stroke" d="M861 590l-2-27-6-26-9-25-13-24-16-21-19-19-21-16-24-13-25-9-26-6-27-2-26 2-26 6-26 9-23 13-21 16-19 19-16 21-13 24-10 25-5 26-2 27M1514 590l-2-27-5-26-10-25-13-24-16-21-19-19-21-16-23-13-26-9-26-6-26-2-27 2-26 6-25 9-24 13-21 16-19 19-16 21-13 24-9 25-6 26-2 27M1792 590l-2-45-5-32-10-28-13-25-17-23-20-21-24-20-28-19-31-17-35-15-39-14-42-13-45-11-49-10-54-8-57-7-62-5-69-4-78-2-112-1-112 1-78 2-69 4-62 5-57 7-54 8-49 10-45 11-42 13-39 14-35 15-31 17-28 19-24 20-20 21-17 23-13 25-10 28-5 32-2 45"/><path class="cy j" fill="none" stroke="#E0A526" stroke-width="8.0" vector-effect="non-scaling-stroke" d="M861 590l-2-27-6-26-9-25-13-24-16-21-19-19-21-16-24-13-25-9-26-6-27-2-26 2-26 6-26 9-23 13-21 16-19 19-16 21-13 24-10 25-5 26-2 27M1514 590l-2-27-5-26-10-25-13-24-16-21-19-19-21-16-23-13-26-9-26-6-26-2-27 2-26 6-25 9-24 13-21 16-19 19-16 21-13 24-9 25-6 26-2 27M1792 590l-2-45-5-32-10-28-13-25-17-23-20-21-24-20-28-19-31-17-35-15-39-14-42-13-45-11-49-10-54-8-57-7-62-5-69-4-78-2-112-1-112 1-78 2-69 4-62 5-57 7-54 8-49 10-45 11-42 13-39 14-35 15-31 17-28 19-24 20-20 21-17 23-13 25-10 28-5 32-2 45"/><path class="o j" fill="none" stroke="#1B1B1A" stroke-width="10.6" stroke-linecap="butt" vector-effect="non-scaling-stroke" d="M485 603l-8 26-16 25-22 26-28 25-31 26-33 25-33 26-32 26-27 25-22 26-16 25-8 26M485 937l-8 25-16 26-22 25-28 26-31 25-33 26-33 26-32 25-27 26-22 25-16 26-8 25M485 1270l-8 26-16 25-22 26-28 25-31 26-33 26-33 25-32 26-27 25-22 26-16 25-8 26M1138 610l-8 38-16 38-22 39-28 38-31 38-33 39-33 38-31 39-28 38-22 38-16 39-8 38M1138 1110l-8 38-16 39-22 38-28 38-31 39-33 38-33 39-31 38-28 38-22 39-16 38-8 38M1791 603l-8 26-16 25-22 26-27 25-32 26-33 25-33 26-31 26-28 25-22 26-16 25-8 26M1791 937l-8 25-16 26-22 25-27 26-32 25-33 26-33 26-31 25-28 26-22 25-16 26-8 25M1791 1270l-8 26-16 25-22 26-27 25-32 26-33 26-33 25-31 26-28 25-22 26-16 25-8 26"/><path class="cb j" fill="none" stroke="#2F6690" stroke-width="8.0" vector-effect="non-scaling-stroke" d="M485 603l-8 26-16 25-22 26-28 25-31 26-33 25-33 26-32 26-27 25-22 26-16 25-8 26M485 937l-8 25-16 26-22 25-28 26-31 25-33 26-33 26-32 25-27 26-22 25-16 26-8 25M485 1270l-8 26-16 25-22 26-28 25-31 26-33 26-33 25-32 26-27 25-22 26-16 25-8 26M1138 610l-8 38-16 38-22 39-28 38-31 38-33 39-33 38-31 39-28 38-22 38-16 39-8 38M1138 1110l-8 38-16 39-22 38-28 38-31 39-33 38-33 39-31 38-28 38-22 39-16 38-8 38M1791 603l-8 26-16 25-22 26-27 25-32 26-33 25-33 26-31 26-28 25-22 26-16 25-8 26M1791 937l-8 25-16 26-22 25-27 26-32 25-33 26-33 26-31 25-28 26-22 25-16 26-8 25M1791 1270l-8 26-16 25-22 26-27 25-32 26-33 26-33 25-31 26-28 25-22 26-16 25-8 26"/></svg>
+
+</div>
+<p class="no"><span>No. 18</span> <span>24 December 2026</span></p>
+<h3><a href="../four-move-3-bridge-knots/">Untying knots with <span class="nb">4-moves</span></a></h3>
+<p class="q"><i>The claim.</i> Every <span class="nb">3-bridge</span> knot can be untied by <span class="nb">4-moves</span>. Nakanishi conjectured this for all knots in 1979; the general case remains open.</p>
+</li>
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fr" fill="#C4432E" d="M226 1481l-166 0 0 249 208-41zM533 1609l117 118 177-176-176-118zM309 1066l-153-64-96 230 208 41zM533 523l-154 64 96 230 176-119zM309 1066l166 0 0-249-207 41zM641 1066l-166 0 0 249 208-42zM226 1481l153 64 96-230-207-42z"/><path class="fR" fill="#EDAC9E" d="M533 1609l117 118-177 175-117-177zM309 1896l-153 64-96-230 208-41zM641 1066l154-64 95 230-207 41zM226 1481l-166 0 0-249 208 41zM641 1066l-166 0 0-249 208 41zM226 650l153-63 96 230-207 41zM533 1609l-154-64 96-230 176 118zM309 1066l166 0 0 249-207-42z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M533 1609l117 118-177 175-117-177zM309 1896l-153 64-96-230 208-41zM226 1481l-166 0 0 249 208-41zM641 1066l154-64 95 230-207 41zM533 1609l117 118 177-176-176-118zM309 1066l-153-64-96 230 208 41zM226 1481l-166 0 0-249 208 41zM641 1066l-166 0 0-249 208 41zM533 523l-154 64 96 230 176-119zM309 1066l166 0 0-249-207 41zM226 650l153-63 96 230-207 41zM641 1066l-166 0 0 249 208-42zM533 1609l-154-64 96-230 176 118zM309 1066l166 0 0 249-207-42zM226 1481l153 64 96-230-207-42z"/><path class="fb" fill="#2F6690" d="M1467 660l-118 117 176 177 118-176zM1691 1203l0 166 249 0-42-208zM1691 1535l0-166-249 0 41 208zM1691 1535l-64 154 230 95 41-207zM1691 1203l64-153-230-96-42 207zM1276 1618l-64-153-230 96 118 175zM1276 1120l-64 153 230 96 41-208z"/><path class="fB" fill="#A6C3D8" d="M1563 1842l64-153 230 95-118 176zM1819 896l-64 154-230-96 118-176zM1276 1120l-64 153-230-96 118-175zM1276 1618l-64-153 230-96 41 208zM1276 1618l118 117-176 177-118-176zM1276 1120l0-166 249 0-42 207zM1691 1535l0-166 249 0-42 208zM1691 1203l0 166-249 0 41-208z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1467 660l-118 117 176 177 118-176zM1563 1842l64-153 230 95-118 176zM1819 896l-64 154-230-96 118-176zM1276 1120l-64 153-230-96 118-175zM1276 1618l-64-153 230-96 41 208zM1691 1203l0 166 249 0-42-208zM1691 1535l0-166-249 0 41 208zM1276 1618l118 117-176 177-118-176zM1276 1120l0-166 249 0-42 207zM1691 1535l-64 154 230 95 41-207zM1691 1203l64-153-230-96-42 207zM1276 1618l-64-153-230 96 118 175zM1276 1120l-64 153 230 96 41-208zM1691 1535l0-166 249 0-42 208zM1691 1203l0 166-249 0 41-208z"/></svg>
+
+</div>
+<p class="no"><span>No. 15</span> <span>24 December 2026</span></p>
+<h3><a href="../isospectral-drums/">Different drums with the same sound</a></h3>
+<p class="q"><i>The claim.</i> Two pairs of <span class="nb">non-congruent</span> polygons with the same Dirichlet and Neumann spectra, each made of 15 copies of a <span class="nb">four-sided</span> tile that are glued along all four sides.</p>
+</li>
+</ul>
+</section>
+<nav class="onward" aria-label="More notes">
+<p>Newer: <a href="../four-move-3-bridge-knots/">Untying knots with <span class="nb">4-moves</span></a></p>
+<p>Older: <a href="../isospectral-drums/">Different drums with the same sound</a></p>
+<p><a href="../">All 35 notes</a></p>
+</nav>
+</main>
+<footer class="foot">
+<div class="cols">
+<div>
+<p><b>Sami Bouchebaba</b><br>Texts, programs and pictures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+</div>
+<ul>
+<li><a href="../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../feed.xml">Feed of new notes</a></li>
+</ul>
+<p class="fine">Every model is computed from the data or the statements of its note, or from an example that its caption names. It is an illustration, not a proof. The site sets no cookies and loads nothing from other sites. Typeface: TeX Gyre Schola.</p>
+</div>
+</footer>
+</body>
+</html>

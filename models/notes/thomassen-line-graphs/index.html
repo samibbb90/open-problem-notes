@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomassen's line graph conjecture for treewidth at most seven | Open Problems in Mathematics</title>
+<meta name="description" content="Not peer-reviewed. Every 4-connected line graph of a simple graph has a Hamiltonian cycle if its treewidth is at most 7. Thomassen’s conjecture of 1986, without such a bound, remains open.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/thomassen-line-graphs/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25595468">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Thomassen&#x27;s line graph conjecture for treewidth at most seven">
+<meta property="og:description" content="Not peer-reviewed. Every 4-connected line graph of a simple graph has a Hamiltonian cycle if its treewidth is at most 7. Thomassen’s conjecture of 1986, without such a bound, remains open.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/models/notes/thomassen-line-graphs/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/models/share/thomassen-line-graphs.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thomassen&#x27;s line graph conjecture for treewidth at most seven">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191A" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.className="js";try{var c={print:"light",plate:"dark"}[localStorage.getItem("sheet")];if(c)document.documentElement.dataset.colours=c}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="../../assets/icon.svg">
+<link rel="preload" href="../../assets/fonts/notes-schola-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/notes-schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=a7f2c6d2">
+<script defer src="../../assets/site.js?v=a7f2c6d2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+<a class="name" href="../../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+<span>Open Problems in Mathematics</span></a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../" aria-current="true">Notes</a></li>
+<li><a href="../../how-this-works/">How this works</a></li>
+<li><a href="../../for-experts/">For experts</a></li>
+<li><a href="../../about/">About</a></li>
+</ul>
+</nav>
+<nav class="designs" aria-label="Design of this site">
+<span aria-hidden="true">Design</span>
+<ul>
+<li><a href="../../../notes/thomassen-line-graphs/"><svg class="ball" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6" d="M5 50a45 45 0 1 0 90 0a45 45 0 1 0-90 0z"/><path fill="none" stroke="currentColor" stroke-width="5.5" d="M21 20Q50 34 79 20M8 37Q50 60 92 37M6 55Q50 82 94 55M15 75Q50 96 85 75"/></svg>
+Engraving</a></li>
+<li><a href="./" aria-current="true"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<button class="lamp" type="button" aria-label="Dark colours" aria-pressed="false" title="Light or dark colours" hidden></button>
+</header>
+<main id="main" class="paper">
+<article>
+<div class="note">
+<header class="title">
+<p class="no"><span>No. 10</span> <a href="../#graphs">Graph theory</a></p>
+<h1>Thomassen’s line graph conjecture for treewidth at most seven</h1>
+<p class="friendly">Round trips in line graphs</p>
+<p class="by">Sami Bouchebaba, 24 December 2026, version 2.0</p>
+</header>
+<div class="side">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1000 1391l-860 509"/><path class="cy q" fill="none" stroke="#E0A526" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1000 1391l-860 509"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1000 1391l860 509"/><path class="cy q" fill="none" stroke="#E0A526" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1000 1391l860 509"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1000 410l0 981"/><path class="cy q" fill="none" stroke="#E0A526" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1000 410l0 981"/><path class="o s" fill="none" stroke="#1B1B1A" stroke-width="5.2" vector-effect="non-scaling-stroke" d="M570 1645l860 0"/><path class="cB s" fill="none" stroke="#A6C3D8" stroke-width="2.6" vector-effect="non-scaling-stroke" d="M570 1645l860 0"/><path class="o s" fill="none" stroke="#1B1B1A" stroke-width="5.2" vector-effect="non-scaling-stroke" d="M1000 901l-430 744"/><path class="cB s" fill="none" stroke="#A6C3D8" stroke-width="2.6" vector-effect="non-scaling-stroke" d="M1000 901l-430 744"/><path class="o s" fill="none" stroke="#1B1B1A" stroke-width="5.2" vector-effect="non-scaling-stroke" d="M1000 901l430 744"/><path class="cB s" fill="none" stroke="#A6C3D8" stroke-width="2.6" vector-effect="non-scaling-stroke" d="M1000 901l430 744"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M570 1645l430 255"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M570 1645l430 255"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1430 1645l-430 255"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1430 1645l-430 255"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M570 1155l0 490"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M570 1155l0 490"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1430 1155l0 490"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1430 1155l0 490"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1000 901l-430 254"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1000 901l-430 254"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1000 901l430 254"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1000 901l430 254"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M140 1900l1720 0"/><path class="cy q" fill="none" stroke="#E0A526" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M140 1900l1720 0"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1000 410l-860 1490"/><path class="cy q" fill="none" stroke="#E0A526" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1000 410l-860 1490"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1000 410l860 1490"/><path class="cy q" fill="none" stroke="#E0A526" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1000 410l860 1490"/><path class="o s" fill="none" stroke="#1B1B1A" stroke-width="5.2" vector-effect="non-scaling-stroke" d="M570 1155l430 745"/><path class="cB s" fill="none" stroke="#A6C3D8" stroke-width="2.6" vector-effect="non-scaling-stroke" d="M570 1155l430 745"/><path class="o s" fill="none" stroke="#1B1B1A" stroke-width="5.2" vector-effect="non-scaling-stroke" d="M1430 1155l-430 745"/><path class="cB s" fill="none" stroke="#A6C3D8" stroke-width="2.6" vector-effect="non-scaling-stroke" d="M1430 1155l-430 745"/><path class="o s" fill="none" stroke="#1B1B1A" stroke-width="5.2" vector-effect="non-scaling-stroke" d="M570 1155l860 0"/><path class="cB s" fill="none" stroke="#A6C3D8" stroke-width="2.6" vector-effect="non-scaling-stroke" d="M570 1155l860 0"/><path class="fb e" fill="#2F6690" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M936 901a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM506 1155a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1366 1155a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM506 1645a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1366 1645a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM936 1900a64 64 0 1 0 128 0a64 64 0 1 0-128 0z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M950 410a50 50 0 1 0 100 0a50 50 0 1 0-100 0zM950 1391a50 50 0 1 0 100 0a50 50 0 1 0-100 0zM90 1900a50 50 0 1 0 100 0a50 50 0 1 0-100 0zM1810 1900a50 50 0 1 0 100 0a50 50 0 1 0-100 0z"/></svg>
+
+</div>
+<div class="label">
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+<p class="go"><a class="button" href="../../../notes/thomassen-line-graphs/thomassen-line-graphs.pdf">Read the note <span>PDF, 14 pages</span></a></p>
+<p class="go"><a href="#plain">In plain words</a></p>
+<p class="q"><i>The claim.</i> Every <span class="nb">4-connected</span> line graph of a simple graph has a Hamiltonian cycle if its treewidth is at most 7. Thomassen’s conjecture of 1986, without such a bound, remains open.</p>
+</div>
+</div>
+<section class="abstract" aria-labelledby="abstract">
+<h2 id="abstract">Abstract</h2>
+<p>Thomassen conjectured in 1986 that every <span class="nb">4-connected</span> line graph is hamiltonian. We prove this for line graphs of treewidth at most 7; here line graphs are line graphs of simple graphs, and the bound concerns the line graph itself. If its treewidth is at most 6, the line graph is even Hamilton-connected: any two of its vertices are the ends of a hamiltonian path. Both results follow from a theorem on cubic graphs that is also proved in the note: in a cyclically <span class="nb">4-edge-connected</span> cubic graph of carving width at most 6, every edge lies on a dominating cycle, that is, on a cycle that contains at least one end of every edge of the graph. The proof of this theorem is computer-assisted. A list of 5,033 small graphs represents the worst ways in which a cycle can pass through a part of the graph, and a program checks that the list is closed under joining two parts. This takes about 12 minutes on one core. The lists and separately written checking programs are included; see README.txt.</p>
+<div class="later">
+<p>Since then, a later note extends the result to all <span class="nb">4-connected</span> <span class="nb">claw-free</span> graphs of treewidth at most 7. The later note: <a href="../matthews-sumner-claw-free/">The <span class="nb">Matthews–Sumner</span> conjecture for graphs of treewidth at most seven</a></p>
+</div>
+</section>
+<div class="caption">
+<p><i>The model.</i> The six links of the yellow network are the points of its line graph, blue; two are joined if they share an end. Red: a round trip through all six. An illustration, not a proof.</p>
+<p><i>Official version.</i> <a href="https://doi.org/10.5281/zenodo.25595468">doi.org/10.5281/zenodo.25595468</a></p>
+</div>
+</div>
+
+<section class="plain" aria-labelledby="plain">
+<h2 id="plain">In plain words</h2>
+<dl class="four">
+<div><dt>The question</dt><dd>In a line graph, the points are the links of another network, joined if they share an end. Suppose it stays connected whenever three points are removed. Is there always a round trip that visits every point exactly once?</dd></div>
+<div><dt>The claim</dt><dd>Yes, if the line graph has treewidth at most 7 and comes from a network without double links. Such a line graph can be very long, but it must be narrow. C. Thomassen conjectured this in 1986 without such a bound.</dd></div>
+<div><dt>What stays open</dt><dd>Thomassen’s conjecture for all line graphs, without a bound on the treewidth. A later note extends the result from line graphs to <span class="nb">claw-free</span> networks.</dd></div>
+<div><dt>Evidence</dt><dd>Computer-assisted proof. A written argument uses a list of 5,033 small graphs. Separately written programs check the list; this takes about 12 minutes.<p class="tags"><a href="../../how-this-works/#kinds" title="The argument is written out in full, by AI systems.">written proof</a> <a href="../../how-this-works/#kinds" title="Programs check a finite part of the argument or the data.">computer check</a> </p></dd></div>
+</dl>
+</section>
+
+
+
+
+<section class="pair" aria-labelledby="made">
+<h2 id="made">How it was made and checked</h2>
+<div class="text">
+<p>The proofs, the lists and the programs were found and the note was written by an AI system (Anthropic’s Claude) working under the author’s direction. A second AI system (OpenAI’s GPT-6.3 Astra) refereed the manuscript behind the new parts. It found the three theorems correct, confirmed the finite check with a program of its own, and asked for corrections of the text, which have been made. It then read the revised text and two of the three revised programs and confirmed the theorems again. A separate session of Claude that had not written the text read everything; it found no error in the proofs, confirmed the finite check with one more program, and added missing references. The author is not a mathematician; no human expert has checked the proofs, and the note is not <span class="nb">peer-reviewed</span>. Reports of errors are welcome.</p>
+
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="versions">
+<h2 id="versions">Versions and files</h2>
+<div class="text">
+<ul class="plainlist">
+<li>Version 2.0, 24 December 2026: <a href="https://doi.org/10.5281/zenodo.25595468">10.5281/zenodo.25595468</a>, with all files</li>
+<li>Version 1, replaced: <a href="https://doi.org/10.5281/zenodo.25590046">10.5281/zenodo.25590046</a></li>
+</ul>
+<p>This is version 2. Version 1 (<a href="https://doi.org/10.5281/zenodo.25590046">10.5281/zenodo.25590046</a>) proved that <span class="nb">4-connected</span> line graphs of treewidth at most 6 are hamiltonian and that there is a dominating cycle for carving width at most 5. New are treewidth 7, carving width 6, the prescribed edge and the results on Hamilton-connectedness. These are special cases. The conjecture itself remains open, and we cannot transfer the results to all <span class="nb">4-connected</span> <span class="nb">claw-free</span> graphs of the same treewidth. For treewidth 4 the existence of a hamiltonian cycle already follows from a theorem of Lai (1994) on line graphs of planar graphs. Apart from version 1, we know of no earlier proof of the other results.</p>
+</div>
+</section>
+
+<section class="pair" aria-labelledby="cite">
+<h2 id="cite">How to cite</h2>
+<div class="text">
+<p>Sami Bouchebaba, <cite>Thomassen’s line graph conjecture for treewidth at most seven</cite>, version 2.0, Zenodo, 24 December 2026, <a href="https://doi.org/10.5281/zenodo.25595468">https://doi.org/10.5281/zenodo.25595468</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@misc{bouchebaba2026thomassen-line-graphs,
+  author    = {Bouchebaba, Sami},
+  title     = {{Thomassen&#x27;s line graph conjecture for treewidth at most seven}},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  version   = {2.0},
+  doi       = {10.5281/zenodo.25595468},
+  url       = {https://doi.org/10.5281/zenodo.25595468},
+  note      = {Preprint, not peer-reviewed}
+}
+</code></pre>
+<p><a href="../../../notes/thomassen-line-graphs/thomassen-line-graphs.bib">Download the file</a></p>
+</details>
+<p class="keys"><i>Keywords.</i> line graphs, Hamiltonian cycles, Thomassen’s conjecture, treewidth</p>
+</div>
+</section>
+</article>
+
+<section class="near" aria-labelledby="near">
+<h2 id="near">Related notes</h2>
+<ul class="shelf">
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="o s" fill="none" stroke="#1B1B1A" stroke-width="5.2" vector-effect="non-scaling-stroke" d="M1000 737l-360-54M1000 737l360-54M1000 737l-296 182M1000 737l296 182M1786 720l-426-37M1786 720l-199 349M1786 720l0 699M1296 919l64-236M1296 919l0 301M1296 919l291 150M1786 1419l-199-350M1786 1419l-563 481M1786 1419l-426 36M1786 1419l-639 265M1296 1220l-296 181M1296 1220l291-151M1296 1220l64 235M1000 1401l-296-181M1000 1401l360 54M1000 1401l-360 54M214 1419l199-350M214 1419l0-699M214 1419l426 36M704 1220l0-301M704 1220l-64 235M704 1220l-291-151M214 720l199 349M214 720l426-37M704 919l-64-236M704 919l-291 150M777 239l-137 444M777 239l76 216M777 239l446 0M777 239l-563 481M853 455l370-216M853 455l-639 265M853 455l-213 228M853 455l294 0M1223 239l137 444M1223 239l563 481M1223 239l-76 216M1147 455l213 228M1147 455l639 265M1223 1900l-446 0M1223 1900l137-445M1223 1900l-76-216M1147 1684l-370 216M1147 1684l-294 0M1147 1684l213-229M777 1900l-563-481M777 1900l76-216M777 1900l-137-445M853 1684l-639-265M853 1684l-213-229"/><path class="cB s" fill="none" stroke="#A6C3D8" stroke-width="2.6" vector-effect="non-scaling-stroke" d="M1000 737l-360-54M1000 737l360-54M1000 737l-296 182M1000 737l296 182M1786 720l-426-37M1786 720l-199 349M1786 720l0 699M1296 919l64-236M1296 919l0 301M1296 919l291 150M1786 1419l-199-350M1786 1419l-563 481M1786 1419l-426 36M1786 1419l-639 265M1296 1220l-296 181M1296 1220l291-151M1296 1220l64 235M1000 1401l-296-181M1000 1401l360 54M1000 1401l-360 54M214 1419l199-350M214 1419l0-699M214 1419l426 36M704 1220l0-301M704 1220l-64 235M704 1220l-291-151M214 720l199 349M214 720l426-37M704 919l-64-236M704 919l-291 150M777 239l-137 444M777 239l76 216M777 239l446 0M777 239l-563 481M853 455l370-216M853 455l-639 265M853 455l-213 228M853 455l294 0M1223 239l137 444M1223 239l563 481M1223 239l-76 216M1147 455l213 228M1147 455l639 265M1223 1900l-446 0M1223 1900l137-445M1223 1900l-76-216M1147 1684l-370 216M1147 1684l-294 0M1147 1684l213-229M777 1900l-563-481M777 1900l76-216M777 1900l-137-445M853 1684l-639-265M853 1684l-213-229"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M413 1069l-199-349 563-481 76 216-213 228 64 236 296-182 296 182 64-236-213-228 76-216 563 481-199 349 199 350-563 481-76-216 213-229-64-235-296 181-296-181-64 235 213 229-76 216-563-481z"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M413 1069l-199-349 563-481 76 216-213 228 64 236 296-182 296 182 64-236-213-228 76-216 563 481-199 349 199 350-563 481-76-216 213-229-64-235-296 181-296-181-64 235 213 229-76 216-563-481z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M359 1069a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1533 1069a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM160 720a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1732 1419a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM723 239a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1169 1900a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM799 455a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1093 1684a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM586 683a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1306 1455a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM650 919a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1242 1220a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM946 737a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM946 1401a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1242 919a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM650 1220a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1306 683a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM586 1455a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1093 455a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM799 1684a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1169 239a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM723 1900a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1732 720a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM160 1419a54 54 0 1 0 108 0a54 54 0 1 0-108 0z"/></svg>
+
+</div>
+<p class="no"><span>No. 26</span> <span>24 December 2026</span></p>
+<h3><a href="../matthews-sumner-claw-free/">Round trips in <span class="nb">claw-free</span> networks</a></h3>
+<p class="q"><i>The claim.</i> Every <span class="nb">4-connected</span> <span class="nb">claw-free</span> graph of treewidth at most 7 has a Hamiltonian cycle. Matthews and Sumner conjectured this without a bound on the treewidth in 1984; that remains open.</p>
+</li>
+</ul>
+</section>
+<nav class="onward" aria-label="More notes">
+<p>Newer: <a href="../przytycki-3-bridge-links/">Untangling directed links with two kinds of moves</a></p>
+<p>Older: <a href="../many-orthogonal-chains/">Many ways to split subsets into chains</a></p>
+<p><a href="../">All 35 notes</a></p>
+</nav>
+</main>
+<footer class="foot">
+<div class="cols">
+<div>
+<p><b>Sami Bouchebaba</b><br>Texts, programs and pictures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+</div>
+<ul>
+<li><a href="../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../feed.xml">Feed of new notes</a></li>
+</ul>
+<p class="fine">Every model is computed from the data or the statements of its note, or from an example that its caption names. It is an illustration, not a proof. The site sets no cookies and loads nothing from other sites. Typeface: TeX Gyre Schola.</p>
+</div>
+</footer>
+</body>
+</html>

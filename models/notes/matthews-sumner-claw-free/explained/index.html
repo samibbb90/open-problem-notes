@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Round trips in claw-free networks | Open Problems in Mathematics</title>
+<meta name="description" content="An illustrated explanation. Not peer-reviewed. Every 4-connected claw-free graph of treewidth at most 7 has a Hamiltonian cycle. Matthews and Sumner conjectured this without a bound on the treewidth in 1984; that remains open.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/matthews-sumner-claw-free/explained/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Round trips in claw-free networks">
+<meta property="og:description" content="An illustrated explanation. Not peer-reviewed. Every 4-connected claw-free graph of treewidth at most 7 has a Hamiltonian cycle. Matthews and Sumner conjectured this without a bound on the treewidth in 1984; that remains open.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/models/notes/matthews-sumner-claw-free/explained/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/models/share/matthews-sumner-claw-free.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Matthews–Sumner conjecture for graphs of treewidth at most seven">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191A" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.className="js";try{var c={print:"light",plate:"dark"}[localStorage.getItem("sheet")];if(c)document.documentElement.dataset.colours=c}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="../../../assets/icon.svg">
+<link rel="preload" href="../../../assets/fonts/notes-schola-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../assets/fonts/notes-schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/site.css?v=a7f2c6d2">
+<script defer src="../../../assets/site.js?v=a7f2c6d2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+<a class="name" href="../../../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+<span>Open Problems in Mathematics</span></a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../../" aria-current="true">Notes</a></li>
+<li><a href="../../../how-this-works/">How this works</a></li>
+<li><a href="../../../for-experts/">For experts</a></li>
+<li><a href="../../../about/">About</a></li>
+</ul>
+</nav>
+<nav class="designs" aria-label="Design of this site">
+<span aria-hidden="true">Design</span>
+<ul>
+<li><a href="../../../../notes/matthews-sumner-claw-free/explained/"><svg class="ball" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6" d="M5 50a45 45 0 1 0 90 0a45 45 0 1 0-90 0z"/><path fill="none" stroke="currentColor" stroke-width="5.5" d="M21 20Q50 34 79 20M8 37Q50 60 92 37M6 55Q50 82 94 55M15 75Q50 96 85 75"/></svg>
+Engraving</a></li>
+<li><a href="./" aria-current="true"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<button class="lamp" type="button" aria-label="Dark colours" aria-pressed="false" title="Light or dark colours" hidden></button>
+</header>
+<main id="main" class="paper explained">
+<div class="note">
+<header class="title">
+<p class="no"><span>No. 26</span> <a href="../">Explained with pictures</a></p>
+<h1>Round trips in claw-free networks</h1>
+<p class="friendly">This page explains the note <a href="../">The <span class="nb">Matthews–Sumner</span> conjecture for graphs of treewidth at most seven</a>.</p>
+</header>
+<div class="side">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="o s" fill="none" stroke="#1B1B1A" stroke-width="5.2" vector-effect="non-scaling-stroke" d="M1000 737l-360-54M1000 737l360-54M1000 737l-296 182M1000 737l296 182M1786 720l-426-37M1786 720l-199 349M1786 720l0 699M1296 919l64-236M1296 919l0 301M1296 919l291 150M1786 1419l-199-350M1786 1419l-563 481M1786 1419l-426 36M1786 1419l-639 265M1296 1220l-296 181M1296 1220l291-151M1296 1220l64 235M1000 1401l-296-181M1000 1401l360 54M1000 1401l-360 54M214 1419l199-350M214 1419l0-699M214 1419l426 36M704 1220l0-301M704 1220l-64 235M704 1220l-291-151M214 720l199 349M214 720l426-37M704 919l-64-236M704 919l-291 150M777 239l-137 444M777 239l76 216M777 239l446 0M777 239l-563 481M853 455l370-216M853 455l-639 265M853 455l-213 228M853 455l294 0M1223 239l137 444M1223 239l563 481M1223 239l-76 216M1147 455l213 228M1147 455l639 265M1223 1900l-446 0M1223 1900l137-445M1223 1900l-76-216M1147 1684l-370 216M1147 1684l-294 0M1147 1684l213-229M777 1900l-563-481M777 1900l76-216M777 1900l-137-445M853 1684l-639-265M853 1684l-213-229"/><path class="cB s" fill="none" stroke="#A6C3D8" stroke-width="2.6" vector-effect="non-scaling-stroke" d="M1000 737l-360-54M1000 737l360-54M1000 737l-296 182M1000 737l296 182M1786 720l-426-37M1786 720l-199 349M1786 720l0 699M1296 919l64-236M1296 919l0 301M1296 919l291 150M1786 1419l-199-350M1786 1419l-563 481M1786 1419l-426 36M1786 1419l-639 265M1296 1220l-296 181M1296 1220l291-151M1296 1220l64 235M1000 1401l-296-181M1000 1401l360 54M1000 1401l-360 54M214 1419l199-350M214 1419l0-699M214 1419l426 36M704 1220l0-301M704 1220l-64 235M704 1220l-291-151M214 720l199 349M214 720l426-37M704 919l-64-236M704 919l-291 150M777 239l-137 444M777 239l76 216M777 239l446 0M777 239l-563 481M853 455l370-216M853 455l-639 265M853 455l-213 228M853 455l294 0M1223 239l137 444M1223 239l563 481M1223 239l-76 216M1147 455l213 228M1147 455l639 265M1223 1900l-446 0M1223 1900l137-445M1223 1900l-76-216M1147 1684l-370 216M1147 1684l-294 0M1147 1684l213-229M777 1900l-563-481M777 1900l76-216M777 1900l-137-445M853 1684l-639-265M853 1684l-213-229"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M413 1069l-199-349 563-481 76 216-213 228 64 236 296-182 296 182 64-236-213-228 76-216 563 481-199 349 199 350-563 481-76-216 213-229-64-235-296 181-296-181-64 235 213 229-76 216-563-481z"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M413 1069l-199-349 563-481 76 216-213 228 64 236 296-182 296 182 64-236-213-228 76-216 563 481-199 349 199 350-563 481-76-216 213-229-64-235-296 181-296-181-64 235 213 229-76 216-563-481z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M359 1069a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1533 1069a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM160 720a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1732 1419a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM723 239a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1169 1900a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM799 455a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1093 1684a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM586 683a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1306 1455a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM650 919a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1242 1220a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM946 737a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM946 1401a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1242 919a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM650 1220a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1306 683a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM586 1455a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1093 455a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM799 1684a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1169 239a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM723 1900a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM1732 720a54 54 0 1 0 108 0a54 54 0 1 0-108 0zM160 1419a54 54 0 1 0 108 0a54 54 0 1 0-108 0z"/></svg>
+
+</div>
+<div class="label">
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+<p class="go"><a class="button" href="../">The page of the note</a></p>
+<p class="go"><a href="../../../../notes/matthews-sumner-claw-free/matthews-sumner-claw-free.pdf">PDF, 22 pages</a></p>
+</div>
+</div>
+<figure class="abstract screen">
+<video controls muted loop playsinline preload="none" width="1280" height="720" poster="../../../../notes/matthews-sumner-claw-free/still.jpg" aria-label="Animation without sound. A ring-shaped network of 24 blue points. A claw, that is, one point with three neighbours and no links among them, is laid on it in two places; each time two of its three toes are linked, shown in gold. Three points are taken away, and a light still runs through all the others. Then a gold round trip visits all 24 points, and the network opens until this trip is a circle.">
+<source src="../../../../notes/matthews-sumner-claw-free/animation.mp4" type="video/mp4">
+</video>
+<figcaption><p>A network of 24 points that obeys two rules, and a round trip through all its points. At the end the same network is drawn with the trip as a circle; only the links matter. Simplified: this is an easy example, made by us, and the film tries the claw in only two of 168 places and takes away three points in only one of 2,024 ways (our program checks all). It illustrates the result; it does not prove it.</p></figcaption>
+</figure>
+</div>
+<div class="text long">
+<h2 id="the-question">The question</h2>
+<p>A network has points, and some pairs of them are linked. A <strong>round trip</strong> follows the links, visits every point exactly once and returns to its start. Could two simple rules guarantee that there is one?</p>
+<ol>
+<li><strong>No claws:</strong> of any three neighbours of a point, at least two are linked with each other.</li>
+<li><strong><span class="nb">4-connected</span>:</strong> there are at least five points, and the network stays in one piece if any three points are taken away.</li>
+</ol>
+<p>M. M. Matthews and D. P. Sumner <a href="https://doi.org/10.1002/jgt.3190080116">conjectured in 1984</a> that these two rules are always enough. <strong>In general, this is still open.</strong></p>
+<p>The second rule alone is not enough: link each of four points with each of five others, and there is no round trip.</p>
+<h2 id="the-result">The result</h2>
+<p>The note claims:</p>
+<blockquote><p><strong>Every network that obeys both rules and has treewidth at most 7 has a round trip.</strong></p></blockquote>
+<p>For specialists: every <span class="nb">4-connected</span> <span class="nb">claw-free</span> graph of treewidth at most 7 is hamiltonian (Theorem 1, with a computer-assisted proof).</p>
+<p><em>Treewidth</em> at most 7 means that groups of at most 8 points, arranged like a tree, cover the network: every link lies inside a group, and the groups that contain the same point hang together. Such a network can be very long, but it must be narrow.</p>
+<ul>
+<li><strong>Our <a href="https://doi.org/10.5281/zenodo.25595468">earlier note</a></strong> treats <em>line graphs</em>, a special kind of <span class="nb">claw-free</span> networks. The new theorem contains its result on round trips.</li>
+<li><strong>Theorem 3:</strong> the conjecture for bounded treewidth and the <em>dominating cycle conjecture</em> for cubic graphs of bounded width imply each other, with explicit bounds.</li>
+</ul>
+<h2 id="the-main-idea">The main idea</h2>
+<ol>
+<li>By a theorem of Ryjáček, one can add links to a <span class="nb">claw-free</span> network, without changing whether it has a round trip, until it is a line graph: its points are the edges of another graph <em>H</em>, linked if they share an end.</li>
+<li>It is then enough to find a closed walk in <em>H</em> that uses no edge twice and contains an end of every edge.</li>
+<li>But the new links can make the treewidth as large as you like, so the note covers the original network with groups, as economically as possible. Then the groups that contain a given point form a path, because three ends would give a claw.</li>
+<li>Each point of <em>H</em> is split into several, one for every place where such a path ends. After some repairs this gives a <em>cubic</em> graph (three edges at every point) that can be put together part by part, with never more than six edges leading out of a part.</li>
+<li>What matters about a part is how a cycle can pass through it, and it is enough to know the worst parts: 3,728 small graphs. A computer checks that two of them, joined in any way that can occur, are never worse than some graph of the list.</li>
+</ol>
+<h2 id="written-argument--checked-by-programs">Written argument / checked by programs</h2>
+<p><strong>Written argument:</strong></p>
+<ul>
+<li>the whole main idea except its last sentence (Sections 3 to 10 of the note; steps 1 and 2 use known theorems);</li>
+<li>for treewidth at most 5 the whole theorem (one argument is in the earlier note), and Theorem 3.</li>
+</ul>
+<p><strong>Checked by programs:</strong></p>
+<ul>
+<li>for treewidth 7: 37,043,260,132 ways to join two parts, and 96 last steps, checked by two C++ programs with different methods;</li>
+<li>for treewidth at most 6: a list of 29 graphs is enough, with 209,277 joins and 96 last steps; a Python program checks this, too.</li>
+</ul>
+<h2 id="check-it-yourself">Check it yourself</h2>
+<p>You need Python 3.8 or later, a C++ compiler (macOS: the Xcode command line tools; Linux: g++ or clang) and 1 GB of free memory. Download or clone the repository, open a terminal in <code>notes/claw-free-treewidth-7</code>, and run:</p>
+<pre><code>python3 zenodo/check_small.py &amp;&amp;
+c++ -O3 -std=c++17 zenodo/check_columns.cpp -o /tmp/check_columns &amp;&amp;
+/tmp/check_columns zenodo/pieces_w6_short.txt 6</code></pre>
+<p>This takes about 90 seconds on an Apple M1 Max (tested on macOS with Python 3.9 and 3.12). The output, shortened:</p>
+<pre><code>...
+PASS
+W = 6
+pieces with 4 ports                                    4
+pieces with 5 ports                                   27
+pieces with 6 ports                                 3697
+...
+joins                                        37043260132
+...
+closings with K2                                      96
+...
+failures                                               0
+PASS</code></pre>
+<p>The first <code>PASS</code> is for treewidth at most 6, the second one for treewidth 7. For the other method, write <code>check_groups</code> instead of <code>check_columns</code> (two minutes). No <code>PASS</code> says anything about the written argument, about 16 pages.</p>
+<h2 id="what-is-not-claimed">What is not claimed</h2>
+<ul>
+<li><strong>The general conjecture.</strong> It is open. If the note is right, a counterexample must have treewidth at least 8. We have not tried treewidth 8; it would need a new list.</li>
+<li><strong>Paths.</strong> The note does not claim that any two points are the ends of a path through all points.</li>
+</ul>
+<h2 id="earlier-work-and-credit">Earlier work and credit</h2>
+<ul>
+<li><strong>Step 1:</strong> <a href="https://doi.org/10.1006/jctb.1996.1732">Z. Ryjáček (1997)</a>. It follows that the conjecture is equivalent to that of <a href="https://doi.org/10.1002/jgt.3190100308">C. Thomassen (1986)</a> on line graphs. <strong>Step 2:</strong> <a href="https://doi.org/10.4153/CMB-1965-051-3">F. Harary and C. St. J. A. <span class="nb">Nash-Williams</span> (1965)</a>.</li>
+<li><strong>Cubic graphs:</strong> <a href="https://doi.org/10.1016/S0167-5060(08">H. Fleischner and B. Jackson</a>70458-8) showed that the dominating cycle conjecture, due to P. Ash and B. Jackson, is equivalent, too.</li>
+<li><strong>Known for any treewidth:</strong> <span class="nb">claw-free</span> networks that are <span class="nb">7-connected</span> (<a href="https://doi.org/10.1016/0012-365X(91">S. Zhan, 1991</a>90401-M), with step 1), or <span class="nb">5-connected</span> with at least six links at every point (<a href="https://arxiv.org/abs/1009.3754">T. Kaiser and P. Vrána, 2012</a>).</li>
+</ul>
+<p>Apart from our earlier note on line graphs, we know of no earlier proof of Theorem 1 (searched on 24 December 2026).</p>
+<h2 id="questions-for-an-expert">Questions for an expert</h2>
+<ol>
+<li><strong>Is it new?</strong> Does the theorem, even for treewidth 5 or 6, follow quickly from known results?</li>
+<li><strong>Lemma 11</strong> (page 8): at a vertex of degree at least 6, two edges can be split off without creating a small edge cut, or the closed walk that we need exists already. Is this known? The proof takes two pages.</li>
+<li><strong>Lemma 14, step (f)</strong> (page 16, less than a page): do the exchanges always come to an end? One of the AI readers found this unclear in an earlier manuscript, and it was rewritten.</li>
+</ol>
+<p>If you can answer one of them, please <a href="https://github.com/samibbb90/open-problem-notes/issues">open an issue</a>. One sentence is enough.</p>
+</div>
+</main>
+<footer class="foot">
+<div class="cols">
+<div>
+<p><b>Sami Bouchebaba</b><br>Texts, programs and pictures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+</div>
+<ul>
+<li><a href="../../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../../feed.xml">Feed of new notes</a></li>
+</ul>
+<p class="fine">Every model is computed from the data or the statements of its note, or from an example that its caption names. It is an illustration, not a proof. The site sets no cookies and loads nothing from other sites. Typeface: TeX Gyre Schola.</p>
+</div>
+</footer>
+</body>
+</html>

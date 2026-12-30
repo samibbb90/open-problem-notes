@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Covering a sphere with equal caps | Open Problems in Mathematics</title>
+<meta name="description" content="An illustrated explanation. Not peer-reviewed. Arrangements of 62, 63, 65, 67, 81 and 96 equal caps that cover the sphere, with smaller caps than the best ones listed on 23 December 2026. They are not claimed to be optimal.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/sphere-coverings/explained/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Covering a sphere with equal caps">
+<meta property="og:description" content="An illustrated explanation. Not peer-reviewed. Arrangements of 62, 63, 65, 67, 81 and 96 equal caps that cover the sphere, with smaller caps than the best ones listed on 23 December 2026. They are not claimed to be optimal.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/notes/sphere-coverings/explained/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/share/sphere-coverings.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Improved best-known coverings of the sphere by N equal caps for 6 values of N: exact certificates and verification programs">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F6F5">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15110E">
+<link rel="icon" type="image/svg+xml" href="../../../assets/icon.svg">
+<link rel="preload" as="font" type="font/woff2" href="../../../assets/fonts/text.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../../../assets/fonts/display.woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/site.css?v=beef72bb">
+<script>try{var t=localStorage.getItem("sheet");if((t=="print"||t=="plate")&&!matchMedia("(forced-colors:active)").matches)document.documentElement.dataset.sheet=t}catch(e){}</script>
+<script src="../../../assets/site.js?v=beef72bb" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top page">
+<nav class="versions" aria-label="Two versions of this site">
+<ul>
+<li><a class="engraving" href="./" aria-current="true"><svg class="sign" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.6" fill="none" stroke="currentColor" stroke-width="1.2"/><path fill="currentColor" d="M2.4 7.2C6 8.6 12 8.3 16.9 5l.5.9C12.4 9 6.200 9.200 2.200 7.900zM1.500 10.500C6 12 13 11.700 18.300 8.200l.2 1.300C13.300 13 6 13 1.600 11.300zM2.300 13.900C6.500 15.200 13.300 14.800 18.300 11.700l-.6 1.900C13 16.300 6.700 16.300 2.900 15zM5 16.900C8.500 17.600 12.800 17.200 16.400 15.300 13 18.700 8 19 5 16.900z"/></svg>
+Engraving</a></li>
+<li><a class="models" href="../../../models/notes/sphere-coverings/explained/"><svg class="sign" viewBox="4 4 92 92" aria-hidden="true"><path fill="#A6C3D8" d="M50 50V4L10.200 73z"/><path fill="#F3D793" d="M50 50l39.800 23L50 4z"/><path fill="#EDAC9E" d="M50 50L10.200 73h79.600z"/><path fill="#2F6690" d="M50 4L10.200 27v46z"/><path fill="#E0A526" d="M50 4l39.800 69V27z"/><path fill="#C4432E" d="M10.200 73L50 96l39.800-23z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<a class="home" href="../../../">Open Problems in Mathematics</a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../../" class="inside">Notes</a></li>
+<li><a href="../../../how-this-works/">How this works</a></li>
+<li><a href="../../../for-experts/">For experts</a></li>
+<li><a href="../../../about/">About</a></li>
+</ul>
+</nav>
+<div class="lamp" role="group" aria-label="Light or dark" hidden>
+<button type="button" data-sheet="print" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.4"/><path d="M8 .8v2M8 13.2v2M.8 8h2M13.2 8h2M2.9 2.9l1.4 1.4M11.7 11.7l1.4 1.4M2.9 13.1l1.4-1.4M11.7 4.3l1.4-1.4"/></svg><span>Light</span></button>
+<button type="button" data-sheet="plate" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.6 10.2A6.1 6.1 0 0 1 5.8 2.4a6.1 6.1 0 1 0 7.8 7.8z"/></svg><span>Dark</span></button>
+</div>
+</header>
+<main id="main">
+<div class="page essay opening-of-essay">
+<h1>Covering a sphere with equal caps</h1>
+<p class="friendly">An illustrated explanation of the note <a href="../">Improved <span class="nb">best-known</span> coverings of the sphere by N equal caps for 6 values of N: exact certificates and verification programs</a></p>
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+</div>
+<section class="band film">
+<figure class="page">
+<figcaption><p>Equal caps grow around the 62 published points; coral is what no cap covers yet. The round lens on the right shows two of the last gaps 4.5 times larger, and small rings mark all of them. At 16.4848348° they close, all at the same moment. Simplified: only the front half of the ball is drawn. The picture illustrates the result; it does not prove it.</p></figcaption>
+<div class="screen">
+<video controls muted loop playsinline preload="none" width="1280" height="720" poster="../still.jpg" aria-label="Animation without sound. A coral ball with 62 white points. Equal blue caps grow around the points. A round lens beside the ball magnifies two of the last gaps, and small rings mark all of them. At the cap radius 16.4848348 degrees all the last gaps close at the same moment, and the whole ball is blue. Three equal gold lines lead from one of the last spots to its three nearest points.">
+<source src="../animation.mp4" type="video/mp4">
+</video>
+</div>
+</figure>
+</section>
+<div class="page essay">
+<div class="margin">
+<h2 id="the-question">The question</h2>
+<p>Put 62 points on a ball and draw a round cap around each of them. All caps have the same size. If they are big enough, they cover the whole ball. <strong>Where should the points be, so that the caps can be as small as possible?</strong></p>
+<p>The size of a cap is the angle between its middle and its rim, seen from the centre of the ball. The smallest size with which the caps around given points cover the ball is called the <em>covering radius</em> of these points. Think of 62 fire stations on a round planet: the covering radius is the distance from the worst placed house to its nearest station. Smaller is better.</p>
+<p>One can ask this for every number of points. For the numbers in this note, we know of no proof that any arrangement is the best possible one. What exists is a <a href="https://cohn.mit.edu/sloane/">record table</a> with the best arrangements found so far, for 4 to 130 points. R.&nbsp;H.&nbsp;Hardin, N.&nbsp;J.&nbsp;A.&nbsp;Sloane and W.&nbsp;D.&nbsp;Smith computed it in 1994, and Henry Cohn maintains it today.</p>
+<h2 id="the-result">The result</h2>
+<p>For six numbers of points, the note gives an arrangement with a smaller covering radius than the one in the table of 23 December 2026:</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Points</th><th scope="col">This&nbsp;note</th><th scope="col">Before</th><th scope="col">Gain</th><th scope="col">Old&nbsp;value&nbsp;found&nbsp;by</th></tr></thead>
+<tbody>
+<tr><td>62</td><td><strong>16.4848348°</strong></td><td>16.4906597°</td><td>0.0058°</td><td>Hardin,&nbsp;Sloane&nbsp;and&nbsp;Smith,&nbsp;1994</td></tr>
+<tr><td>63</td><td><strong>16.3619582°</strong></td><td>16.3635589°</td><td>0.0016°</td><td>VerifyHash,&nbsp;2026</td></tr>
+<tr><td>65</td><td><strong>16.1091619°</strong></td><td>16.1114062°</td><td>0.0022°</td><td>Hardin,&nbsp;Sloane&nbsp;and&nbsp;Smith,&nbsp;1994</td></tr>
+<tr><td>67</td><td><strong>15.8547005°</strong></td><td>15.8581808°</td><td>0.0035°</td><td>Hardin,&nbsp;Sloane&nbsp;and&nbsp;Smith,&nbsp;1994</td></tr>
+<tr><td>81</td><td><strong>14.3647923°</strong></td><td>14.3685811°</td><td>0.0038°</td><td>Henry&nbsp;Cohn,&nbsp;2026</td></tr>
+<tr><td>96</td><td><strong>13.2090760°</strong></td><td>13.2112887°</td><td>0.0022°</td><td>Hardin,&nbsp;Sloane&nbsp;and&nbsp;Smith,&nbsp;1994</td></tr>
+</tbody>
+</table></div>
+<p>The radii are rounded up, as in the table. <strong>The gains are tiny</strong>, less than 0.04 % of the radius. On a ball as big as the Earth, each of the 62 caps would have a radius of about 1833 km, and the gain would be about 650 metres.</p>
+<p>Four of the six old values had stood since 1994. The new ones are records, not final answers: a better arrangement may exist for each of the six numbers. This has already happened for 65 and 67: on 30 December 2026 the table listed 16.1091204° and 15.8529825°, both found by <a href="https://github.com/arunkishore/sphere-coverings">Arun Kishore Ramakrishnan</a>. The other four were still listed. A listing is not a peer review (see <a href="../">Status</a>).</p>
+<h2 id="the-main-idea">The main idea</h2>
+<p>The ball has infinitely many spots, but only finitely many of them matter.</p>
+<ol>
+<li>Let the caps grow, and look at a spot that is covered last. It has at least three nearest points, all equally far away: with only one or two, a small step would lead to a spot that is even farther from its nearest point.</li>
+<li>So this last spot is the centre of a circle through three of the points, with no point inside. In the film, the three gold lines at the end are radii of such a circle.</li>
+<li>There are only finitely many such circles, one for each triangle of the <em>convex hull</em>, the solid with flat faces that has the points as its corners. For 62 points there are 120.</li>
+<li>The covering radius is the radius of the largest of these circles, because the centre of each circle is a spot whose nearest points are exactly one radius away. For 62 points, 94 circles are equally large (up to <span class="nb">10<sup>−12</sup> degrees</span>, see <a href="https://github.com/samibbb90/open-problem-notes/blob/main/notes/sphere-coverings/animation/gaps.py">gaps.py</a>); that is why so many gaps close together in the film.</li>
+<li>All coordinates are fractions, and every point lies exactly on the sphere, so a computer can find the largest circle without any rounding. Only the last step, the comparison with a value in degrees, uses safe lower and upper bounds for π and the cosine.</li>
+</ol>
+<p>A computer search found the arrangements: it improved one, disturbed it, and improved it again, many times.</p>
+<h2 id="written-argument--checked-by-programs">Written argument / checked by programs</h2>
+<p><strong>Written argument</strong>, in Section 3 of the <a href="https://github.com/samibbb90/open-problem-notes/blob/main/notes/sphere-coverings/zenodo/NOTE.md">note</a>:</p>
+<ul>
+<li>the covering radius is the radius of the largest circle (steps 1 to 4; this is a classical fact);</li>
+<li>the bounds for π and for the cosine are safe (step 5).</li>
+</ul>
+<p><strong>Checked by programs</strong>, with exact fractions, for each of the six arrangements:</p>
+<ul>
+<li>every point lies exactly on the sphere;</li>
+<li>the centre of the ball lies strictly inside the solid (the classical fact needs this);</li>
+<li>the list of triangles is complete, and no point lies inside one of the circles;</li>
+<li>the covering radius lies in an interval about <span class="nb">2·10<sup>−11</sup> degrees</span> wide, below the table value of 23 December 2026.</li>
+</ul>
+<p>Two programs do this in different ways. One, in Python, checks a given list of triangles. The other, in Ruby, finds the triangles without this list: it tests every triple of points, 142,880 of them for 96 points.</p>
+<h2 id="check-it-yourself">Check it yourself</h2>
+<p>First download the repository (green button <strong>Code</strong> on its main page, then <em>Download ZIP</em>) and unpack it, or clone it. You need Python 3.6 or later and Ruby 2.5 or later, but no extra packages. (Ruby is part of macOS; on Debian or Ubuntu, <code>sudo apt install ruby</code> installs it.) Then open a terminal in the folder <code>notes/sphere-coverings</code> and run:</p>
+<pre><code>sh unpacked/sphere_coverings_6_records_v1/reproduce.sh</code></pre>
+<p>This takes 23 seconds on an Apple M1 Max (tested on macOS with Python 3.9 and 3.12 and Ruby 2.6). The output, shortened:</p>
+<pre><code>reproduce.sh: 6 improved coverings of the sphere by N equal caps (deposit version 1.0)
+...
+PASS integrity: all 31 files listed in SHA256SUMS have the recorded SHA-256
+PASS N=62 V1 exact: R* in [16.4848347680457, 16.4848347680657] deg; ...
+PASS N=62 V2 exact: R* in [16.48483476804567, 16.48483476806568] deg; ...
+...
+ALL PASS (25 of 25 checks)</code></pre>
+<p><code>R*</code> is the covering radius, V1 is the Python program, and V2 is the Ruby program. The full output goes to a new folder <code>reproduce_logs</code> next to the script; you can delete it afterwards.</p>
+<p>Without Ruby, the Python program can check one arrangement alone, in less than a second:</p>
+<pre><code>cd unpacked/sphere_coverings_6_records_v1
+python3 verify/V1/verify_cover.py certificates/exact/N62_points_exact.txt \
+    certificates/triangles/N62_triangles.txt 16.4906597</code></pre>
+<p>The number at the end is the old table value, and the last line of the output ends with <code>BEATS RECORD BY MARGIN</code>.</p>
+<p>These programs show that the listed points cover the sphere with smaller caps than the old arrangement. They do not show that no better arrangement exists.</p>
+<h2 id="what-is-not-claimed">What is not claimed</h2>
+<ul>
+<li><strong>Best possible.</strong> We claim this for none of the six arrangements. Longer searches would probably improve several of them.</li>
+<li><strong>Other numbers of points.</strong> The note claims nothing about them.</li>
+<li><strong>Priority.</strong> The comparison is with one table. The AI systems also searched arXiv, Zenodo, GitHub and the web, but they did not read the older literature on covering a sphere with equal circles. If a covering that is at least as good was published there, that row is not a new record.</li>
+<li><strong>A check by a person.</strong> As far as we know, no human has checked the programs. The two programs were written separately, but by the same AI system (Claude); they read the same data and rely on the same classical fact (step 4).</li>
+</ul>
+<h2 id="earlier-work-and-credit">Earlier work and credit</h2>
+<ul>
+<li><strong>The table:</strong> R.&nbsp;H.&nbsp;Hardin, N.&nbsp;J.&nbsp;A.&nbsp;Sloane and W.&nbsp;D.&nbsp;Smith computed the coverings in 1994. <a href="https://cohn.mit.edu/sloane/">Henry Cohn</a> maintains the table and improved ten of its rows in 2026, among them the rows for 63 and 81 points. The coordinates are in the <a href="https://hdl.handle.net/1721.1/147004">data set</a> of the table.</li>
+<li><strong>63 points:</strong> <a href="https://doi.org/10.5281/zenodo.25500116">VerifyHash</a> (21 December 2026) improved the rows for 63, 64 and 104 points. Our arrangement of 63 points is a little better again.</li>
+<li><strong>Other numbers of points:</strong> <a href="https://github.com/SteveAltes/equal-cap-sphere-coverings">Steve Altes and Remy Altes, with Perplexity Computer</a> (20 December 2026), improved the rows for 85, 87, 93, 95, 100, 102, 106, 115, 116, 120 and 127 points.</li>
+<li><strong>Exact values:</strong> <a href="https://arxiv.org/abs/2008.04441">R. L. Rathbun</a> (2020) gives algebraic numbers for the <span class="nb">best-known</span> coverings with some numbers of points.</li>
+</ul>
+<h2 id="questions-for-an-expert">Questions for an expert</h2>
+<ol>
+<li><strong>Is it new?</strong> Do you know a paper or a list with a covering radius for 62, 63, 81 or 96 points that is as small as ours, or smaller? (For 65 and 67 points, there is one now; see above.)</li>
+<li><strong>Can it be improved?</strong> The six arrangements are already the end of a local optimisation, so a local optimiser that starts from them will probably not get further. Does your global search, with big jumps, find a smaller radius for one of the six numbers? Our <a href="https://github.com/samibbb90/open-problem-notes/tree/main/notes/sphere-coverings/unpacked/sphere_coverings_6_records_v1/certificates/decimal40">files with 40 decimals</a> have the same format as the data set of the table.</li>
+<li><strong>Is the proof complete?</strong> It is in Section 3 of the note and is short. The point to look at is the upper bound for the Python program (V1): a closed surface of triangles that all have the same orientation, seen from the centre, covers every direction at least once. Is the degree argument for this complete as written?</li>
+</ol>
+<p>If you can answer one of them, please <a href="https://github.com/samibbb90/open-problem-notes/issues">open an issue</a>. One sentence is enough.</p>
+</div>
+</div>
+</main>
+<footer class="colophon">
+<svg class="rule" viewBox="0 0 272 7" width="272" height="7" aria-hidden="true"><path d="M0 3.5C70 3.3 110 .5 136 .5S202 3.3 272 3.5C202 3.7 162 6.5 136 6.5S70 3.7 0 3.5z"/></svg>
+<div class="page columns">
+<ul class="links">
+<li><a href="../../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../feed.xml">Feed</a></li>
+</ul>
+<div>
+<p>The plates on these pages consist of lines that programs have computed from the mathematics of the notes. Light is the width of a line. In the light version you see the print, in the dark one the copper plate. The plates illustrate the claims; they prove nothing.</p>
+<p>The site has two versions with the same texts. The other one is the <a href="../../../models/notes/sphere-coverings/explained/">Model room</a>.</p>
+<p>Sami Bouchebaba, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Set in Libertinus Serif. This site sets no cookies and loads nothing from other sites.</p>
+</div>
+</div>
+</footer>
+</body>
+</html>

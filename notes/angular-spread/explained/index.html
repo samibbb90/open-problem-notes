@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cubes with bent faces | Open Problems in Mathematics</title>
+<meta name="description" content="An illustrated explanation. Not peer-reviewed. Counterexamples in every dimension from 6 on to Gromov’s conjecture that the angular spread of a convex polytope is at most π, as printed in the main text of the arXiv version. The dimensions 3 to 5 are treated in a later note.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/angular-spread/explained/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cubes with bent faces">
+<meta property="og:description" content="An illustrated explanation. Not peer-reviewed. Counterexamples in every dimension from 6 on to Gromov’s conjecture that the angular spread of a convex polytope is at most π, as printed in the main text of the arXiv version. The dimensions 3 to 5 are treated in a later note.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/notes/angular-spread/explained/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/share/angular-spread.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The angular spread of a convex polytope can exceed π: counterexamples to a conjecture of Gromov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F6F5">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15110E">
+<link rel="icon" type="image/svg+xml" href="../../../assets/icon.svg">
+<link rel="preload" as="font" type="font/woff2" href="../../../assets/fonts/text.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../../../assets/fonts/display.woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/site.css?v=beef72bb">
+<script>try{var t=localStorage.getItem("sheet");if((t=="print"||t=="plate")&&!matchMedia("(forced-colors:active)").matches)document.documentElement.dataset.sheet=t}catch(e){}</script>
+<script src="../../../assets/site.js?v=beef72bb" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top page">
+<nav class="versions" aria-label="Two versions of this site">
+<ul>
+<li><a class="engraving" href="./" aria-current="true"><svg class="sign" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.6" fill="none" stroke="currentColor" stroke-width="1.2"/><path fill="currentColor" d="M2.4 7.2C6 8.6 12 8.3 16.9 5l.5.9C12.4 9 6.200 9.200 2.200 7.900zM1.500 10.500C6 12 13 11.700 18.300 8.200l.2 1.300C13.300 13 6 13 1.600 11.300zM2.300 13.900C6.500 15.200 13.300 14.800 18.300 11.700l-.6 1.900C13 16.300 6.700 16.300 2.900 15zM5 16.900C8.500 17.600 12.800 17.200 16.400 15.300 13 18.700 8 19 5 16.900z"/></svg>
+Engraving</a></li>
+<li><a class="models" href="../../../models/notes/angular-spread/explained/"><svg class="sign" viewBox="4 4 92 92" aria-hidden="true"><path fill="#A6C3D8" d="M50 50V4L10.200 73z"/><path fill="#F3D793" d="M50 50l39.800 23L50 4z"/><path fill="#EDAC9E" d="M50 50L10.200 73h79.600z"/><path fill="#2F6690" d="M50 4L10.200 27v46z"/><path fill="#E0A526" d="M50 4l39.800 69V27z"/><path fill="#C4432E" d="M10.200 73L50 96l39.800-23z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<a class="home" href="../../../">Open Problems in Mathematics</a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../../" class="inside">Notes</a></li>
+<li><a href="../../../how-this-works/">How this works</a></li>
+<li><a href="../../../for-experts/">For experts</a></li>
+<li><a href="../../../about/">About</a></li>
+</ul>
+</nav>
+<div class="lamp" role="group" aria-label="Light or dark" hidden>
+<button type="button" data-sheet="print" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.4"/><path d="M8 .8v2M8 13.2v2M.8 8h2M13.2 8h2M2.9 2.9l1.4 1.4M11.7 11.7l1.4 1.4M2.9 13.1l1.4-1.4M11.7 4.3l1.4-1.4"/></svg><span>Light</span></button>
+<button type="button" data-sheet="plate" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.6 10.2A6.1 6.1 0 0 1 5.8 2.4a6.1 6.1 0 1 0 7.8 7.8z"/></svg><span>Dark</span></button>
+</div>
+</header>
+<main id="main">
+<div class="page essay opening-of-essay">
+<h1>Cubes with bent faces</h1>
+<p class="friendly">An illustrated explanation of the note <a href="../">The angular spread of a convex polytope can exceed π: counterexamples to a conjecture of Gromov</a></p>
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+</div>
+<section class="band film">
+<figure class="page">
+<figcaption><p>An arrow that always stands upright walks over a cube to the opposite side. It turns at every edge, and the bar adds up these angles: 180°. Then every face is bent into a low pyramid, and the arrow walks back. The two big turns (blue) are smaller now, but a zigzag around the tip adds small ones (gold). <strong>In 3D this is not enough:</strong> 173.30°. By symmetry, the other pairs of sides give the same number. The dimensions 4 to 6 cannot be drawn; the film only shows their computed totals, as bars cut at the left. It illustrates the result and does not prove it.</p></figcaption>
+<div class="screen">
+<video controls muted loop playsinline preload="none" width="1280" height="720" poster="../still.jpg" aria-label="Animation without sound. An arrow stands upright on a cube and walks over the top to the opposite side. It turns by 90 degrees at each of two edges, 180 degrees in total. Then every face of the cube is bent into a low pyramid, and the arrow walks back. The two big turns are smaller now, and it makes two small turns on a zigzag around the tip: 173.30 degrees in total. At the end four bars show the totals for the dimensions 3, 4, 5 and 6: 173.30, 176.92, 179.45 and 180.39 degrees. Only the last bar passes the line at 180 degrees.">
+<source src="../animation.mp4" type="video/mp4">
+</video>
+</div>
+</figure>
+</section>
+<div class="page essay">
+<div class="margin">
+<h2 id="the-question">The question</h2>
+<p>Take a body with flat faces and without dents, such as a cube, and walk on it from one face to another, across edges but never over a corner. At every edge your upright direction turns by some angle. The smallest possible sum of these angles is the <em>distance</em> of the two faces. Opposite sides of a cube have the distance <span class="nb">90° + 90° = 180°</span>, or π in radians.</p>
+<p>Other bodies can have many faces. We sort them into sides that lie around the body like those of a cube: left and right, front and back, top and bottom; in <em>n</em> dimensions there are <em>n</em> such pairs. The <em>angular spread</em> of the body is the largest distance that all pairs can have at the same time, with the best sorting. (Page 1 of the note has the exact definition.)</p>
+<p><strong>Can it be larger than π?</strong> Gromov proved in 2022 that it stays below a bound that depends only on the dimension, and conjectured that the best bound is π, the value of the cube.</p>
+<h2 id="the-result">The result</h2>
+<p>The note claims a proof of this statement:</p>
+<blockquote><p><strong>In every dimension <span class="nb"><em>n</em> ≥ 6</span> there is a convex polytope with angular spread larger than π.</strong></p></blockquote>
+<p>(A convex polytope is a body as above, in any dimension.) It also contains:</p>
+<ul>
+<li><strong>An example in dimension 6</strong> with 22,584 faces, described by only seven lists of six numbers (up to order and signs). Its angular spread is at least <span class="nb">π + 0.0068</span>, about 180.39°.</li>
+<li><strong>Very high dimensions:</strong> for <span class="nb"><em>n</em> ≥ 200,000</span> at least 3.55 is possible, about 203°.</li>
+<li><strong>Simple polytopes:</strong> for <span class="nb"><em>n</em> ≥ 117</span> there are examples in which only <em>n</em> faces meet at each corner. So the conjecture does not fail only because of complicated corners.</li>
+</ul>
+<h2 id="the-main-idea">The main idea</h2>
+<ol>
+<li>Bend all faces of the cube a little, and walk from the left side over the top to the right side.</li>
+<li>At each of the two old edges, the arrows on both faces now lean towards each other, each by a small angle δ. So each big turn is smaller by 2δ: we lose 4δ.</li>
+<li>On the top, the arrow leans to the left by δ at first and to the right by δ at the end. Swinging over directly would win back only 2δ.</li>
+<li>But the creases run diagonally. Each small turn tilts the arrow equally strongly in all <span class="nb"><em>n</em> − 1</span> directions of the top, and only one of them is the direction of our walk. So the way must zigzag, and by the theorem of Pythagoras the small turns add up to at least <span class="nb">2δ·√(<em>n</em> − 1)</span>.</li>
+<li>This is more than 4δ if <span class="nb">√(<em>n</em> − 1)</span> is larger than 2, that is, from dimension 6 on.</li>
+</ol>
+<p>This is exact only in the limit of very small bends. The note estimates the error and shows that no other way is shorter.</p>
+<p>The bars in the film are for the bend 1/10 (<a href="https://github.com/samibbb90/open-problem-notes/blob/main/notes/angular-spread/animation/paths.py">paths.py</a> computes them; only dimension 6 is in the note):</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Dimension</th><th scope="col">Faces</th><th scope="col">Angles on a shortest way (small ones: mean)</th><th scope="col">Total</th></tr></thead>
+<tbody>
+<tr><td>3</td><td>24</td><td><span class="nb">2 × 78.579° + 2 × 8.069°</span></td><td>173.30°</td></tr>
+<tr><td>4</td><td>112</td><td><span class="nb">2 × 78.579° + 4 × 4.941°</span></td><td>176.92°</td></tr>
+<tr><td>5</td><td>1,040</td><td><span class="nb">2 × 84.018° + 4 × 2.853°</span></td><td>179.45°</td></tr>
+<tr><td>6</td><td>22,584</td><td><span class="nb">2 × 85.408° + 6 × 1.596°</span></td><td><strong>180.39°</strong></td></tr>
+</tbody>
+</table></div>
+<h2 id="written-argument--checked-by-programs">Written argument / checked by programs</h2>
+<p><strong>Written argument</strong>, in the note:</p>
+<ul>
+<li>all dimensions <span class="nb"><em>n</em> ≥ 6</span>, and the bound <span class="nb">π + 0.0057</span> for the example (Sections 2 to 5);</li>
+<li>3.55 for <span class="nb"><em>n</em> ≥ 200,000</span> (Section 6);</li>
+<li>simple polytopes for all sufficiently large <em>n</em> (Section 7).</li>
+</ul>
+<p><strong>Checked by programs</strong>, with exact numbers:</p>
+<ul>
+<li>simple polytopes for all <span class="nb"><em>n</em> ≥ 117</span>: a check of 116 lists of whole numbers (Section 7);</li>
+<li>a second check of the example in dimension 6, with all its faces. It gives the better bound <span class="nb">π + 0.0068</span> (Section 8).</li>
+</ul>
+<h2 id="check-it-yourself">Check it yourself</h2>
+<p>You need Python 3.8 or later. Download the repository (on its main page: Code, then Download ZIP), open a terminal in the folder <code>notes/angular-spread</code>, and run:</p>
+<pre><code>python3 zenodo/check_polytope.py &amp;&amp;
+python3 zenodo/check_table.py &amp;&amp;
+python3 zenodo/check_flat.py &amp;&amp;
+python3 zenodo/check_flat2.py</code></pre>
+<p>This takes 4 seconds on an Apple M1 Max (tested on macOS with Python 3.9 and 3.12). The output, shortened:</p>
+<pre><code>facet with normal vector (80, 8, 0, 0, 0, 0): 9 vertices, 17 adjacent facets
+...
+22584 facets, 85980 pairs of adjacent facets
+...
+angular distance of opposite labels: at least pi + 0.00682377
+PASS
+...</code></pre>
+<p>Each program ends with <code>PASS</code>. The first one knows only the seven lists and computes all faces (facets), all neighbours and the shortest way. The second one repeats Section 5. The last two check the 116 lists with different methods. No program checks the general proofs in Sections 2 to 4, 6 and 7.</p>
+<h2 id="what-is-not-claimed">What is not claimed</h2>
+<ul>
+<li><strong>Dimensions 3, 4 and 5</strong> are not covered by this note. <a href="https://doi.org/10.5281/zenodo.25776495">A later note</a> (30 December 2026) claims that the conjecture fails there, too, in dimension 3 for a polytope with 12 triangular faces. For simple polytopes, dimensions 3 to 116 remain open. Opposite sides of the bent cubes in the table are less than 180° apart there, and Section 9 of the note explains why small bends of a cube do not help for <span class="nb"><em>n</em> ≤ 5</span>, at least in first order.</li>
+<li><strong>The other version of the conjecture</strong> is open. A footnote in version 2 of Gromov’s paper on arXiv seems to replace the conjecture by a weaker one: the smallest turn at an edge, times the spread counted in steps, is at most π.</li>
+<li><strong>All dimensions together:</strong> the note does not say whether one number bounds the angular spread in every dimension. Adiprasito and Mecenero (<a href="https://kaguprasetya.com/wp-content/uploads/2026/12/Gromov_s_Angular_Spread_Theorem-1.pdf">December 2026</a>) also give counterexamples from dimension 6 on, and state that no single bound works for all dimensions.</li>
+<li><strong>Priority:</strong> we know of no earlier counterexample (searched on 24 December 2026).</li>
+</ul>
+<h2 id="earlier-work-and-credit">Earlier work and credit</h2>
+<ul>
+<li><strong>The theorem and the conjecture:</strong> M. Gromov, <em>Convex polytopes, dihedral angles, mean curvature and scalar curvature</em>, Theorem 1.A and Conjecture 1.C (<a href="https://arxiv.org/abs/2207.13346">arXiv</a>, 2022; <a href="https://doi.org/10.1007/s00454-024-00657-7">journal</a>, 2024).</li>
+<li><strong>The request:</strong> on 13 September 2026 K. Adiprasito <a href="https://kaguprasetya.com/2026/09/13/gromovs-angular-spread-theorem/">posted a short proof</a> of a much better upper bound (<span class="nb">π + <em>e</em></span> log <em>n</em> for <span class="nb"><em>n</em> ≥ 8</span>), expressed doubt about the constant π, and asked for a better bound or a counterexample. The bound uses an idea of <a href="https://arxiv.org/abs/0704.0349">I. Izmestiev</a> (2010). The note answers the request and does not use the bound.</li>
+</ul>
+<h2 id="questions-for-an-expert">Questions for an expert</h2>
+<ol>
+<li><strong>Which constant is meant?</strong> A footnote to Conjecture 1.C, in version 2 on arXiv and in the <a href="https://doi.org/10.1007/s00454-024-00657-7">journal version</a> of Gromov’s paper, seems to replace the conjecture by a weaker one, but the numbers in it do not fit. What does it mean?</li>
+<li><strong>Is the counting right?</strong> The heart of the proof is half a page in Section 4 (pages 4 and 5): at least 2<sup><em>m</em></sup>(<em>p</em> + <em>p</em>′)/2 of the sign vectors satisfy (16).</li>
+<li><strong>Does the example fit the definition?</strong> Lemma 1 (page 3) shows that the bent cubes have the sides that Gromov’s definition asks for.</li>
+</ol>
+<p>If you can answer one of them, please <a href="https://github.com/samibbb90/open-problem-notes/issues">open an issue</a>. One sentence is enough.</p>
+</div>
+</div>
+</main>
+<footer class="colophon">
+<svg class="rule" viewBox="0 0 272 7" width="272" height="7" aria-hidden="true"><path d="M0 3.5C70 3.3 110 .5 136 .5S202 3.3 272 3.5C202 3.7 162 6.5 136 6.5S70 3.7 0 3.5z"/></svg>
+<div class="page columns">
+<ul class="links">
+<li><a href="../../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../feed.xml">Feed</a></li>
+</ul>
+<div>
+<p>The plates on these pages consist of lines that programs have computed from the mathematics of the notes. Light is the width of a line. In the light version you see the print, in the dark one the copper plate. The plates illustrate the claims; they prove nothing.</p>
+<p>The site has two versions with the same texts. The other one is the <a href="../../../models/notes/angular-spread/explained/">Model room</a>.</p>
+<p>Sami Bouchebaba, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Set in Libertinus Serif. This site sets no cookies and loads nothing from other sites.</p>
+</div>
+</div>
+</footer>
+</body>
+</html>

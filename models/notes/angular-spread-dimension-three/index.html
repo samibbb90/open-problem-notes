@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convex polytopes in dimension three with angular spread greater than π: counterexamples to a conjecture of Gromov | Open Problems in Mathematics</title>
+<meta name="description" content="Not peer-reviewed. Gromov’s angular spread conjecture (2022) fails in every dimension from 3 on, as printed in the main text. In dimension 3 a polytope with 12 triangular faces is a counterexample.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/angular-spread-dimension-three/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25776495">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Convex polytopes in dimension three with angular spread greater than π: counterexamples to a conjecture of Gromov">
+<meta property="og:description" content="Not peer-reviewed. Gromov’s angular spread conjecture (2022) fails in every dimension from 3 on, as printed in the main text. In dimension 3 a polytope with 12 triangular faces is a counterexample.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/models/notes/angular-spread-dimension-three/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/models/share/angular-spread-dimension-three.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Convex polytopes in dimension three with angular spread greater than π: counterexamples to a conjecture of Gromov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191A" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.className="js";try{var c={print:"light",plate:"dark"}[localStorage.getItem("sheet")];if(c)document.documentElement.dataset.colours=c}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="../../assets/icon.svg">
+<link rel="preload" href="../../assets/fonts/notes-schola-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/notes-schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=a7f2c6d2">
+<script defer src="../../assets/site.js?v=a7f2c6d2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+<a class="name" href="../../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+<span>Open Problems in Mathematics</span></a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../" aria-current="true">Notes</a></li>
+<li><a href="../../how-this-works/">How this works</a></li>
+<li><a href="../../for-experts/">For experts</a></li>
+<li><a href="../../about/">About</a></li>
+</ul>
+</nav>
+<nav class="designs" aria-label="Design of this site">
+<span aria-hidden="true">Design</span>
+<ul>
+<li><a href="../../../notes/angular-spread-dimension-three/"><svg class="ball" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6" d="M5 50a45 45 0 1 0 90 0a45 45 0 1 0-90 0z"/><path fill="none" stroke="currentColor" stroke-width="5.5" d="M21 20Q50 34 79 20M8 37Q50 60 92 37M6 55Q50 82 94 55M15 75Q50 96 85 75"/></svg>
+Engraving</a></li>
+<li><a href="./" aria-current="true"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<button class="lamp" type="button" aria-label="Dark colours" aria-pressed="false" title="Light or dark colours" hidden></button>
+</header>
+<main id="main" class="paper">
+<article>
+<div class="note">
+<header class="title">
+<p class="no"><span>No. 27</span> <a href="../#geometry">Discrete and convex geometry</a></p>
+<h1>Convex polytopes in dimension three with angular spread greater than π: counterexamples to a conjecture of Gromov</h1>
+<p class="friendly">Twelve triangles that beat the cube</p>
+<p class="by">Sami Bouchebaba, 30 December 2026, version 2.0</p>
+</header>
+<div class="side">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fY" fill="#F3D793" d="M1920 788l-399-9 202 456z"/><path class="fy" fill="#E0A526" d="M1723 1235l-202-456-810 835z"/><path class="fr" fill="#C4432E" d="M1723 1235l-1012 379-232 346z"/><path class="fb" fill="#2F6690" d="M1521 779l-1244 725 434 110z"/><path class="fB" fill="#A6C3D8" d="M80 1951l631-337-434-110z"/><path class="fR" fill="#EDAC9E" d="M80 1951l399 9 232-346z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1920 788l-399-9 202 456zM1723 1235l-202-456-810 835zM1723 1235l-1012 379-232 346zM1521 779l-1244 725 434 110zM80 1951l631-337-434-110zM80 1951l399 9 232-346z"/></svg>
+
+</div>
+<div class="label">
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+<p class="go"><a class="button" href="../../../notes/angular-spread-dimension-three/angular-spread-dimension-three.pdf">Read the note <span>PDF, 6 pages</span></a></p>
+<p class="go"><a href="#plain">In plain words</a></p>
+<p class="q"><i>The claim.</i> Gromov’s angular spread conjecture (2022) fails in every dimension from 3 on, as printed in the main text. In dimension 3 a polytope with 12 triangular faces is a counterexample. For simple polytopes, dimensions 3 to 116 remain open, and so does the version suggested by a footnote.</p>
+</div>
+</div>
+<section class="abstract" aria-labelledby="abstract">
+<h2 id="abstract">Abstract</h2>
+<p>Walk over the surface of a convex polytope from facet to facet, and pay for each step the angle by which the surface bends. On a cube the way from one side to the opposite side costs π. In “Convex polytopes, dihedral angles, mean curvature and scalar curvature” (Discrete Comput. Geom. 72, 2024; <a href="https://arxiv.org/abs/2207.13346">arXiv:2207.13346</a>) Gromov proved that the angular spread of a convex polytope in R<sup>n</sup>, which measures how long it is in n directions at the same time, is at most a constant D<sub>n</sub> (Angular Spread Theorem 1.A), and conjectured that the best constant is π (Conjecture 1.C).</p>
+<p>It was known that this is true for <span class="nb">n = 2</span> and false for <span class="nb">n ≥ 6</span> (Adiprasito and Mecenero, “The angular spread of convex polytopes”, 24 December 2026; and our note <a href="https://doi.org/10.5281/zenodo.25610877">doi:10.5281/zenodo.25610877</a>). This note shows that it is false for <span class="nb">n = 3</span>, 4, 5 as well. In R<sup>3</sup> the convex hull of the eight points ±(3,3,3), ±(1,2,2), ±(2,1,2), ±(2,2,1), a polytope with 12 triangles, has angular spread at least 3 <span class="nb">arccos(33/67) = 181.47...°</span>. The proof is short and needs no computer. Another polytope with 12 facets gives more than 183.73°. For all <span class="nb">n ≥ 4</span> the counterexamples are prisms over the first polytope with slightly bent facets.</p>
+<p>What is refuted is the conjecture for the constant of Theorem 1.A, as it is printed in the main text. The note says nothing about the best constant in Gromov’s Corollary 1.B, which is mentioned in a footnote to the conjecture. The polytopes are not simple; for simple polytopes the question remains open in the dimensions 3 to 116.</p>
+<p>Three programs <span class="nb">double-check</span> explicit examples in dimensions 3, 4 and 5 in exact arithmetic; see README.txt.</p>
+</section>
+<div class="caption">
+<p><i>The model.</i> The convex body with 12 triangular faces, lying on one of them. Opposite sides have the same colour. An illustration, not a proof.</p>
+<p><i>Official version.</i> <a href="https://doi.org/10.5281/zenodo.25776495">doi.org/10.5281/zenodo.25776495</a></p>
+</div>
+</div>
+
+<section class="plain" aria-labelledby="plain">
+<h2 id="plain">In plain words</h2>
+<dl class="four">
+<div><dt>The question</dt><dd>Walk over a cube to the opposite side, crossing edges but no corners: you turn at least 180 degrees. Is there a solid with flat faces and no dents that demands more turning between all three pairs of opposite sides?</dd></div>
+<div><dt>The claim</dt><dd>Yes: a solid with 12 triangular faces, on which every such walk turns you by more than 181 degrees. With related shapes, M. Gromov’s conjecture (2022), as printed in the main text, fails in every dimension from 3 on; from 6 on this was known.</dd></div>
+<div><dt>What stays open</dt><dd>For simple polytopes (n faces at every corner in dimension n), the dimensions 3 to 116 remain open, and so does the version suggested by a footnote in Gromov’s paper.</dd></div>
+<div><dt>Evidence</dt><dd>Written proof without a computer, short in dimension 3. Three programs <span class="nb">double-check</span> examples in dimensions 3, 4 and 5 in exact arithmetic.<p class="tags"><a href="../../how-this-works/#kinds" title="The argument is written out in full, by AI systems.">written proof</a> <a href="../../how-this-works/#kinds" title="The files contain the objects themselves, so anyone can check them.">explicit examples</a> </p></dd></div>
+</dl>
+</section>
+
+<section class="exhibit rolling" aria-labelledby="model">
+<h2 id="model" class="sr">The model</h2>
+<figure class="stage" id="stage">
+<div class="table" data-roll>
+<svg class="roll" viewBox="0 0 1240 381" role="img" aria-label="A long body with twelve triangular faces, in red, yellow and blue, lies on a table. It has been rolled over its edges and has left a pale print of every face on which it lay."><path class="print pr" fill="#ECD0C9" d="M1001.6 356.3L345.0 377.8L973.9 259.6z"/><path class="print pb" fill="#CBD8E0" d="M973.9 259.6L345.0 377.8L317.3 281.1z"/><path class="print py" fill="#F2E4C1" d="M946.2 163.0L973.9 259.6L317.3 281.1z"/><path class="print pr" fill="#ECD0C9" d="M946.2 163.0L317.3 281.1L289.6 184.4z"/><path class="print"/><path class="print"/><path class="print"/><path class="shade" fill="#1B1B1A" fill-opacity=".12" d="M54.5 269.3L317.3 281.1L1000.9 254.7L1236.0 169.8L973.2 158.1L289.6 184.4z"/><path class="fB face" fill="#A6C3D8" stroke="#1B1B1A" stroke-width="1.4" stroke-linejoin="round" d=""/><path class="fY face" fill="#F3D793" stroke="#1B1B1A" stroke-width="1.4" stroke-linejoin="round" d="M1195.6 49.0L950.4 103.8L946.2 163.0z"/><path class="fR face" fill="#EDAC9E" stroke="#1B1B1A" stroke-width="1.4" stroke-linejoin="round" d="M1195.6 49.0L922.7 7.1L950.4 103.8z"/><path class="fb face" fill="#2F6690" stroke="#1B1B1A" stroke-width="1.4" stroke-linejoin="round" d=""/><path class="fy face" fill="#E0A526" stroke="#1B1B1A" stroke-width="1.4" stroke-linejoin="round" d="M946.2 163.0L950.4 103.8L317.3 281.1z"/><path class="fr face" fill="#C4432E" stroke="#1B1B1A" stroke-width="1.4" stroke-linejoin="round" d=""/><path class="fr face" fill="#C4432E" stroke="#1B1B1A" stroke-width="1.4" stroke-linejoin="round" d="M922.7 7.1L293.8 125.2L950.4 103.8z"/><path class="fy face" fill="#E0A526" stroke="#1B1B1A" stroke-width="1.4" stroke-linejoin="round" d=""/><path class="fb face" fill="#2F6690" stroke="#1B1B1A" stroke-width="1.4" stroke-linejoin="round" d="M950.4 103.8L293.8 125.2L317.3 281.1z"/><path class="fB face" fill="#A6C3D8" stroke="#1B1B1A" stroke-width="1.4" stroke-linejoin="round" d="M44.4 239.1L317.3 281.1L293.8 125.2z"/><path class="fY face" fill="#F3D793" stroke="#1B1B1A" stroke-width="1.4" stroke-linejoin="round" d=""/><path class="fR face" fill="#EDAC9E" stroke="#1B1B1A" stroke-width="1.4" stroke-linejoin="round" d=""/><path class="rim" fill="none" stroke="#1B1B1A" stroke-width="3" stroke-linejoin="round" d="M44.4 239.1L317.3 281.1L946.2 163.0L1195.6 49.0L922.7 7.1L293.8 125.2z"/></svg>
+<script type="application/json">{"start":[[5.183211,0.0,0.244339],[2.937153,0.0,1.221694],[2.850766,-0.707107,0.0],[2.850766,0.707107,0.0],[-5.183211,0.0,0.977356],[-2.937153,0.0,0.0],[-2.850766,0.707107,1.221694],[-2.850766,-0.707107,1.221694]],"faces":[[0,1,2],[0,3,1],[0,2,3],[1,7,2],[1,3,6],[1,6,7],[2,5,3],[2,7,5],[3,5,6],[4,6,5],[4,5,7],[4,7,6]],"tones":"BYRbyrrybBYR","order":[6,8,4,5],"onward":[3,4,0,5,5,-1,8,3,4,11,11,-1],"goal":[5,11],"least":181.477534,"turn":10,"height":38,"scale":112.7621,"x":620.0,"y":198.36,"light":[-0.55,0.75,1.5]}</script>
+</div>
+<button class="hand" type="button" hidden>Roll it over the last edge <i class="dart r"></i></button>
+<div class="ruler beat">
+<p class="scale over"><b>A cube</b> <span style="--at:.49593">90°</span> <span style="--at:.99186" class="end">180°</span></p>
+<div class="bar"></div>
+<input type="range" min="0" max="181.4775" step="any" value="181.4775" aria-label="Angle turned so far. The arrow keys roll the model over one edge" aria-valuetext="181.47 degrees, on the red side opposite" hidden>
+<p class="scale under"><b>This model</b> <span style="--at:.33333">60.49°</span> <span style="--at:.66667">120.98°</span> <span style="--at:1" class="end">181.47°</span></p>
+</div>
+<script defer src="../../assets/roll.js?v=a7f2c6d2"></script>
+</figure>
+<div class="story">
+<p>Lay this model on a table and roll it over its edges, from one red side to the red side opposite. A way that turns it least leads from <i class="dart r" role="img" aria-label="red"></i> over <i class="dart b back" role="img" aria-label="blue"></i> and <i class="dart y" role="img" aria-label="yellow"></i> to <i class="dart r back" role="img" aria-label="red"></i>. At each of the three edges it turns by 60.49°, by more than 181.4° in all. From blue to blue and from yellow to yellow it is the same. A&nbsp;cube turns by&nbsp;180°.</p>
+<p class="hint">Only edges count. Over a corner there is a shorter way, 178.42°, and the conjecture does not allow it.</p>
+<p class="hint tells" aria-live="polite" hidden></p>
+</div>
+</section>
+<section class="how" aria-labelledby="how">
+<h2 id="how">How the model is made from a cube</h2>
+<ol class="shelf four-up">
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M1159 393l-909 221 1500 119z"/><path class="fb" fill="#2F6690" d="M250 614l591 341 909-222z"/><path class="fr" fill="#C4432E" d="M250 614l0 1005 591-664z"/><path class="fy" fill="#E0A526" d="M1750 733l-909 222 909 784z"/><path class="fY" fill="#F3D793" d="M841 1960l909-221-909-784z"/><path class="fR" fill="#EDAC9E" d="M841 1960l0-1005-591 664z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1159 393l-909 221 1500 119zM250 614l591 341 909-222zM250 614l0 1005 591-664zM1750 733l-909 222 909 784zM841 1960l909-221-909-784zM841 1960l0-1005-591 664z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1099 393a60 60 0 1 0 120 0a60 60 0 1 0-120 0z"/></svg></div>
+<h3>Cut</h3>
+<p>Take a cube and mark two opposite corners. Cut each face along the diagonal that avoids them.</p>
+</li>
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fY" fill="#F3D793" d="M1920 797l-607 227 121 274z"/><path class="fy" fill="#E0A526" d="M1434 1298l-121-274-486 501z"/><path class="fr" fill="#C4432E" d="M1434 1298l-607 227-140 208z"/><path class="fb" fill="#2F6690" d="M1313 1024l-747 435 261 66z"/><path class="fB" fill="#A6C3D8" d="M80 1960l747-435-261-66z"/><path class="fR" fill="#EDAC9E" d="M80 1960l607-227 140-208z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1920 797l-607 227 121 274zM1434 1298l-121-274-486 501zM1434 1298l-607 227-140 208zM1313 1024l-747 435 261 66zM80 1960l747-435-261-66zM80 1960l607-227 140-208z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1870 797a50 50 0 1 0 100 0a50 50 0 1 0-100 0zM30 1960a50 50 0 1 0 100 0a50 50 0 1 0-100 0z"/></svg></div>
+<h3>Stretch</h3>
+<p>Pull the two marked corners apart. The faces stay flat.</p>
+</li>
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fY" fill="#F3D793" d="M1552 1257l-239-6 121 274z"/><path class="fy" fill="#E0A526" d="M1434 1525l-121-274-486 501z"/><path class="fr" fill="#C4432E" d="M1434 1525l-607 227-140 208z"/><path class="fb" fill="#2F6690" d="M1313 1251l-747 435 261 66z"/><path class="fB" fill="#A6C3D8" d="M448 1955l379-203-261-66z"/><path class="fR" fill="#EDAC9E" d="M448 1955l239 5 140-208z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1552 1257l-239-6 121 274zM1434 1525l-121-274-486 501zM1434 1525l-607 227-140 208zM1313 1251l-747 435 261 66zM448 1955l379-203-261-66zM448 1955l239 5 140-208z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1502 1257a50 50 0 1 0 100 0a50 50 0 1 0-100 0zM398 1955a50 50 0 1 0 100 0a50 50 0 1 0-100 0z"/></svg></div>
+<h3>Push in</h3>
+<p>Push the two corners back a little. Now every face is folded along its cut.</p>
+</li>
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fr" fill="#C4432E" d="M637 1960l935-403-1005 166z"/><path class="fb" fill="#2F6690" d="M567 1723l1005-166-70-237z"/><path class="fy" fill="#E0A526" d="M498 1486l69 237 935-403z"/><path class="fr" fill="#C4432E" d="M498 1486l1004-166-69-237z"/><path class="fb" fill="#2F6690" d="M498 1486l935-403-1005 166z"/><path class="fy" fill="#E0A526" d="M428 1249l1005-166-70-237z"/><path class="fR" fill="#EDAC9E" d="M209 1957l428 3-70-237z"/><path class="fB" fill="#A6C3D8" d="M1930 1323l-428-3 70 237z"/><path class="fY" fill="#F3D793" d="M140 1720l427 3-69-237z"/><path class="fR" fill="#EDAC9E" d="M1860 1086l-427-3 69 237z"/><path class="fB" fill="#A6C3D8" d="M70 1483l428 3-70-237z"/><path class="fY" fill="#F3D793" d="M1791 849l-428-3 70 237z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M637 1960l935-403-1005 166zM567 1723l1005-166-70-237zM498 1486l69 237 935-403zM498 1486l1004-166-69-237zM498 1486l935-403-1005 166zM428 1249l1005-166-70-237zM209 1957l428 3-70-237zM1930 1323l-428-3 70 237zM140 1720l427 3-69-237zM1860 1086l-427-3 69 237zM70 1483l428 3-70-237zM1791 849l-428-3 70 237z"/></svg></div>
+<h3>Unfold</h3>
+<p>The twelve triangles, laid flat. <a href="../../assets/polytope-to-cut-out.svg">A sheet to print and cut out</a></p>
+</li>
+</ol>
+</section>
+
+
+
+<section class="pair" aria-labelledby="made">
+<h2 id="made">How it was made and checked</h2>
+<div class="text">
+<p>The proofs were found and the note was written by an AI system (Anthropic’s Claude) working under the author’s direction. Another instance of Claude and an AI system from another company (OpenAI’s GPT-6.3 Astra) refereed an earlier manuscript and found both theorems to be correct; a further instance of Claude read the final text. The author is not a mathematician; no human expert has checked the proofs, and the note is not <span class="nb">peer-reviewed</span>. Reports of errors are welcome.</p>
+
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="versions">
+<h2 id="versions">Versions and files</h2>
+<div class="text">
+<ul class="plainlist">
+<li>Version 2.0, 30 December 2026: <a href="https://doi.org/10.5281/zenodo.25776495">10.5281/zenodo.25776495</a>, with all files</li>
+<li>Version 1, replaced: <a href="https://doi.org/10.5281/zenodo.25772736">10.5281/zenodo.25772736</a></li>
+</ul>
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="cite">
+<h2 id="cite">How to cite</h2>
+<div class="text">
+<p>Sami Bouchebaba, <cite>Convex polytopes in dimension three with angular spread greater than π: counterexamples to a conjecture of Gromov</cite>, version 2.0, Zenodo, 30 December 2026, <a href="https://doi.org/10.5281/zenodo.25776495">https://doi.org/10.5281/zenodo.25776495</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@misc{bouchebaba2026angular-spread-dimension-three,
+  author    = {Bouchebaba, Sami},
+  title     = {{Convex polytopes in dimension three with angular spread greater than π: counterexamples to a conjecture of Gromov}},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  version   = {2.0},
+  doi       = {10.5281/zenodo.25776495},
+  url       = {https://doi.org/10.5281/zenodo.25776495},
+  note      = {Preprint, not peer-reviewed}
+}
+</code></pre>
+<p><a href="../../../notes/angular-spread-dimension-three/angular-spread-dimension-three.bib">Download the file</a></p>
+</details>
+<p class="keys"><i>Keywords.</i> convex polytopes, angular spread, Gromov’s conjecture, counterexample</p>
+</div>
+</section>
+</article>
+
+<section class="near" aria-labelledby="near">
+<h2 id="near">Related notes</h2>
+<ul class="shelf">
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fr" fill="#C4432E" d="M770 240l460 0-101 378-258 0zM1230 1960l-460 0 101-378 258 0z"/><path class="fB" fill="#A6C3D8" d="M1230 240l400 230-277 277-224-129zM1860 870l0 460-378-101 0-258zM1630 1730l-400 230-101-378 224-129zM770 1960l-400-230 277-277 224 129zM140 1330l0-460 378 101 0 258zM370 470l400-230 101 378-224 129z"/><path class="fb" fill="#2F6690" d="M1630 470l230 400-378 101-129-224zM1860 1330l-230 400-277-277 129-224zM370 1730l-230-400 378-101 129 224zM140 870l230-400 277 277-129 224z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M770 240l460 0-101 378-258 0zM1230 240l400 230-277 277-224-129zM1630 470l230 400-378 101-129-224zM1860 870l0 460-378-101 0-258zM1860 1330l-230 400-277-277 129-224zM1630 1730l-400 230-101-378 224-129zM1230 1960l-460 0 101-378 258 0zM770 1960l-400-230 277-277 224 129zM370 1730l-230-400 378-101 129 224zM140 1330l0-460 378 101 0 258zM140 870l230-400 277 277-129 224zM370 470l400-230 101 378-224 129z"/></svg>
+
+</div>
+<p class="no"><span>No. 13</span> <span>26 December 2026</span></p>
+<h3><a href="../combinatorial-spread/">Many steps across, nearly flat somewhere</a></h3>
+<p class="q"><i>The claim.</i> A bound that Gromov conjectured for simple polytopes: if opposite sides are many steps apart, the polytope hardly bends at some of its faces. For faces of codimension 2, Gromov proved it for all convex polytopes; for faces of lower dimension, general polytopes satisfy only a weaker bound.</p>
+</li>
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fR" fill="#EDAC9E" d="M451 1234l-274-751 0 1103zM451 1234l374-377-648-374z"/><path class="fr" fill="#C4432E" d="M451 1234l-274 352 648 374zM451 1234l374 726 0-1103z"/><path class="fb" fill="#2F6690" d="M1356 1306l467 411 0-1103zM1356 1306l-531 654 998-243z"/><path class="fB" fill="#A6C3D8" d="M1356 1306l467-692-998 243zM1356 1306l-531-449 0 1103z"/><path class="fy" fill="#E0A526" d="M1000 493l823 121-648-374zM1000 493l-175 364 998-243z"/><path class="fY" fill="#F3D793" d="M1000 493l175-253-998 243zM1000 493l-823-10 648 374z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M451 1234l-274-751M451 1234l374-377M451 1234l-274 352M451 1234l374 726M1356 1306l467 411M1356 1306l467-692M1356 1306l-531 654M1356 1306l-531-449M1000 493l823 121M1000 493l175-253M1000 493l-175 364M1000 493l-823-10M177 483l0 1103M825 857l-648-374M177 1586l648 374M825 1960l0-1103M1823 1717l0-1103M1823 614l-998 243M825 1960l998-243M825 857l0 1103M1823 614l-648-374M1175 240l-998 243M825 857l998-243M177 483l648 374"/></svg>
+
+</div>
+<p class="no"><span>No. 24</span> <span>24 December 2026</span></p>
+<h3><a href="../angular-spread/">Cubes with bent faces</a></h3>
+<p class="q"><i>The claim.</i> Counterexamples in every dimension from 6 on to Gromov’s conjecture that the angular spread of a convex polytope is at most π, as printed in the main text of the arXiv version. The dimensions 3 to 5 are treated in a later note. The version suggested by a footnote remains open.</p>
+</li>
+</ul>
+</section>
+<nav class="onward" aria-label="More notes">
+<p>Newer: <a href="../hamburger-umbilics/">Two special points on an egg</a></p>
+<p>Older: <a href="../tutte-3-flow/"><span class="nb">One-way</span> streets with balanced crossings</a></p>
+<p><a href="../">All 35 notes</a></p>
+</nav>
+</main>
+<footer class="foot">
+<div class="cols">
+<div>
+<p><b>Sami Bouchebaba</b><br>Texts, programs and pictures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+</div>
+<ul>
+<li><a href="../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../feed.xml">Feed of new notes</a></li>
+</ul>
+<p class="fine">Every model is computed from the data or the statements of its note, or from an example that its caption names. It is an illustration, not a proof. The site sets no cookies and loads nothing from other sites. Typeface: TeX Gyre Schola.</p>
+</div>
+</footer>
+</body>
+</html>

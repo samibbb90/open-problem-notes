@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How this works | Open Problems in Mathematics</title>
+<meta name="description" content="Who directs the work, which AI systems do it, how the proofs are checked, and what has not been done.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/how-this-works/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How this works">
+<meta property="og:description" content="Who directs the work, which AI systems do it, how the proofs are checked, and what has not been done.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/how-this-works/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/share/default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Open Problems in Mathematics">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F6F5">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15110E">
+<link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/text.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/display.woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=beef72bb">
+<script>try{var t=localStorage.getItem("sheet");if((t=="print"||t=="plate")&&!matchMedia("(forced-colors:active)").matches)document.documentElement.dataset.sheet=t}catch(e){}</script>
+<script src="../assets/site.js?v=beef72bb" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top page">
+<nav class="versions" aria-label="Two versions of this site">
+<ul>
+<li><a class="engraving" href="./" aria-current="true"><svg class="sign" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.6" fill="none" stroke="currentColor" stroke-width="1.2"/><path fill="currentColor" d="M2.4 7.2C6 8.6 12 8.3 16.9 5l.5.9C12.4 9 6.200 9.200 2.200 7.900zM1.500 10.500C6 12 13 11.700 18.300 8.200l.2 1.300C13.300 13 6 13 1.600 11.300zM2.300 13.900C6.500 15.200 13.300 14.800 18.300 11.700l-.6 1.900C13 16.300 6.700 16.300 2.900 15zM5 16.900C8.500 17.600 12.800 17.200 16.400 15.300 13 18.700 8 19 5 16.900z"/></svg>
+Engraving</a></li>
+<li><a class="models" href="../models/how-this-works/"><svg class="sign" viewBox="4 4 92 92" aria-hidden="true"><path fill="#A6C3D8" d="M50 50V4L10.200 73z"/><path fill="#F3D793" d="M50 50l39.800 23L50 4z"/><path fill="#EDAC9E" d="M50 50L10.200 73h79.600z"/><path fill="#2F6690" d="M50 4L10.200 27v46z"/><path fill="#E0A526" d="M50 4l39.800 69V27z"/><path fill="#C4432E" d="M10.200 73L50 96l39.800-23z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<a class="home" href="../">Open Problems in Mathematics</a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../notes/">Notes</a></li>
+<li><a href="./" aria-current="page">How this works</a></li>
+<li><a href="../for-experts/">For experts</a></li>
+<li><a href="../about/">About</a></li>
+</ul>
+</nav>
+<div class="lamp" role="group" aria-label="Light or dark" hidden>
+<button type="button" data-sheet="print" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.4"/><path d="M8 .8v2M8 13.2v2M.8 8h2M13.2 8h2M2.9 2.9l1.4 1.4M11.7 11.7l1.4 1.4M2.9 13.1l1.4-1.4M11.7 4.3l1.4-1.4"/></svg><span>Light</span></button>
+<button type="button" data-sheet="plate" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.6 10.2A6.1 6.1 0 0 1 5.8 2.4a6.1 6.1 0 1 0 7.8 7.8z"/></svg><span>Dark</span></button>
+</div>
+</header>
+<main id="main">
+<div class="page essay">
+<h1>How this works</h1>
+<p class="status">None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+<div class="margin">
+<h2 id="who-directs">Who directs</h2>
+<p>Sami Bouchebaba, who is not a mathematician, chooses the goals, directs the AI systems and decides what to publish.</p>
+<h2 id="which-ai-systems">Which AI systems</h2>
+<p>Claude (Anthropic) found most of the results and wrote most of the notes and programs. GPT-6.3 Astra, from another company (OpenAI), is a second reader and checker. It also supplied some arguments and, for one note, the published proof and the checking program.</p>
+<h2 id="how-proofs-are-checked">How proofs are checked</h2>
+<p>GPT-6.3 Astra and, for most notes, other sessions of Claude that had not written the text look for gaps or repeat computations. Every note reports what they did. Programs check finite parts, such as a list of cases or a schedule, and anyone can run them. One note also has a complete proof that the proof assistant Lean has checked; in another one, Lean has checked one step.</p>
+<h2 id="what-is-not-done">What is not done</h2>
+<p>There is no peer review, and as far as we know, no human expert has checked a proof. The author has not checked them either. Reading by AI systems does not replace this: both can miss the same gap, and a wrong proof can sound convincing. Apart from the one formal proof, programs check only finite parts, not a whole argument. The searches for earlier work were made by AI systems, too, and can miss things.</p>
+<h2 id="when-a-mistake-is-found">When a mistake is found</h2>
+<p>A corrected version appears on Zenodo, the old one stays visible, and the correction is listed in the project’s repository.</p>
+<h2 id="evidence">Kinds of evidence</h2>
+<p>Every page of a note names the kinds of evidence that the note offers:</p>
+<ul>
+<li><em>written proof.</em> The argument is written out in full, by AI systems.</li>
+<li><em>computer check.</em> Programs check a finite part of the argument or the data.</li>
+<li><em>explicit examples.</em> The files contain the objects themselves, so anyone can check them.</li>
+<li><em>Lean: complete proof.</em> The proof assistant Lean has checked the whole proof.</li>
+<li><em>Lean: one step.</em> Lean has checked the algebraic part of one step, and nothing else.</li>
+</ul>
+</div>
+</div>
+</main>
+<footer class="colophon">
+<svg class="rule" viewBox="0 0 272 7" width="272" height="7" aria-hidden="true"><path d="M0 3.5C70 3.3 110 .5 136 .5S202 3.3 272 3.5C202 3.7 162 6.5 136 6.5S70 3.7 0 3.5z"/></svg>
+<div class="page columns">
+<ul class="links">
+<li><a href="../notes/">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../feed.xml">Feed</a></li>
+</ul>
+<div>
+<p>The plates on these pages consist of lines that programs have computed from the mathematics of the notes. Light is the width of a line. In the light version you see the print, in the dark one the copper plate. The plates illustrate the claims; they prove nothing.</p>
+<p>The site has two versions with the same texts. The other one is the <a href="../models/how-this-works/">Model room</a>.</p>
+<p>Sami Bouchebaba, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Set in Libertinus Serif. This site sets no cookies and loads nothing from other sites.</p>
+</div>
+</div>
+</footer>
+</body>
+</html>

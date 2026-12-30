@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<title>The polytope with 12 triangles: a sheet to cut out</title>
+<rect width="297" height="210" fill="#fff"/>
+<g stroke="#1B1B1A" stroke-width=".3" stroke-linejoin="round">
+<path fill="#fff" d="M32.87 45.00L38.48 56.96L69.64 79.13L82.77 80.49z"/>
+<path fill="#fff" d="M32.87 45.00L44.58 38.88L82.80 40.12L94.08 46.99z"/>
+<path fill="#fff" d="M21.57 78.50L27.17 90.46L58.33 112.63L71.47 113.99z"/>
+<path fill="#fff" d="M60.17 147.49L70.11 156.19L190.35 181.04L202.92 177.01z"/>
+<path fill="#fff" d="M264.13 179.00L252.42 185.12L214.20 183.88L202.92 177.01z"/>
+<path fill="#fff" d="M264.13 179.00L258.52 167.04L227.36 144.87L214.23 143.51z"/>
+<path fill="#fff" d="M286.73 112.00L275.03 118.12L236.81 116.88L225.53 110.01z"/>
+<path fill="#C4432E" d="M60.17 147.49L202.92 177.01L71.47 113.99z"/>
+<path fill="#2F6690" d="M71.47 113.99L202.92 177.01L214.23 143.51z"/>
+<path fill="#E0A526" d="M82.77 80.49L71.47 113.99L214.23 143.51z"/>
+<path fill="#C4432E" d="M82.77 80.49L214.23 143.51L225.53 110.01z"/>
+<path fill="#2F6690" d="M82.77 80.49L225.53 110.01L94.08 46.99z"/>
+<path fill="#E0A526" d="M94.08 46.99L225.53 110.01L236.83 76.51z"/>
+<path fill="#EDAC9E" d="M10.27 112.00L60.17 147.49L71.47 113.99z"/>
+<path fill="#A6C3D8" d="M264.13 179.00L214.23 143.51L202.92 177.01z"/>
+<path fill="#F3D793" d="M21.57 78.50L71.47 113.99L82.77 80.49z"/>
+<path fill="#EDAC9E" d="M275.43 145.50L225.53 110.01L214.23 143.51z"/>
+<path fill="#A6C3D8" d="M32.87 45.00L82.77 80.49L94.08 46.99z"/>
+<path fill="#F3D793" d="M286.73 112.00L236.83 76.51L225.53 110.01z"/>
+</g>
+<g font-family="Schola,'Century Schoolbook',Georgia,serif" fill="#1B1B1A">
+<text x="14" y="19" font-size="8" font-weight="700">Twelve triangles that beat the cube</text>
+<text x="14" y="27" font-size="4.2">Print on stiff paper. Cut along the outer line, fold along all inner lines, glue the white flaps inside.</text>
+<text x="14" y="193" font-size="4.2">The convex hull of ±(3, 3, 3), ±(1, 2, 2), ±(2, 1, 2), ±(2, 2, 1). Two triangles of one colour, a dark and a light one, make one side.</text>
+<text x="14" y="200" font-size="4.2">From note 27, doi.org/10.5281/zenodo.25776495. A claim, not peer-reviewed. The model illustrates it and does not prove it. CC BY 4.0</text>
+</g></svg>

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The possible numbers of bases of a matroid | Open Problems in Mathematics</title>
+<meta name="description" content="Not peer-reviewed. For every size and rank, each number from 1 up to the maximum is the number of bases of some matroid, with a single exception. This is Welsh’s conjecture (1969) as corrected by Mayhew and Royle. A complete formal proof in Lean is included.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/matroid-bases/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25647666">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The possible numbers of bases of a matroid">
+<meta property="og:description" content="Not peer-reviewed. For every size and rank, each number from 1 up to the maximum is the number of bases of some matroid, with a single exception. This is Welsh’s conjecture (1969) as corrected by Mayhew and Royle. A complete formal proof in Lean is included.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/models/notes/matroid-bases/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/models/share/matroid-bases.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The possible numbers of bases of a matroid">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191A" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.className="js";try{var c={print:"light",plate:"dark"}[localStorage.getItem("sheet")];if(c)document.documentElement.dataset.colours=c}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="../../assets/icon.svg">
+<link rel="preload" href="../../assets/fonts/notes-schola-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/notes-schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=a7f2c6d2">
+<script defer src="../../assets/site.js?v=a7f2c6d2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+<a class="name" href="../../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+<span>Open Problems in Mathematics</span></a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../" aria-current="true">Notes</a></li>
+<li><a href="../../how-this-works/">How this works</a></li>
+<li><a href="../../for-experts/">For experts</a></li>
+<li><a href="../../about/">About</a></li>
+</ul>
+</nav>
+<nav class="designs" aria-label="Design of this site">
+<span aria-hidden="true">Design</span>
+<ul>
+<li><a href="../../../notes/matroid-bases/"><svg class="ball" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6" d="M5 50a45 45 0 1 0 90 0a45 45 0 1 0-90 0z"/><path fill="none" stroke="currentColor" stroke-width="5.5" d="M21 20Q50 34 79 20M8 37Q50 60 92 37M6 55Q50 82 94 55M15 75Q50 96 85 75"/></svg>
+Engraving</a></li>
+<li><a href="./" aria-current="true"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<button class="lamp" type="button" aria-label="Dark colours" aria-pressed="false" title="Light or dark colours" hidden></button>
+</header>
+<main id="main" class="paper">
+<article>
+<div class="note">
+<header class="title">
+<p class="no"><span>No. 6</span> <a href="../#combinatorics">Combinatorics and scheduling</a></p>
+<h1>The possible numbers of bases of a matroid</h1>
+<p class="friendly">Which numbers of bases are possible?</p>
+<p class="by">Sami Bouchebaba, 26 December 2026, version 2.0</p>
+</header>
+<div class="side">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fb e" fill="#2F6690" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M56 650a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM446 650a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM836 650a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1226 650a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1616 650a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM56 1030a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM446 1030a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM836 1030a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1226 1030a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1616 1030a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM446 1410a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM836 1410a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1226 1410a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1616 1410a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM56 1790a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM446 1790a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM836 1790a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1226 1790a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1616 1790a164 164 0 1 0 328 0a164 164 0 1 0-328 0z"/><path class="l" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M56 1410a164 164 0 1 0 328 0a164 164 0 1 0-328 0z"/><text class="num" x="220" y="1484" font-size="205" font-weight="700" text-anchor="middle" fill="#C4432E" font-family="Schola,&quot;Century Schoolbook&quot;,Georgia,serif">11</text></svg>
+
+</div>
+<div class="label">
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+<p class="go"><a class="button" href="../../../notes/matroid-bases/matroid-bases.pdf">Read the note <span>PDF, 9 pages</span></a></p>
+<p class="go"><a href="#plain">In plain words</a></p>
+<p class="q"><i>The claim.</i> For every size and rank, each number from 1 up to the maximum is the number of bases of some matroid, with a single exception. This is Welsh’s conjecture (1969) as corrected by Mayhew and Royle. A complete formal proof in Lean is included.</p>
+</div>
+</div>
+<section class="abstract" aria-labelledby="abstract">
+<h2 id="abstract">Abstract</h2>
+<p>We prove that for all integers <span class="nb">0 ≤ r ≤ n</span> and <span class="nb">1 ≤ b ≤ C(n,r)</span> there is a matroid of rank r on n elements with exactly b bases, except for <span class="nb">(n,r,b) = (6,3,11)</span>. This is the conjecture of Welsh on the possible numbers of bases, in the corrected form of Mayhew and Royle (“Matroids with nine elements”, 2008, Conjecture 1); the exception was noticed by Anna de Mier. The proof starts from laminar matroids, whose bases are described by upper bounds for the intersections with disjoint or nested sets, and deletes suitable bases one at a time. For <span class="nb">n ≥ 1300</span> it is done by hand. For <span class="nb">n ≤ 1299</span> it uses a finite check in exact integer arithmetic, which takes a few minutes. The programs and a certificate for <span class="nb">n ≤ 22</span> are included; see README.txt. The matroids are not claimed to be representable, so the stronger conjecture of Fan and Wong on matrices remains open.</p>
+<p>Earlier partial result: A. Vázquez Velasco proved the statement for all <span class="nb">n ≥ 12</span> min(r,<span class="nb">n−r</span>)<sup>2</sup> (result S1116 in the GitHub repository aadrianvv/kiwi-math-slopdrop, public since 22 December 2026), with a related method. Version 1 of this note did not mention it.</p>
+</section>
+<div class="caption">
+<p><i>The model.</i> Teams of three from six people, with the rule of the question: every number of teams from 1 to 20 is possible, except 11. An illustration, not a proof.</p>
+<p><i>Official version.</i> <a href="https://doi.org/10.5281/zenodo.25647666">doi.org/10.5281/zenodo.25647666</a></p>
+</div>
+</div>
+
+<section class="plain" aria-labelledby="plain">
+<h2 id="plain">In plain words</h2>
+<dl class="four">
+<div><dt>The question</dt><dd>List teams of r people from a group of n. Rule: for any two teams, each member of the first can be swapped for some member of the second to give a listed team. Which numbers of teams are possible?</dd></div>
+<div><dt>The claim</dt><dd>Such lists are the bases of a matroid. For all n and r, every number from 1 up to the maximum is possible, with a single exception: 11 teams of 3 from 6 people. This is Welsh’s conjecture (1969) as corrected by Mayhew and Royle.</dd></div>
+<div><dt>What stays open</dt><dd>The stronger conjecture of E. S. T. Fan and T. W. H. Wong, in which the matroid must come from a matrix of complex numbers.</dd></div>
+<div><dt>Evidence</dt><dd>Written proof with finite checks by programs. A second, complete proof in Lean, which the computer checks in about 20 minutes. For n large compared with r, A. Vázquez Velasco had proved the result earlier.<p class="tags"><a href="../../how-this-works/#kinds" title="The argument is written out in full, by AI systems.">written proof</a> <a href="../../how-this-works/#kinds" title="Programs check a finite part of the argument or the data.">computer check</a> <a href="../../how-this-works/#kinds" title="The proof assistant Lean has checked the whole proof.">Lean: complete proof</a> </p></dd></div>
+</dl>
+</section>
+
+
+
+
+<section class="pair" aria-labelledby="made">
+<h2 id="made">How it was made and checked</h2>
+<div class="text">
+<p>The proof was found and the note was written by an AI system (Anthropic’s Claude) working under the author’s direction. A second AI system (OpenAI’s GPT-6.3 Astra) refereed the proof, found no gap, and confirmed the finite checks with programs of its own. The Lean files were also written by Claude; Lean checks them mechanically. The author is not a mathematician; no human expert has checked the proof, and it is not <span class="nb">peer-reviewed</span>. Reports of errors are welcome.</p>
+
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="versions">
+<h2 id="versions">Versions and files</h2>
+<div class="text">
+<ul class="plainlist">
+<li>Version 2.0, 26 December 2026: <a href="https://doi.org/10.5281/zenodo.25647666">10.5281/zenodo.25647666</a>, with all files</li>
+<li>Version 1, replaced: <a href="https://doi.org/10.5281/zenodo.25587724">10.5281/zenodo.25587724</a></li>
+</ul>
+<p>New in version 2: this reference, and a complete formal proof of the theorem in Lean 4 with Mathlib (lean_proof.zip). The formal proof uses only the three standard axioms of Lean and contains all finite checks. The theorem and its written proof are unchanged.</p>
+</div>
+</section>
+
+<section class="pair" aria-labelledby="cite">
+<h2 id="cite">How to cite</h2>
+<div class="text">
+<p>Sami Bouchebaba, <cite>The possible numbers of bases of a matroid</cite>, version 2.0, Zenodo, 26 December 2026, <a href="https://doi.org/10.5281/zenodo.25647666">https://doi.org/10.5281/zenodo.25647666</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@misc{bouchebaba2026matroid-bases,
+  author    = {Bouchebaba, Sami},
+  title     = {{The possible numbers of bases of a matroid}},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  version   = {2.0},
+  doi       = {10.5281/zenodo.25647666},
+  url       = {https://doi.org/10.5281/zenodo.25647666},
+  note      = {Preprint, not peer-reviewed}
+}
+</code></pre>
+<p><a href="../../../notes/matroid-bases/matroid-bases.bib">Download the file</a></p>
+</details>
+<p class="keys"><i>Keywords.</i> matroids, number of bases, Welsh’s conjecture, Lean, formal proof</p>
+</div>
+</section>
+</article>
+
+<section class="near" aria-labelledby="near">
+<h2 id="near">Beside it on the shelf</h2>
+<ul class="shelf">
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fy" fill="#E0A526" d="M90 1050a910 910 0 1 0 1820 0a910 910 0 1 0-1820 0z"/><path class="fr" fill="#C4432E" d="M1000 1050l0-400 380 276zM1000 1050l235 324-470 0zM1380 926l381 371-526 77zM765 1374l-526-77 381-371zM620 926l-90-523 470 247z"/><path class="fy" fill="#E0A526" d="M1000 1050l380-124-145 448zM1000 1050l-235 324-145-448zM1000 650l470-247-90 523zM1235 1374l-235 476-235-476z"/><path class="fb" fill="#2F6690" d="M1000 1050l-380-124 380-276zM1470 403l291 894-381-371zM1761 1297l-761 553 235-476zM1000 1850l-761-553 526 77zM239 1297l291-894 90 523zM530 403l940 0-470 247z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M90 1050a910 910 0 1 0 1820 0a910 910 0 1 0-1820 0z"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1000 1050l0-400M1000 650l380 276M1000 1050l380-124M1380 926l-145 448M1000 1050l235 324M1235 1374l-470 0M1000 1050l-235 324M765 1374l-145-448M1000 1050l-380-124M1000 650l-380 276M1000 650l470-247M1380 926l90-523M1380 926l381 371M1235 1374l526-77M1000 1850l235-476M1000 1850l-235-476M239 1297l526 77M239 1297l381-371M530 403l90 523M1000 650l-470-247M1470 403l291 894M1000 1850l761-553M1000 1850l-761-553M239 1297l291-894M530 403l940 0"/><path class="cw q" fill="none" stroke="#FFFFFF" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1000 1050l0-400M1000 650l380 276M1000 1050l380-124M1380 926l-145 448M1000 1050l235 324M1235 1374l-470 0M1000 1050l-235 324M765 1374l-145-448M1000 1050l-380-124M1000 650l-380 276M1000 650l470-247M1380 926l90-523M1380 926l381 371M1235 1374l526-77M1000 1850l235-476M1000 1850l-235-476M239 1297l526 77M239 1297l381-371M530 403l90 523M1000 650l-470-247M1470 403l291 894M1000 1850l761-553M1000 1850l-761-553M239 1297l291-894M530 403l940 0"/><path class="fk" fill="#1B1B1A" d="M1000 910l-46-110 92 0zM1239 823l-116-27 54-74zM1133 1007l91-78 28 87zM1326 1093l10 119-87-29zM1153 1260l-102-62 74-54zM940 1374l110-46 0 92zM918 1163l-28 116-74-54zM711 1207l-78-90 88-29zM867 1007l-119 9 28-87zM858 753l-62 102-54-75zM1288 498l-76 92-43-81zM1415 724l-27-116 91 15zM1528 1070l111 44-65 66zM1557 1327l-102 61-13-91zM1091 1666l7-119 83 40zM856 1558l90 78-83 41zM561 1344l-115 30 13-91zM386 1154l47-110 64 66zM585 724l-64-101 91-15zM712 498l119 11-43 81zM1597 793l78 90-88 29zM1429 1538l-62 102-54-74zM668 1609l-116-28 54-74zM366 907l-10-119 88 29zM940 403l110-46 0 92z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M944 1050a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM944 650a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM1414 403a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM1324 926a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM1705 1297a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM1179 1374a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM944 1850a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM709 1374a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM183 1297a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM564 926a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM474 403a56 56 0 1 0 112 0a56 56 0 1 0-112 0z"/></svg>
+
+</div>
+<p class="no"><span>No. 28</span> <span>30 December 2026</span></p>
+<h3><a href="../tutte-3-flow/"><span class="nb">One-way</span> streets with balanced crossings</a></h3>
+<p class="q"><i>The claim.</i> Every <span class="nb">4-edge-connected</span> graph of treewidth at most 5 has a <span class="nb">nowhere-zero</span> <span class="nb">3-flow</span>. Tutte’s conjecture of 1972, without a bound on the treewidth, remains open.</p>
+</li>
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fb" fill="#2F6690" d="M474 1462l148 108-56 174-184 0-56-174zM326 1006l148 107-57 175-183 0-57-175zM714 1288l148 108-56 174-184 0-56-174zM566 831l148 108-57 174-183 0-57-174zM417 374l149 108-57 175-183 0-57-175zM1103 1570l148 108-57 174-183 0-57-174zM954 1113l149 108-57 175-184 0-56-175zM806 657l148 107-57 175-183 0-57-175zM657 200l149 108-57 174-183 0-57-174zM1343 1396l148 107-57 175-183 0-57-175zM1194 939l149 108-57 174-183 0-57-174zM1046 482l148 108-56 174-184 0-57-174zM1583 1221l148 108-57 174-183 0-57-174zM1434 764l149 108-57 175-183 0-57-175zM1286 308l148 108-56 174-184 0-56-174zM1674 590l149 108-57 174-183 0-57-174z"/><path class="fB" fill="#A6C3D8" d="M326 1570l-149-108 57-174 183 0 57 174zM714 1852l-148-108 56-174 184 0 56 174zM566 1396l-149-108 57-175 183 0 57 175zM417 939l-148-108 57-174 183 0 57 174zM954 1678l-148-108 56-174 184 0 57 174zM806 1221l-149-108 57-174 183 0 57 174zM657 764l-148-107 57-175 183 0 57 175zM1343 1960l-149-108 57-174 183 0 57 174zM1194 1503l-148-107 57-175 183 0 57 175zM1046 1047l-149-108 57-175 184 0 56 175zM897 590l-148-108 57-174 183 0 57 174zM1583 1786l-149-108 57-175 183 0 57 175zM1434 1329l-148-108 57-174 183 0 57 174zM1286 872l-148-108 56-174 184 0 56 174zM1674 1154l-148-107 57-175 183 0 57 175zM1526 698l-148-108 56-174 184 0 56 174z"/><path class="fr" fill="#C4432E" d="M326 1006l148 107-57-174-148-108zM1046 482l148 108-56-174-149-108zM1434 764l149 108-57-174-148-108zM1343 1396l148 107-57-174-148-108zM474 1462l148 108-56-174-149-108zM714 1288l148 108-56-175-149-108zM862 1744l149 108-57-174-148-108zM1194 939l149 108-57-175-148-108zM1583 1221l148 108-57-175-148-107zM1103 1570l148 108-57-175-148-107zM566 831l148 108-57-175-148-107zM954 1113l149 108-57-174-149-108zM806 657l148 107-57-174-148-108z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M474 1462l148 108-56 174-184 0-56-174zM326 1006l148 107-57 175-183 0-57-175zM326 1570l-149-108 57-174 183 0 57 174zM714 1288l148 108-56 174-184 0-56-174zM714 1852l-148-108 56-174 184 0 56 174zM566 831l148 108-57 174-183 0-57-174zM566 1396l-149-108 57-175 183 0 57 175zM417 374l149 108-57 175-183 0-57-175zM417 939l-148-108 57-174 183 0 57 174zM1103 1570l148 108-57 174-183 0-57-174zM954 1113l149 108-57 175-184 0-56-175zM954 1678l-148-108 56-174 184 0 57 174zM806 657l148 107-57 175-183 0-57-175zM806 1221l-149-108 57-174 183 0 57 174zM657 200l149 108-57 174-183 0-57-174zM657 764l-148-107 57-175 183 0 57 175zM1343 1396l148 107-57 175-183 0-57-175zM1343 1960l-149-108 57-174 183 0 57 174zM1194 939l149 108-57 174-183 0-57-174zM1194 1503l-148-107 57-175 183 0 57 175zM1046 482l148 108-56 174-184 0-57-174zM1046 1047l-149-108 57-175 184 0 56 175zM897 590l-148-108 57-174 183 0 57 174zM1583 1221l148 108-57 174-183 0-57-174zM1583 1786l-149-108 57-175 183 0 57 175zM1434 764l149 108-57 175-183 0-57-175zM1434 1329l-148-108 57-174 183 0 57 174zM1286 308l148 108-56 174-184 0-56-174zM1286 872l-148-108 56-174 184 0 56 174zM1674 590l149 108-57 174-183 0-57-174zM1674 1154l-148-107 57-175 183 0 57 175zM1526 698l-148-108 56-174 184 0 56 174zM326 1006l148 107-57-174-148-108zM1046 482l148 108-56-174-149-108zM1434 764l149 108-57-174-148-108zM1343 1396l148 107-57-174-148-108zM474 1462l148 108-56-174-149-108zM714 1288l148 108-56-175-149-108zM862 1744l149 108-57-174-148-108zM1194 939l149 108-57-175-148-108zM1583 1221l148 108-57-175-148-107zM1103 1570l148 108-57-175-148-107zM566 831l148 108-57-175-148-107zM954 1113l149 108-57-174-149-108zM806 657l148 107-57-174-148-108z"/></svg>
+
+</div>
+<p class="no"><span>No. 19</span> <span>26 December 2026</span></p>
+<h3><a href="../tiles-forbidden-symmetries/">Can all tiles have <span class="nb">five-fold</span> symmetry?</a></h3>
+<p class="q"><i>The claim.</i> A doubly periodic tiling of the plane by polygons, with finitely many tiles per period, cannot consist only of tiles with <span class="nb">five-fold</span>, <span class="nb">seven-fold</span> or higher rotational symmetry. For other tilings, the question remains open.</p>
+</li>
+</ul>
+</section>
+<nav class="onward" aria-label="More notes">
+<p>Newer: <a href="../tutte-3-flow/"><span class="nb">One-way</span> streets with balanced crossings</a></p>
+<p>Older: <a href="../tiles-forbidden-symmetries/">Can all tiles have <span class="nb">five-fold</span> symmetry?</a></p>
+<p><a href="../">All 35 notes</a></p>
+</nav>
+</main>
+<footer class="foot">
+<div class="cols">
+<div>
+<p><b>Sami Bouchebaba</b><br>Texts, programs and pictures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+</div>
+<ul>
+<li><a href="../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../feed.xml">Feed of new notes</a></li>
+</ul>
+<p class="fine">Every model is computed from the data or the statements of its note, or from an example that its caption names. It is an illustration, not a proof. The site sets no cookies and loads nothing from other sites. Typeface: TeX Gyre Schola.</p>
+</div>
+</footer>
+</body>
+</html>

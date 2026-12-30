@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matrices whose powers are P-matrices: a parity law, two negative answers, and the main question for real matrices up to order 7 | Open Problems in Mathematics</title>
+<meta name="description" content="Not peer-reviewed. If all powers of a real matrix of order at most 7 are P-matrices, then all its eigenvalues are positive. Order 8 is treated in a later note; from order 9 on, this question from 1986 is open as far as we know, because Xie (2026) found a gap in a proof published in 2024.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/p-matrix-powers/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25611560">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Matrices whose powers are P-matrices: a parity law, two negative answers, and the main question for real matrices up to order 7">
+<meta property="og:description" content="Not peer-reviewed. If all powers of a real matrix of order at most 7 are P-matrices, then all its eigenvalues are positive. Order 8 is treated in a later note; from order 9 on, this question from 1986 is open as far as we know, because Xie (2026) found a gap in a proof published in 2024.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/models/notes/p-matrix-powers/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/models/share/p-matrix-powers.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Matrices whose powers are P-matrices: a parity law, two negative answers, and the main question for real matrices up to order 7">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191A" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.className="js";try{var c={print:"light",plate:"dark"}[localStorage.getItem("sheet")];if(c)document.documentElement.dataset.colours=c}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="../../assets/icon.svg">
+<link rel="preload" href="../../assets/fonts/notes-schola-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/notes-schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=a7f2c6d2">
+<script defer src="../../assets/site.js?v=a7f2c6d2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+<a class="name" href="../../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+<span>Open Problems in Mathematics</span></a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../" aria-current="true">Notes</a></li>
+<li><a href="../../how-this-works/">How this works</a></li>
+<li><a href="../../for-experts/">For experts</a></li>
+<li><a href="../../about/">About</a></li>
+</ul>
+</nav>
+<nav class="designs" aria-label="Design of this site">
+<span aria-hidden="true">Design</span>
+<ul>
+<li><a href="../../../notes/p-matrix-powers/"><svg class="ball" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6" d="M5 50a45 45 0 1 0 90 0a45 45 0 1 0-90 0z"/><path fill="none" stroke="currentColor" stroke-width="5.5" d="M21 20Q50 34 79 20M8 37Q50 60 92 37M6 55Q50 82 94 55M15 75Q50 96 85 75"/></svg>
+Engraving</a></li>
+<li><a href="./" aria-current="true"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<button class="lamp" type="button" aria-label="Dark colours" aria-pressed="false" title="Light or dark colours" hidden></button>
+</header>
+<main id="main" class="paper">
+<article>
+<div class="note">
+<header class="title">
+<p class="no"><span>No. 25</span> <a href="../#matrices">Matrices, differential equations and spectra</a></p>
+<h1>Matrices whose powers are <span class="nb">P-matrices</span>: a parity law, two negative answers, and the main question for real matrices up to order 7</h1>
+<p class="friendly">Matrices with <span class="nb">well-behaved</span> powers</p>
+<p class="by">Sami Bouchebaba, 24 December 2026, version 1.0</p>
+</header>
+<div class="side">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fw" fill="#FFFFFF" d="M100 1060a900 900 0 1 0 1800 0a900 900 0 1 0-1800 0z"/><path class="fB" fill="#A6C3D8" d="M1000 1060L1000 160A900 900 0 0 0 1000 1960z"/><path class="fb" fill="#2F6690" d="M1000 1060L550 281A900 900 0 0 0 550 1839z"/><path class="fY" fill="#F3D793" d="M1000 1060L364 424A900 900 0 0 0 364 1696z"/><path class="fy" fill="#E0A526" d="M1000 1060L272 531A900 900 0 0 0 272 1589z"/><path class="fR" fill="#EDAC9E" d="M1000 1060L221 610A900 900 0 0 0 221 1510z"/><path class="fr" fill="#C4432E" d="M1000 1060L189 670A900 900 0 0 0 189 1450z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1000 1060L1000 160A900 900 0 0 0 1000 1960zM1000 1060L550 281A900 900 0 0 0 550 1839zM1000 1060L364 424A900 900 0 0 0 364 1696zM1000 1060L272 531A900 900 0 0 0 272 1589zM1000 1060L221 610A900 900 0 0 0 221 1510zM1000 1060L189 670A900 900 0 0 0 189 1450z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M100 1060a900 900 0 1 0 1800 0a900 900 0 1 0-1800 0z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M956 1060a44 44 0 1 0 88 0a44 44 0 1 0-88 0z"/></svg>
+
+</div>
+<div class="label">
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+<p class="go"><a class="button" href="../../../notes/p-matrix-powers/p-matrix-powers.pdf">Read the note <span>PDF, 12 pages</span></a></p>
+<p class="go"><a href="#plain">In plain words</a></p>
+<p class="q"><i>The claim.</i> If all powers of a real matrix of order at most 7 are <span class="nb">P-matrices</span>, then all its eigenvalues are positive. Order 8 is treated in a later note; from order 9 on, this question from 1986 is open as far as we know, because Xie (2026) found a gap in a proof published in 2024.</p>
+</div>
+</div>
+<section class="abstract" aria-labelledby="abstract">
+<h2 id="abstract">Abstract</h2>
+<p>A square matrix is a <span class="nb">P-matrix</span> if all its principal minors are positive. Must all eigenvalues of A be positive numbers if all powers A, A<sup>2</sup>, A<sup>3</sup>, … are <span class="nb">P-matrices</span>? This question of Friedland, posed in print by Hershkowitz and Johnson in 1986, remains open for real matrices from order 8 on and for complex matrices from order 5 on; a proof published in 2024 has a gap. This note proves partial results. For real matrices of order at most 7 the answer is yes (known: order at most 4). If only A and A<sup>2</sup> are <span class="nb">P-matrices</span>, all eigenvalues have positive real part for real matrices of order at most 6 and for complex matrices of order 4 (known: order at most 3).</p>
+<p>The main tool is a parity law with a topological proof: if A is a real matrix of any order and A and A<sup>2</sup> are <span class="nb">P-matrices</span>, then the number of eigenvalues of A with negative real part is divisible by 4. It leads to negative answers to two related questions of Hershkowitz, Johnson and Keller: the spectra of matrices with <span class="nb">P-matrix</span> powers are not the same as the spectra of matrices whose powers have positive sums of principal minors of each order. For the set of all powers there are counterexamples for real matrices of every order <span class="nb">n ≥ 5</span> and for complex matrices of order 5; for the powers A, A<sup>2</sup>, for real matrices of every order <span class="nb">n ≥ 4</span> and for complex matrices of order 4. For the set of all powers, a correct proof of the theorem of 2024 would have implied this answer; what is new is a valid proof.</p>
+<p>The proofs do not depend on a computer. Two short programs that repeat the arithmetic exactly are included; see README.txt. The paper of 1986 was not available to us in the original and is quoted from later papers.</p>
+<div class="later">
+<p>This note calls the question open for real matrices from order 8 on. Since then, a later note claims the answer yes for order 8, too, and for real matrices of every order with at most four positive eigenvalues. The later note: <a href="../p-matrix-powers-order-8/">Real matrices with <span class="nb">P-matrix</span> powers: all eigenvalues are positive up to order 8</a></p>
+</div>
+</section>
+<div class="caption">
+<p><i>The model.</i> A theorem that the note uses: the eigenvalues of a <span class="nb">P-matrix</span> with n rows stay out of a wedge around the negative axis. The wedges for <span class="nb">n = 2</span>, 3, 4, 5, 6 and 7, one on top of the other. An illustration, not a proof.</p>
+<p><i>Official version.</i> <a href="https://doi.org/10.5281/zenodo.25611560">doi.org/10.5281/zenodo.25611560</a></p>
+</div>
+</div>
+
+<section class="plain" aria-labelledby="plain">
+<h2 id="plain">In plain words</h2>
+<dl class="four">
+<div><dt>The question</dt><dd>A matrix is a square table of numbers that can be multiplied by itself. Suppose certain key figures, the principal minors, are positive for the table and for all its powers. Must its stretching factors, the eigenvalues, be positive, too?</dd></div>
+<div><dt>The claim</dt><dd>Yes, for real matrices with at most 7 rows and columns: if all powers are <span class="nb">P-matrices</span> (all principal minors positive), then all eigenvalues are positive numbers. This was known for at most 4 rows. Two related questions have the answer no.</dd></div>
+<div><dt>What stays open</dt><dd>A later note treats real matrices with 8 rows. Larger ones, and complex ones with 5 or more rows, remain open; a proof of 2024 has a gap (Xie, 2026).</dd></div>
+<div><dt>Evidence</dt><dd>Written proofs without a computer. Two short programs repeat the arithmetic exactly.<p class="tags"><a href="../../how-this-works/#kinds" title="The argument is written out in full, by AI systems.">written proof</a> </p></dd></div>
+</dl>
+</section>
+
+
+
+
+<section class="pair" aria-labelledby="made">
+<h2 id="made">How it was made and checked</h2>
+<div class="text">
+<p>The proofs were found and the note was written by an AI system (Anthropic’s Claude) working under the author’s direction. A second AI system (OpenAI’s GPT-6.3 Astra) refereed an earlier manuscript. It confirmed the theorems and found a false remark, a missing step in a proof for complex matrices, and a computation that was wrongly called exact. These points have been repaired; the second system then checked the parts with new arguments and found no error in them. The author is not a mathematician; no human expert has checked the proofs, and the note is not <span class="nb">peer-reviewed</span>. Reports of errors are welcome.</p>
+
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="versions">
+<h2 id="versions">Versions and files</h2>
+<div class="text">
+<ul class="plainlist">
+<li>Version 1.0, 24 December 2026: <a href="https://doi.org/10.5281/zenodo.25611560">10.5281/zenodo.25611560</a>, with all files</li>
+</ul>
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="cite">
+<h2 id="cite">How to cite</h2>
+<div class="text">
+<p>Sami Bouchebaba, <cite>Matrices whose powers are <span class="nb">P-matrices</span>: a parity law, two negative answers, and the main question for real matrices up to order 7</cite>, version 1.0, Zenodo, 24 December 2026, <a href="https://doi.org/10.5281/zenodo.25611560">https://doi.org/10.5281/zenodo.25611560</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@misc{bouchebaba2026p-matrix-powers,
+  author    = {Bouchebaba, Sami},
+  title     = {{Matrices whose powers are P-matrices: a parity law, two negative answers, and the main question for real matrices up to order 7}},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25611560},
+  url       = {https://doi.org/10.5281/zenodo.25611560},
+  note      = {Preprint, not peer-reviewed}
+}
+</code></pre>
+<p><a href="../../../notes/p-matrix-powers/p-matrix-powers.bib">Download the file</a></p>
+</details>
+<p class="keys"><i>Keywords.</i> P-matrices, eigenvalues, matrix powers, principal minors</p>
+</div>
+</section>
+</article>
+
+<section class="near" aria-labelledby="near">
+<h2 id="near">Related notes</h2>
+<ul class="shelf">
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M1000 160a900 900 0 0 0 0 1800z"/><path class="fR" fill="#EDAC9E" d="M1000 160a900 900 0 0 1 0 1800z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1000 160a900 900 0 0 0 0 1800zM1000 160a900 900 0 0 1 0 1800z"/><path class="z" fill="none" stroke="#1B1B1A" stroke-width="2.6" vector-effect="non-scaling-stroke" d="M630 720l625 0M1388 780l-679 438M630 1340l625 0M1388 1280l-679-438"/><path class="fk" fill="#1B1B1A" d="M1345 720l-110 56 0-112zM633 1267l62-107 61 94zM1345 1340l-110 56 0-112zM633 793l123 13-61 94z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1345 720l-110 56 0-112zM633 1267l62-107 61 94zM1345 1340l-110 56 0-112zM633 793l123 13-61 94z"/><path class="fb e" fill="#2F6690" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M410 720a110 110 0 1 0 220 0a110 110 0 1 0-220 0zM410 1340a110 110 0 1 0 220 0a110 110 0 1 0-220 0z"/><path class="fr e" fill="#C4432E" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1370 720a110 110 0 1 0 220 0a110 110 0 1 0-220 0zM1370 1340a110 110 0 1 0 220 0a110 110 0 1 0-220 0z"/><path class="fb" fill="#2F6690" d="M1000 1610a110 110 0 0 0 0 220z"/><path class="fr" fill="#C4432E" d="M1000 1610a110 110 0 0 1 0 220z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M890 1720a110 110 0 1 0 220 0a110 110 0 1 0-220 0zM1000 1610a110 110 0 0 1 0 220z"/></svg>
+
+</div>
+<p class="no"><span>No. 30</span> <span>30 December 2026</span></p>
+<h3><a href="../p-matrix-powers-order-8/">Matrices with <span class="nb">well-behaved</span> powers, up to eight rows</a></h3>
+<p class="q"><i>The claim.</i> If all powers of a real matrix of order at most 8 are <span class="nb">P-matrices</span>, then all its eigenvalues are positive; the same holds for real matrices of every order with at most four positive eigenvalues. In general, this question from 1986 remains open for real matrices from order 9 on.</p>
+</li>
+</ul>
+</section>
+<nav class="onward" aria-label="More notes">
+<p>Newer: <a href="../matthews-sumner-claw-free/">Round trips in <span class="nb">claw-free</span> networks</a></p>
+<p>Older: <a href="../angular-spread/">Cubes with bent faces</a></p>
+<p><a href="../">All 35 notes</a></p>
+</nav>
+</main>
+<footer class="foot">
+<div class="cols">
+<div>
+<p><b>Sami Bouchebaba</b><br>Texts, programs and pictures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+</div>
+<ul>
+<li><a href="../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../feed.xml">Feed of new notes</a></li>
+</ul>
+<p class="fine">Every model is computed from the data or the statements of its note, or from an example that its caption names. It is an illustration, not a proof. The site sets no cookies and loads nothing from other sites. Typeface: TeX Gyre Schola.</p>
+</div>
+</footer>
+</body>
+</html>

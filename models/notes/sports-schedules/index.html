@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A better lower bound and optimal schedules for the constant-distance Travelling Tournament Problem | Open Problems in Mathematics</title>
+<meta name="description" content="Not peer-reviewed. Schedules with the fewest possible trips for 18, 24, 30 and 36 teams and, among mirrored schedules, for 26, 32 and 38 teams, if all distances are equal and no team plays more than three home or away games in a row.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/sports-schedules/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25589629">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A better lower bound and optimal schedules for the constant-distance Travelling Tournament Problem">
+<meta property="og:description" content="Not peer-reviewed. Schedules with the fewest possible trips for 18, 24, 30 and 36 teams and, among mirrored schedules, for 26, 32 and 38 teams, if all distances are equal and no team plays more than three home or away games in a row.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/models/notes/sports-schedules/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/models/share/sports-schedules.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A better lower bound and optimal schedules for the constant-distance Travelling Tournament Problem">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191A" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.className="js";try{var c={print:"light",plate:"dark"}[localStorage.getItem("sheet")];if(c)document.documentElement.dataset.colours=c}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="../../assets/icon.svg">
+<link rel="preload" href="../../assets/fonts/notes-schola-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/notes-schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=a7f2c6d2">
+<script defer src="../../assets/site.js?v=a7f2c6d2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+<a class="name" href="../../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+<span>Open Problems in Mathematics</span></a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../" aria-current="true">Notes</a></li>
+<li><a href="../../how-this-works/">How this works</a></li>
+<li><a href="../../for-experts/">For experts</a></li>
+<li><a href="../../about/">About</a></li>
+</ul>
+</nav>
+<nav class="designs" aria-label="Design of this site">
+<span aria-hidden="true">Design</span>
+<ul>
+<li><a href="../../../notes/sports-schedules/"><svg class="ball" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6" d="M5 50a45 45 0 1 0 90 0a45 45 0 1 0-90 0z"/><path fill="none" stroke="currentColor" stroke-width="5.5" d="M21 20Q50 34 79 20M8 37Q50 60 92 37M6 55Q50 82 94 55M15 75Q50 96 85 75"/></svg>
+Engraving</a></li>
+<li><a href="./" aria-current="true"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<button class="lamp" type="button" aria-label="Dark colours" aria-pressed="false" title="Light or dark colours" hidden></button>
+</header>
+<main id="main" class="paper">
+<article>
+<div class="note">
+<header class="title">
+<p class="no"><span>No. 3</span> <a href="../#combinatorics">Combinatorics and scheduling</a></p>
+<h1>A better lower bound and optimal schedules for the constant-distance Travelling Tournament Problem</h1>
+<p class="friendly">League schedules with the fewest trips</p>
+<p class="by">Sami Bouchebaba, 24 December 2026, version 2.0</p>
+</header>
+<div class="side">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fw" fill="#FFFFFF" d="M100 260l1800 0 0 1700-1800 0z"/><path class="fB" fill="#A6C3D8" d="M1700 560l100 0 0 50-100 0zM1800 1310l100 0 0 50-100 0z"/><path class="fb" fill="#2F6690" d="M100 360l100 0 0 100-100 0zM200 660l100 0 0 100-100 0zM300 1010l100 0 0 100-100 0zM400 410l100 0 0 100-100 0zM500 1860l100 0 0 100-100 0zM600 710l100 0 0 100-100 0zM700 1860l100 0 0 100-100 0zM800 1410l100 0 0 100-100 0zM900 710l100 0 0 100-100 0zM1000 260l100 0 0 100-100 0zM1100 560l100 0 0 100-100 0zM1200 1110l100 0 0 100-100 0zM1300 1410l100 0 0 100-100 0zM1400 1460l100 0 0 100-100 0zM1500 1710l100 0 0 100-100 0zM1600 1760l100 0 0 100-100 0zM1700 1060l100 0 0 100-100 0zM1700 1310l100 0 0 100-100 0zM1800 810l100 0 0 100-100 0zM1800 1060l100 0 0 100-100 0zM100 610l100 0 0 150-100 0zM100 910l100 0 0 150-100 0zM100 1210l100 0 0 150-100 0zM100 1510l100 0 0 150-100 0zM100 1810l100 0 0 150-100 0zM200 410l100 0 0 150-100 0zM200 910l100 0 0 150-100 0zM200 1210l100 0 0 150-100 0zM200 1510l100 0 0 150-100 0zM200 1810l100 0 0 150-100 0zM300 410l100 0 0 150-100 0zM300 710l100 0 0 150-100 0zM300 1210l100 0 0 150-100 0zM300 1510l100 0 0 150-100 0zM300 1810l100 0 0 150-100 0zM400 660l100 0 0 150-100 0zM400 960l100 0 0 150-100 0zM400 1260l100 0 0 150-100 0zM400 1510l100 0 0 150-100 0zM400 1810l100 0 0 150-100 0zM500 410l100 0 0 150-100 0zM500 710l100 0 0 150-100 0zM500 1010l100 0 0 150-100 0zM500 1310l100 0 0 150-100 0zM500 1560l100 0 0 150-100 0zM600 410l100 0 0 150-100 0zM600 960l100 0 0 150-100 0zM600 1260l100 0 0 150-100 0zM600 1560l100 0 0 150-100 0zM600 1810l100 0 0 150-100 0zM700 410l100 0 0 150-100 0zM700 710l100 0 0 150-100 0zM700 1010l100 0 0 150-100 0zM700 1310l100 0 0 150-100 0zM700 1610l100 0 0 150-100 0zM800 410l100 0 0 150-100 0zM800 610l100 0 0 150-100 0zM800 910l100 0 0 150-100 0zM800 1160l100 0 0 150-100 0zM800 1660l100 0 0 150-100 0zM900 410l100 0 0 150-100 0zM900 910l100 0 0 150-100 0zM900 1160l100 0 0 150-100 0zM900 1360l100 0 0 150-100 0zM900 1660l100 0 0 150-100 0zM1000 460l100 0 0 150-100 0zM1000 760l100 0 0 150-100 0zM1000 1060l100 0 0 150-100 0zM1000 1360l100 0 0 150-100 0zM1000 1660l100 0 0 150-100 0zM1100 260l100 0 0 150-100 0zM1100 760l100 0 0 150-100 0zM1100 1060l100 0 0 150-100 0zM1100 1360l100 0 0 150-100 0zM1100 1660l100 0 0 150-100 0zM1200 260l100 0 0 150-100 0zM1200 560l100 0 0 150-100 0zM1200 860l100 0 0 150-100 0zM1200 1360l100 0 0 150-100 0zM1200 1660l100 0 0 150-100 0zM1300 260l100 0 0 150-100 0zM1300 510l100 0 0 150-100 0zM1300 810l100 0 0 150-100 0zM1300 1110l100 0 0 150-100 0zM1300 1660l100 0 0 150-100 0zM1400 260l100 0 0 150-100 0zM1400 560l100 0 0 150-100 0zM1400 860l100 0 0 150-100 0zM1400 1160l100 0 0 150-100 0zM1400 1710l100 0 0 150-100 0zM1500 260l100 0 0 150-100 0zM1500 560l100 0 0 150-100 0zM1500 810l100 0 0 150-100 0zM1500 1110l100 0 0 150-100 0zM1500 1410l100 0 0 150-100 0zM1600 260l100 0 0 150-100 0zM1600 560l100 0 0 150-100 0zM1600 860l100 0 0 150-100 0zM1600 1160l100 0 0 150-100 0zM1600 1460l100 0 0 150-100 0zM1700 260l100 0 0 150-100 0zM1700 760l100 0 0 150-100 0zM1700 1510l100 0 0 150-100 0zM1700 1810l100 0 0 150-100 0zM1800 260l100 0 0 150-100 0zM1800 560l100 0 0 150-100 0zM1800 1510l100 0 0 150-100 0zM1800 1810l100 0 0 150-100 0z"/><path class="t" fill="none" stroke="#1B1B1A" stroke-width="0.8" vector-effect="non-scaling-stroke" d="M200 260l0 1700M300 260l0 1700M400 260l0 1700M500 260l0 1700M600 260l0 1700M700 260l0 1700M800 260l0 1700M900 260l0 1700M1000 260l0 1700M1100 260l0 1700M1200 260l0 1700M1300 260l0 1700M1400 260l0 1700M1500 260l0 1700M1600 260l0 1700M1700 260l0 1700M1800 260l0 1700M1700 560l100 0 0 50-100 0M1800 1310l100 0 0 50-100 0M100 360l100 0 0 100-100 0M200 660l100 0 0 100-100 0M300 1010l100 0 0 100-100 0M400 410l100 0 0 100-100 0M500 1860l100 0 0 100-100 0M600 710l100 0 0 100-100 0M700 1860l100 0 0 100-100 0M800 1410l100 0 0 100-100 0M900 710l100 0 0 100-100 0M1000 260l100 0 0 100-100 0M1100 560l100 0 0 100-100 0M1200 1110l100 0 0 100-100 0M1300 1410l100 0 0 100-100 0M1400 1460l100 0 0 100-100 0M1500 1710l100 0 0 100-100 0M1600 1760l100 0 0 100-100 0M1700 1060l100 0 0 100-100 0M1700 1310l100 0 0 100-100 0M1800 810l100 0 0 100-100 0M1800 1060l100 0 0 100-100 0M100 610l100 0 0 150-100 0M100 910l100 0 0 150-100 0M100 1210l100 0 0 150-100 0M100 1510l100 0 0 150-100 0M100 1810l100 0 0 150-100 0M200 410l100 0 0 150-100 0M200 910l100 0 0 150-100 0M200 1210l100 0 0 150-100 0M200 1510l100 0 0 150-100 0M200 1810l100 0 0 150-100 0M300 410l100 0 0 150-100 0M300 710l100 0 0 150-100 0M300 1210l100 0 0 150-100 0M300 1510l100 0 0 150-100 0M300 1810l100 0 0 150-100 0M400 660l100 0 0 150-100 0M400 960l100 0 0 150-100 0M400 1260l100 0 0 150-100 0M400 1510l100 0 0 150-100 0M400 1810l100 0 0 150-100 0M500 410l100 0 0 150-100 0M500 710l100 0 0 150-100 0M500 1010l100 0 0 150-100 0M500 1310l100 0 0 150-100 0M500 1560l100 0 0 150-100 0M600 410l100 0 0 150-100 0M600 960l100 0 0 150-100 0M600 1260l100 0 0 150-100 0M600 1560l100 0 0 150-100 0M600 1810l100 0 0 150-100 0M700 410l100 0 0 150-100 0M700 710l100 0 0 150-100 0M700 1010l100 0 0 150-100 0M700 1310l100 0 0 150-100 0M700 1610l100 0 0 150-100 0M800 410l100 0 0 150-100 0M800 610l100 0 0 150-100 0M800 910l100 0 0 150-100 0M800 1160l100 0 0 150-100 0M800 1660l100 0 0 150-100 0M900 410l100 0 0 150-100 0M900 910l100 0 0 150-100 0M900 1160l100 0 0 150-100 0M900 1360l100 0 0 150-100 0M900 1660l100 0 0 150-100 0M1000 460l100 0 0 150-100 0M1000 760l100 0 0 150-100 0M1000 1060l100 0 0 150-100 0M1000 1360l100 0 0 150-100 0M1000 1660l100 0 0 150-100 0M1100 260l100 0 0 150-100 0M1100 760l100 0 0 150-100 0M1100 1060l100 0 0 150-100 0M1100 1360l100 0 0 150-100 0M1100 1660l100 0 0 150-100 0M1200 260l100 0 0 150-100 0M1200 560l100 0 0 150-100 0M1200 860l100 0 0 150-100 0M1200 1360l100 0 0 150-100 0M1200 1660l100 0 0 150-100 0M1300 260l100 0 0 150-100 0M1300 510l100 0 0 150-100 0M1300 810l100 0 0 150-100 0M1300 1110l100 0 0 150-100 0M1300 1660l100 0 0 150-100 0M1400 260l100 0 0 150-100 0M1400 560l100 0 0 150-100 0M1400 860l100 0 0 150-100 0M1400 1160l100 0 0 150-100 0M1400 1710l100 0 0 150-100 0M1500 260l100 0 0 150-100 0M1500 560l100 0 0 150-100 0M1500 810l100 0 0 150-100 0M1500 1110l100 0 0 150-100 0M1500 1410l100 0 0 150-100 0M1600 260l100 0 0 150-100 0M1600 560l100 0 0 150-100 0M1600 860l100 0 0 150-100 0M1600 1160l100 0 0 150-100 0M1600 1460l100 0 0 150-100 0M1700 260l100 0 0 150-100 0M1700 760l100 0 0 150-100 0M1700 1510l100 0 0 150-100 0M1700 1810l100 0 0 150-100 0M1800 260l100 0 0 150-100 0M1800 560l100 0 0 150-100 0M1800 1510l100 0 0 150-100 0M1800 1810l100 0 0 150-100 0"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M100 260l1800 0 0 1700-1800 0z"/></svg>
+
+</div>
+<div class="label">
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+<p class="go"><a class="button" href="../../../notes/sports-schedules/sports-schedules.pdf">Read the note <span>PDF, 8 pages</span></a></p>
+<p class="go"><a href="#plain">In plain words</a> <a href="#film">Film</a> <a href="#pictures">Pictures</a></p>
+<p class="q"><i>The claim.</i> Schedules with the fewest possible trips for 18, 24, 30 and 36 teams and, among mirrored schedules, for 26, 32 and 38 teams, if all distances are equal and no team plays more than three home or away games in a row.</p>
+</div>
+</div>
+<section class="abstract" aria-labelledby="abstract">
+<h2 id="abstract">Abstract</h2>
+<p>In the constant-distance Travelling Tournament Problem one looks for a double round robin schedule with as few travel legs as possible, when no team may play more than three consecutive home games or three consecutive away games. For n teams, n divisible by 6, we prove that every schedule has at least <span class="nb">(4/3)n<sup>2</sup> − n + ⌊n/12⌋</span> legs. For mirrored schedules and n ≡ 2 (mod 6) we prove the lower bound <span class="nb">(4n<sup>2</sup> − 2n)/3 + ⌊(n−2)/12⌋</span>. Without the last terms these are the bounds of 2006 by Fujiwara, Imahori, Matsui and Miyashiro and by Urrutia and Ribeiro. The enclosed schedules attain the new bounds for 24 and 36 teams (746 and 1695 legs) and, mirrored, for 26, 32 and 38 teams (886, 1346 and 1903 legs). For 18 and 30 teams we prove that 416 and 1173 legs are optimal. These seven instances were open in the RobinX repository on 24 December 2026.</p>
+</section>
+<div class="caption">
+<p><i>The model.</i> The schedule for 18 teams from the note: one column for each team, 34 rounds from top to bottom. White: at home. Blue: away, at most three times in a row. An illustration, not a proof.</p>
+<p><i>Official version.</i> <a href="https://doi.org/10.5281/zenodo.25589629">doi.org/10.5281/zenodo.25589629</a></p>
+</div>
+</div>
+
+<section class="plain" aria-labelledby="plain">
+<h2 id="plain">In plain words</h2>
+<dl class="four">
+<div><dt>The question</dt><dd>In one season, every team visits every other team once and plays at most three games in a row at home or away. Teams travel straight from one away game to the next. How few trips can the league need?</dd></div>
+<div><dt>The claim</dt><dd>The note gives schedules with the fewest possible trips for 18, 24, 30 and 36 teams. For 26, 32 and 38 teams it does so among mirrored schedules, in which the second half repeats the first with home and away exchanged.</dd></div>
+<div><dt>What stays open</dt><dd>The smallest number of trips for more than 40 teams, in general. The note does not treat leagues in which distances matter.</dd></div>
+<div><dt>Evidence</dt><dd>Explicit schedules, which a program checks. A written proof, with certificates that can be checked by hand or by two programs, shows that fewer trips are impossible.<p class="tags"><a href="../../how-this-works/#kinds" title="The argument is written out in full, by AI systems.">written proof</a> <a href="../../how-this-works/#kinds" title="The files contain the objects themselves, so anyone can check them.">explicit examples</a> <a href="../../how-this-works/#kinds" title="Programs check a finite part of the argument or the data.">computer check</a> </p></dd></div>
+</dl>
+</section>
+
+
+<section class="dark" aria-labelledby="film">
+<div class="cinema">
+<div class="say">
+<h2 id="film">The film: The season with the fewest trips</h2>
+<p class="no">1:38 minutes, with captions</p>
+<p>The films illustrate the claims and prove nothing. The voice is AI-generated.</p>
+<p><i>Simplified.</i> Every trip counts the same, whatever the distance. The island, the places and the speed are invented; the games come from the published schedule for 18 teams. Other schedules with 416 trips were known before; the note adds the claimed proof that fewer is impossible.</p>
+</div>
+<div class="screen">
+<video controls preload="none" playsinline width="1280" height="720" poster="../../../notes/sports-schedules/film.jpg" aria-label="The season with the fewest trips">
+<source src="../../../notes/sports-schedules/film.mp4" type="video/mp4">
+<track kind="captions" src="../../../notes/sports-schedules/film.vtt" srclang="en" label="English">
+</video>
+<details>
+<summary>The spoken words</summary>
+<p>Eighteen teams, in eighteen cities. In one season, every team visits every other team once. On the road, a team can go straight from one city to the next. But after three away games in a row, at the latest, it must play at home again. Every journey from one city to another counts as one trip. How few trips can the whole league manage? Look at one team. It has seventeen visits to make, and it has to go home at least six times. That makes twenty-three trips. Eighteen teams, twenty-three trips each: four hundred and fourteen. But can all the teams manage that in the same season? No. An AI system has written a proof: at least two extra trips are needed. So the best possible season has four hundred and sixteen, and here it is. The same idea worked for six more leagues, with up to thirty-eight teams. For thirty-six teams, the new season saves four trips against the best one we could find. Real leagues also care about distances, stadiums and television. But puzzles like this one are a standard test for the programs that plan a season. Computer programs have checked the schedules, and a second AI system has checked the proof. No human expert has confirmed it yet.</p>
+</details>
+</div>
+</div>
+</section>
+
+<section class="dark pictures" aria-labelledby="pictures">
+<div class="cinema">
+<div class="say">
+<h2 id="pictures">Explained with pictures</h2>
+<p>League schedules with the fewest trips</p>
+<p class="go"><a href="explained/">Read the explanation</a></p>
+</div>
+<a class="screen" href="explained/" tabindex="-1"><img src="../../../notes/sports-schedules/still.jpg" width="1280" height="720" alt="Eighteen teams on a circle, and a chart with one column of trips for each team. All columns reach the line at 23 trips, and two trips more stand above it: 416 in total." loading="lazy"></a>
+</div>
+</section>
+
+<section class="pair" aria-labelledby="made">
+<h2 id="made">How it was made and checked</h2>
+<div class="text">
+<p>The proofs, the schedules, the programs and the text were produced by AI systems (Anthropic’s Claude) working under the author’s direction. The author is not a mathematician; no human expert has checked the proofs, and the note is not <span class="nb">peer-reviewed</span>.</p>
+<p>Files: the note (PDF), seven schedules in the RobinX XML format, a program that checks the schedules, the certificates for the lower bounds, and two programs that check the lower bounds (Python 3, exact arithmetic, a few seconds).</p>
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="versions">
+<h2 id="versions">Versions and files</h2>
+<div class="text">
+<ul class="plainlist">
+<li>Version 2.0, 24 December 2026: <a href="https://doi.org/10.5281/zenodo.25589629">10.5281/zenodo.25589629</a>, with all files</li>
+<li>Version 1, replaced: <a href="https://doi.org/10.5281/zenodo.25584155">10.5281/zenodo.25584155</a></li>
+</ul>
+<p>Changes in version 2.0: The general lower bounds and the mirrored cases with 32 and 38 teams are new. For 36 teams the schedule with 1697 legs of version 1 is replaced by an optimal one with 1695 legs. The schedule with 1173 legs for 30 teams was already in version 1; it is now proved to be optimal. The proofs can be followed by hand and no longer need the computer search of version 1.</p>
+</div>
+</section>
+
+<section class="pair" aria-labelledby="cite">
+<h2 id="cite">How to cite</h2>
+<div class="text">
+<p>Sami Bouchebaba, <cite>A better lower bound and optimal schedules for the constant-distance Travelling Tournament Problem</cite>, version 2.0, Zenodo, 24 December 2026, <a href="https://doi.org/10.5281/zenodo.25589629">https://doi.org/10.5281/zenodo.25589629</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@misc{bouchebaba2026sports-schedules,
+  author    = {Bouchebaba, Sami},
+  title     = {{A better lower bound and optimal schedules for the constant-distance Travelling Tournament Problem}},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  version   = {2.0},
+  doi       = {10.5281/zenodo.25589629},
+  url       = {https://doi.org/10.5281/zenodo.25589629},
+  note      = {Preprint, not peer-reviewed}
+}
+</code></pre>
+<p><a href="../../../notes/sports-schedules/sports-schedules.bib">Download the file</a></p>
+</details>
+<p class="keys"><i>Keywords.</i> sports scheduling, travelling tournament problem, round-robin tournaments, lower bounds</p>
+</div>
+</section>
+</article>
+
+<section class="near" aria-labelledby="near">
+<h2 id="near">Beside it on the shelf</h2>
+<ul class="shelf">
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M1374 1389L1248 1608A141 141 0 0 1 1126 1678L874 1678A141 141 0 0 1 752 1608L626 1389A141 141 0 0 1 626 1248L752 1030A141 141 0 0 1 874 960L1126 960A141 141 0 0 1 1248 1030L1374 1248A141 141 0 0 1 1374 1389z"/><path class="fY" fill="#F3D793" d="M244 1678H1756a141 141 0 0 1 0 282H244a141 141 0 0 1 0 -282z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1374 1389L1248 1608A141 141 0 0 1 1126 1678L874 1678A141 141 0 0 1 752 1608L626 1389A141 141 0 0 1 626 1248L752 1030A141 141 0 0 1 874 960L1126 960A141 141 0 0 1 1248 1030L1374 1248A141 141 0 0 1 1374 1389zM244 1678H1756a141 141 0 0 1 0 282H244a141 141 0 0 1 0 -282z"/><path class="fb e" fill="#2F6690" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M874 1319a126 126 0 1 0 252 0a126 126 0 1 0-252 0zM1126 1319a126 126 0 1 0 252 0a126 126 0 1 0-252 0zM1000 1537a126 126 0 1 0 252 0a126 126 0 1 0-252 0zM748 1537a126 126 0 1 0 252 0a126 126 0 1 0-252 0zM622 1319a126 126 0 1 0 252 0a126 126 0 1 0-252 0zM748 1101a126 126 0 1 0 252 0a126 126 0 1 0-252 0zM1000 1101a126 126 0 1 0 252 0a126 126 0 1 0-252 0z"/><path class="fy e" fill="#E0A526" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M118 1819a126 126 0 1 0 252 0a126 126 0 1 0-252 0zM370 1819a126 126 0 1 0 252 0a126 126 0 1 0-252 0zM622 1819a126 126 0 1 0 252 0a126 126 0 1 0-252 0zM874 1819a126 126 0 1 0 252 0a126 126 0 1 0-252 0zM1126 1819a126 126 0 1 0 252 0a126 126 0 1 0-252 0zM1378 1819a126 126 0 1 0 252 0a126 126 0 1 0-252 0zM1630 1819a126 126 0 1 0 252 0a126 126 0 1 0-252 0z"/></svg>
+
+</div>
+<p class="no"><span>No. 7</span> <span>24 December 2026</span></p>
+<h3><a href="../sausage-catastrophe/">When a cluster beats the sausage</a></h3>
+<p class="q"><i>The claim.</i> In dimension four, a compact cluster of equal balls has a convex hull of smaller volume than a straight row for 326,277 balls and for every number from 327,781 on.</p>
+</li>
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fw" fill="#FFFFFF" d="M100 1060a900 900 0 1 0 1800 0a900 900 0 1 0-1800 0z"/><path class="fb t" fill="#2F6690" stroke="#1B1B1A" stroke-width="0.8" vector-effect="non-scaling-stroke" d="M406 1408l-56 21-48 16-40 11-31 7-22 2-13-3 52 84 64 77 73 69-11-43-3-51 4-58 12-63zM927 1957l-61-9-65-10 63 12zM385 1692l19 36 24 27 48 37 50 33 52 30 1 0 21 5 25-6 30-14-97-39-90-49zM939 1522l-54 76-53 68-49 59 87 41 89 33 89 24 89 15 87 5-44-33-46-42-48-51-49-58-49-65zM1224 1843l-95 23-96 14-97 5-96-6-94-15-91-24 66 48 71 36 74 24 71 0 73-11 73-21 71-32zM406 1408l26 88 33 83 39 76 46 70 50 61 55 54 38-28 43-38 47-49-85-50-81-57-76-64-71-70zM196 911l-31 95-19 95-7 95 35 48 44 46 54 43 63 39 71 36-56-78-48-81-40-84-31-84-22-85zM548 475l-77 60-71 66-63 72-56 76-47 80-38 82 52 1 64 4 73 5 19-97 26-95 32-90 40-85zM655 949l-97-11-90-10-83-7-11 99-3 99 4 99 12 97 19 93 26-71 33-75 39-77 46-78 50-80zM866 699l-71-56-67-51-65-45-60-40-55-32 5 67 10 72 16 79 21 82 25 86 30 88 66-87 71-83zM783 1248l-85 38-81 36-76 33-71 28-64 25 77 31 83 27 88 22 92 17 96 11 97 6-54-86-53-92zM1224 1032l-44 86-46 87-48 84-49 82-49 78-49 73 109 1 109-7 106-13-1-88-5-92-8-95-11-98zM1224 1032l-95-16-96-15-97-15-96-13-94-13-91-11 38 100 43 100 47 99 87-41 89-42 89-44 89-45zM1094 498l-76 60-77 67-75 74 71 61 73 64 73 68 71 69 70 71-16-97-19-95-21-92-23-89-25-83zM1000 289l-95 19-94 29-92 38-88 46-83 54 83-14 88-7 92 0 93 8 95 14 95 22-31-80-31-70zM196 1462l-3-3 33 60zM157 1374l2 7 37 81-31-85-19-89-7-92-23-50-13-51-3-35 2 64 7 64 12 63 15 62zM222 647l-39 52-29 56-9 25-21 72-14 73 6-6 17-4 26-3 37-1-3-92 9-88zM548 475l-50-25-43-17-36-11-30-2-23 5-11 8-26 27-31 39-43 70-33 78 49-47 58-41 66-34 73-29zM906 181l-105 12-101 26-98 37-21 26-17 35-11 44-5 53 0 61 50-71 55-62 59-55 62-45 65-35zM602 256l21-13-56 28-54 32-52 37-50 39 16-13 84-60zM1377 1877l-6 3-31 6-35-5-39-14-42-24-16 41-19 32-21 21-23 11-5 1 61-12 60-16 59-20zM1649 1683l8-22-2-32-12-40-72 67-79 59-84 52-90 42-94 34 83-5 79-13 75-23 69-31 63-40zM1553 1426l-90 32-97 26-103 19-1 83-5 76-8 69-11 60-14 52 66-51 62-59 58-67 53-74 48-80zM1870 1178l-29 48-40 46-50 43-58 41-66 37-74 33 39 61 30 55 21 47 64-73 56-79 46-83 36-87zM1645 1687l4-4-60 58zM1855 1340l10-34 8-63-3-65-12 94-23 91-33 88-42 83-52 78-59 71 22-23 40-48 36-50 33-52 29-55 25-57zM1900 1060l-1 16-9 52-20 50 15 9 5 8 7-67zM1649 792l8 105-2 107-12 108 64 16 56 14 46 13 36 12 25 11-12-66-23-65-33-66-42-65-52-63zM1643 1112l-72-15-79-16-84-17-90-16-94-16 66 69 62 69 58 68 53 66 48 63 42 59 39-101 30-105zM1649 792l-76-64-84-59-91-53-27 76-31 80-35 85-39 86-42 89 83-44 79-43 75-41 69-40 63-37zM1452 333l50 59 43 68 36 75 30 81 23 86 15 90 53-35 43-30 33-25-49-87-58-81-66-75-73-67zM1452 333l-50 7-55 15-59 24-62 32-65 40-67 47 105 31 101 40 98 47 21-71 17-65 11-57 5-49zM1807 661l0 6-9 14-20 21 39 91 29 94 19 96 8 98-3 97 15-89 5-90-6-89-17-87-24-77zM1452 333l-83-50-88-40-92-31-93-20-95-11-95 0 31 23 31 36 32 49 95-11 94 0 92 9 88 18zM860 171l20 0 26 10 76-16 77-3 14 1-71-3-71 3zM1199 182l6 2 67 22 65 32 60 42 55 53-5-32-10-23-15-13-54-26-55-23-57-19zM1572 365l-2-1-32-19-40-11-46-1 77 35 71 44 63 52 56 59 47 65 8 13-34-53-37-50-41-47-43-45z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M100 1060a900 900 0 1 0 1800 0a900 900 0 1 0-1800 0z"/></svg>
+
+</div>
+<p class="no"><span>No. 5</span> <span>24 December 2026</span></p>
+<h3><a href="../great-circles-bezdek-langi/">Great circles and regular solids</a></h3>
+<p class="q"><i>The claim.</i> The arrangements of 5, 6, 9 and 15 great circles that leave room for the largest equal caps in all pieces of the sphere. The cases 6, 9 and 15 were conjectured by K. Bezdek and Z. Lángi.</p>
+</li>
+</ul>
+</section>
+<nav class="onward" aria-label="More notes">
+<p>Newer: <a href="../sausage-catastrophe/">When a cluster beats the sausage</a></p>
+<p>Older: <a href="../great-circles-bezdek-langi/">Great circles and regular solids</a></p>
+<p><a href="../">All 35 notes</a></p>
+</nav>
+</main>
+<footer class="foot">
+<div class="cols">
+<div>
+<p><b>Sami Bouchebaba</b><br>Texts, programs and pictures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+</div>
+<ul>
+<li><a href="../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../feed.xml">Feed of new notes</a></li>
+</ul>
+<p class="fine">Every model is computed from the data or the statements of its note, or from an example that its caption names. It is an illustration, not a proof. The site sets no cookies and loads nothing from other sites. Typeface: TeX Gyre Schola.</p>
+</div>
+</footer>
+</body>
+</html>

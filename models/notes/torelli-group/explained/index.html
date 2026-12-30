@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building blocks of the Torelli group | Open Problems in Mathematics</title>
+<meta name="description" content="An illustrated explanation. Not peer-reviewed. For g ≥ 3, the smallest number of generators of the Torelli group of a closed orientable surface of genus g is (4g³ − g)/3. Johnson proved the case g = 3 and asked about the others in 1983.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/torelli-group/explained/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Building blocks of the Torelli group">
+<meta property="og:description" content="An illustrated explanation. Not peer-reviewed. For g ≥ 3, the smallest number of generators of the Torelli group of a closed orientable surface of genus g is (4g³ − g)/3. Johnson proved the case g = 3 and asked about the others in 1983.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/models/notes/torelli-group/explained/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/models/share/torelli-group.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The minimal number of generators of the Torelli group">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191A" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.className="js";try{var c={print:"light",plate:"dark"}[localStorage.getItem("sheet")];if(c)document.documentElement.dataset.colours=c}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="../../../assets/icon.svg">
+<link rel="preload" href="../../../assets/fonts/notes-schola-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../assets/fonts/notes-schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/site.css?v=a7f2c6d2">
+<script defer src="../../../assets/site.js?v=a7f2c6d2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+<a class="name" href="../../../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+<span>Open Problems in Mathematics</span></a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../../" aria-current="true">Notes</a></li>
+<li><a href="../../../how-this-works/">How this works</a></li>
+<li><a href="../../../for-experts/">For experts</a></li>
+<li><a href="../../../about/">About</a></li>
+</ul>
+</nav>
+<nav class="designs" aria-label="Design of this site">
+<span aria-hidden="true">Design</span>
+<ul>
+<li><a href="../../../../notes/torelli-group/explained/"><svg class="ball" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6" d="M5 50a45 45 0 1 0 90 0a45 45 0 1 0-90 0z"/><path fill="none" stroke="currentColor" stroke-width="5.5" d="M21 20Q50 34 79 20M8 37Q50 60 92 37M6 55Q50 82 94 55M15 75Q50 96 85 75"/></svg>
+Engraving</a></li>
+<li><a href="./" aria-current="true"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<button class="lamp" type="button" aria-label="Dark colours" aria-pressed="false" title="Light or dark colours" hidden></button>
+</header>
+<main id="main" class="paper explained">
+<div class="note">
+<header class="title">
+<p class="no"><span>No. 17</span> <a href="../">Explained with pictures</a></p>
+<h1>Building blocks of the Torelli group</h1>
+<p class="friendly">This page explains the note <a href="../">The minimal number of generators of the Torelli group</a>.</p>
+</header>
+<div class="side">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fr" fill="#C4432E" d="M55 1960l190 0 0-190-190 0z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M55 1960l190 0 0-190-190 0z"/><path class="fy" fill="#E0A526" d="M335 1960l190 0 0-190-190 0zM335 1580l190 0 0-190-190 0zM525 1770l190 0 0-190-190 0zM715 1960l190 0 0-190-190 0zM715 1580l190 0 0-190-190 0z"/><path class="fY" fill="#F3D793" d="M335 1770l190 0 0-190-190 0zM525 1960l190 0 0-190-190 0zM525 1580l190 0 0-190-190 0zM715 1770l190 0 0-190-190 0z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M335 1960l190 0 0-190-190 0zM335 1770l190 0 0-190-190 0zM335 1580l190 0 0-190-190 0zM525 1960l190 0 0-190-190 0zM525 1770l190 0 0-190-190 0zM525 1580l190 0 0-190-190 0zM715 1960l190 0 0-190-190 0zM715 1770l190 0 0-190-190 0zM715 1580l190 0 0-190-190 0z"/><path class="fb" fill="#2F6690" d="M995 1960l190 0 0-190-190 0zM995 1580l190 0 0-190-190 0zM995 1200l190 0 0-190-190 0zM1185 1770l190 0 0-190-190 0zM1185 1390l190 0 0-190-190 0zM1375 1960l190 0 0-190-190 0zM1375 1580l190 0 0-190-190 0zM1375 1200l190 0 0-190-190 0zM1565 1770l190 0 0-190-190 0zM1565 1390l190 0 0-190-190 0zM1755 1960l190 0 0-190-190 0zM1755 1580l190 0 0-190-190 0zM1755 1200l190 0 0-190-190 0z"/><path class="fB" fill="#A6C3D8" d="M995 1770l190 0 0-190-190 0zM995 1390l190 0 0-190-190 0zM1185 1960l190 0 0-190-190 0zM1185 1580l190 0 0-190-190 0zM1185 1200l190 0 0-190-190 0zM1375 1770l190 0 0-190-190 0zM1375 1390l190 0 0-190-190 0zM1565 1960l190 0 0-190-190 0zM1565 1580l190 0 0-190-190 0zM1565 1200l190 0 0-190-190 0zM1755 1770l190 0 0-190-190 0zM1755 1390l190 0 0-190-190 0z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M995 1960l190 0 0-190-190 0zM995 1770l190 0 0-190-190 0zM995 1580l190 0 0-190-190 0zM995 1390l190 0 0-190-190 0zM995 1200l190 0 0-190-190 0zM1185 1960l190 0 0-190-190 0zM1185 1770l190 0 0-190-190 0zM1185 1580l190 0 0-190-190 0zM1185 1390l190 0 0-190-190 0zM1185 1200l190 0 0-190-190 0zM1375 1960l190 0 0-190-190 0zM1375 1770l190 0 0-190-190 0zM1375 1580l190 0 0-190-190 0zM1375 1390l190 0 0-190-190 0zM1375 1200l190 0 0-190-190 0zM1565 1960l190 0 0-190-190 0zM1565 1770l190 0 0-190-190 0zM1565 1580l190 0 0-190-190 0zM1565 1390l190 0 0-190-190 0zM1565 1200l190 0 0-190-190 0zM1755 1960l190 0 0-190-190 0zM1755 1770l190 0 0-190-190 0zM1755 1580l190 0 0-190-190 0zM1755 1390l190 0 0-190-190 0zM1755 1200l190 0 0-190-190 0z"/></svg>
+
+</div>
+<div class="label">
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+<p class="go"><a class="button" href="../">The page of the note</a></p>
+<p class="go"><a href="../../../../notes/torelli-group/torelli-group.pdf">PDF, 14 pages</a></p>
+</div>
+</div>
+<figure class="abstract screen">
+<video controls muted loop playsinline preload="none" width="1280" height="720" poster="../../../../notes/torelli-group/still.jpg" aria-label="Animation without sound. A ring with two small ears, which is a surface with three holes, and a blue loop on it. A gold piece with one ear, between two gold circles, turns once around the axis of its tube. Afterwards the loop runs around the tube once forward at the left circle and once back at the right one, marked +1 and −1. Then the surface becomes small, and the question is how few such moves build them all. For 3 holes 35 blue cells appear, in squares of side 1, 3 and 5. Then a fourth and a fifth hole grow in gold, and with them gold squares of side 7 and 9: 84 and then 165 cells in total.">
+<source src="../../../../notes/torelli-group/animation.mp4" type="video/mp4">
+</video>
+<figcaption><p>A surface with three holes. The gold piece makes one full turn between two gold circles; the tube near them twists like rubber. Then the surface looks as before, but the blue loop runs around the tube once forward and once back. These two do not cancel: whichever way you go from one gold circle to the other, a small hole lies in between. Later, every small cell stands for one such move, blue for Johnson’s theorem, gold for the claim of the note. Simplified: one move stands for infinitely many. The film illustrates the question and the numbers; it does not prove the result.</p></figcaption>
+</figure>
+</div>
+<div class="text long">
+<h2 id="the-question">The question</h2>
+<p>Take a closed surface with holes, like that of a ring (one hole) or a pretzel (three). Cut it along a closed curve, turn one side once around, and glue it together again. The surface looks as before, but a loop that crosses the curve now also runs once along it at every crossing.</p>
+<p>For each loop, count how often it runs around each hole and how often through it; the opposite direction counts as minus one. The combinations of turns that change none of these counts, for any loop, form the <em>Torelli group</em> of the surface. The film shows its basic move (a <em>bounding pair map of genus 1</em>): a full turn along one curve and a full turn back along a second one. Neither curve alone cuts the surface in two, but together they cut off a piece with one hole.</p>
+<p>From three holes on, such moves, one after the other, build the whole group (Johnson, 1979), but there are infinitely many. <strong>How few elements are enough to build, or <em>generate</em>, all the others?</strong> In 1983 Dennis Johnson found the answer for three holes, 35, and asked whether <span class="nb">(4g<sup>3</sup> − g)/3</span> are enough for every larger number g of holes.</p>
+<h2 id="the-result">The result</h2>
+<p>The note claims:</p>
+<blockquote><p><strong>For every <span class="nb">g ≥ 3</span>, the Torelli group of the surface with g holes can be generated by <span class="nb">(4g<sup>3</sup> − g)/3</span> elements, and not by fewer.</strong></p></blockquote>
+<div class="table"><table>
+<thead><tr><th scope="col">Holes</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col">10</th></tr></thead>
+<tbody>
+<tr><td>Smallest number</td><td>35</td><td><strong>84</strong></td><td><strong>165</strong></td><td><strong>286</strong></td><td><strong>1330</strong></td></tr>
+<tr><td>Best earlier number we know</td><td>35</td><td>168</td><td>420</td><td>840</td><td>5040</td></tr>
+</tbody>
+</table></div>
+<p>The number equals <span class="nb">1<sup>2</sup> + 3<sup>2</sup></span> + … + <span class="nb">(2g − 1)<sup>2</sup></span>, and all these elements can be moves like the one in the film. The new part, for <span class="nb">g ≥ 4</span>, is that this number is enough; that fewer are not was known (Johnson, 1980).</p>
+<p>The note also finds the smallest numbers for surfaces with boundary circles (Corollary 17; the counts are taken after filling the circles) and, for <span class="nb">g ≥ 4</span>, for the elements that leave a given curve in place (Theorem 2; the curve must not cut the surface in two).</p>
+<h2 id="the-main-idea">The main idea</h2>
+<ol>
+<li>The proof goes from h holes to <span class="nb">h + 1</span>, starting with Johnson’s 35. This plan is due to Andrew Putman (2012).</li>
+<li>On the larger surface, take two curves that cross once. The elements that leave the first or the second one in place generate the whole group. Both curves lie in a piece with one hole; the rest, S, has h holes, one edge, and its own Torelli group.</li>
+<li>Such an element combines an element of the group of S with a <em>push</em>: cut along the curve, and move one of the new edges along a loop in S whose counts are all 0.</li>
+<li>The push along the edge of S is free, because it belongs to the group of S. This loop is a product of h loops that each cut off a piece with one hole, so all but one of them give the last one. In this way <span class="nb">h(2h + 1)</span> pushes, together with the group of S, give all pushes (Theorem 5).</li>
+<li>The group of S needs at most <span class="nb">2h + 1</span> elements more than that of the closed surface with h holes. With <span class="nb">h(2h + 1)</span> pushes for each curve, this makes <span class="nb">(2h + 1)<sup>2</sup></span>, the next odd square.</li>
+</ol>
+<h2 id="written-argument--checked-by-programs">Written argument / checked by programs</h2>
+<p><strong>Written argument</strong>, in the note: all theorems (Sections 2 to 6), from known ones, mainly of Johnson and Putman (Section 2.1).</p>
+<p><strong>Checked by programs</strong>, in addition:</p>
+<ul>
+<li>The proof assistant Lean has checked the algebraic step (Theorem 5), but not the way from surfaces to algebra or the quoted theorems. So the theorem as a whole is not formally proved.</li>
+<li>Two Python programs test the formulas in small cases. The proof does not depend on them.</li>
+</ul>
+<h2 id="check-it-yourself">Check it yourself</h2>
+<p>You only need Python 3.8 or later. Download the repository (on its main page: Code, then Download ZIP) or clone it, open a terminal in <code>notes/torelli-group</code>, and run:</p>
+<pre><code>python3 zenodo/check_torelli.py &amp;&amp;
+python3 zenodo/check_second.py</code></pre>
+<p>This takes 2 seconds (Apple M1 Max; tested on macOS with Python 3.9 and 3.12). The output, shortened:</p>
+<pre><code>1  automorphisms and word identities of Section 5 for h = 2,...,6: ok
+...
+5  independent classes in H_1(I_g;F_2): 84 = 42+42, 165 = 93+72, 286 = 176+110, ...: ok
+PASS
+A  414 planes, all derived by the frame rule; 18 moves, all 378 images ... found: ok
+...
+D  h = 3: ... span dimension 315 for p = 2 and 315 for p = 3: ok
+PASS</code></pre>
+<p><code>PASS</code> means that the formulas are right in the tested cases, not that the theorem is right.</p>
+<p><strong>With Lean:</strong> copy <a href="https://github.com/samibbb90/open-problem-notes/blob/main/notes/torelli-group/zenodo/Torelli.lean">Torelli.lean</a> into a project with Mathlib v4.33.1 (<a href="https://github.com/samibbb90/open-problem-notes/blob/main/notes/torelli-group/zenodo/README.txt">how</a>) and run <code>lake env lean Torelli.lean</code> (less than a minute here). No line may contain <code>error</code> or <code>sorry</code>; the last five lines name the three standard axioms of Lean.</p>
+<h2 id="what-is-not-claimed">What is not claimed</h2>
+<ul>
+<li><strong>Few holes.</strong> The note uses Johnson’s theorem for three holes and does not prove it again. For two holes no finite number is enough (<a href="https://doi.org/10.1016/0166-8641%2886%2990076-3">McCullough and Miller, 1986</a>).</li>
+<li><strong>Rules between the generators.</strong> Whether finitely many are enough is another question (Question 5.1 in <a href="https://arxiv.org/abs/1806.08773">Margalit’s list</a>).</li>
+<li><strong>Sources.</strong> Some older papers, among them Johnson’s papers of 1980 and 1985, were not read in the original; Section 8 of the note lists them.</li>
+</ul>
+<h2 id="earlier-work-and-credit">Earlier work and credit</h2>
+<ul>
+<li><strong>D. Johnson:</strong> moves like the one in the film generate the group (<a href="https://doi.org/10.1090/S0002-9939-1979-0529227-4">1979</a>, quoted from the paper of 1983); the lower bound (<a href="https://doi.org/10.1090/S0002-9947-1980-0576873-0">1980</a>); the 35 generators, finitely many generators for every <span class="nb">g ≥ 3</span>, and the question (<a href="https://doi.org/10.2307/2006977">1983</a>). <a href="https://arxiv.org/abs/math/0606432">B. Farb</a> (2006) and <a href="https://arxiv.org/abs/1806.08773">D. Margalit</a> (2019) repeated it in their problem lists.</li>
+<li><strong>A. Putman:</strong> the plan of the induction and 57·C(g,3) generators (<a href="https://arxiv.org/abs/1106.3294">2012</a>), where <span class="nb">C(g,3) = g(g − 1)(g − 2)/6</span>; the structure in step 3 (<a href="https://arxiv.org/abs/math/0608373">2007</a>).</li>
+<li><strong>T. Church and A. Putman:</strong> 42·C(g,3) generators (<a href="https://arxiv.org/abs/1311.7150">2015</a>), the earlier numbers in the table for <span class="nb">g ≥ 4</span>.</li>
+<li><strong>C. Stylianakis:</strong> for <span class="nb">g ≥ 4</span>, finitely many generators for the elements that leave a curve in place (<a href="https://arxiv.org/abs/2601.05834">2026</a>).</li>
+</ul>
+<p>We know of no earlier proof for any <span class="nb">g ≥ 4</span> (searched on 24 December 2026).</p>
+<h2 id="questions-for-an-expert">Questions for an expert</h2>
+<ol>
+<li><strong>Is it new?</strong> Do you know an earlier proof, or a number below 42·C(g,3), for some <span class="nb">g ≥ 4</span>?</li>
+<li><strong>From surfaces to algebra.</strong> Lean has not checked Section 2 (pages 2 to 4). Is Lemma 3 right (the push along the edge of S belongs to the Torelli group of S), and does Proposition 4 follow?</li>
+<li><strong>For Lean users.</strong> Does <code>Torelli.main</code> (line 3453 of <a href="https://github.com/samibbb90/open-problem-notes/blob/main/notes/torelli-group/zenodo/Torelli.lean">Torelli.lean</a>) say the same as Theorem 5? Compare <code>Sg</code>, <code>bd</code> and <code>Tor</code> (lines 164, 173 and 3439).</li>
+</ol>
+<p>If you can answer one of them, please <a href="https://github.com/samibbb90/open-problem-notes/issues">open an issue</a>. One sentence is enough.</p>
+</div>
+</main>
+<footer class="foot">
+<div class="cols">
+<div>
+<p><b>Sami Bouchebaba</b><br>Texts, programs and pictures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+</div>
+<ul>
+<li><a href="../../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../../feed.xml">Feed of new notes</a></li>
+</ul>
+<p class="fine">Every model is computed from the data or the statements of its note, or from an example that its caption names. It is an illustration, not a proof. The site sets no cookies and loads nothing from other sites. Typeface: TeX Gyre Schola.</p>
+</div>
+</footer>
+</body>
+</html>

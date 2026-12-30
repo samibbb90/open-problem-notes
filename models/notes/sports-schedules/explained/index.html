@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>League schedules with the fewest trips | Open Problems in Mathematics</title>
+<meta name="description" content="An illustrated explanation. Not peer-reviewed. Schedules with the fewest possible trips for 18, 24, 30 and 36 teams and, among mirrored schedules, for 26, 32 and 38 teams, if all distances are equal and no team plays more than three home or away games in a row.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/sports-schedules/explained/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="League schedules with the fewest trips">
+<meta property="og:description" content="An illustrated explanation. Not peer-reviewed. Schedules with the fewest possible trips for 18, 24, 30 and 36 teams and, among mirrored schedules, for 26, 32 and 38 teams, if all distances are equal and no team plays more than three home or away games in a row.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/models/notes/sports-schedules/explained/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/models/share/sports-schedules.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A better lower bound and optimal schedules for the constant-distance Travelling Tournament Problem">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191A" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.className="js";try{var c={print:"light",plate:"dark"}[localStorage.getItem("sheet")];if(c)document.documentElement.dataset.colours=c}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="../../../assets/icon.svg">
+<link rel="preload" href="../../../assets/fonts/notes-schola-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../assets/fonts/notes-schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/site.css?v=a7f2c6d2">
+<script defer src="../../../assets/site.js?v=a7f2c6d2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+<a class="name" href="../../../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+<span>Open Problems in Mathematics</span></a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../../" aria-current="true">Notes</a></li>
+<li><a href="../../../how-this-works/">How this works</a></li>
+<li><a href="../../../for-experts/">For experts</a></li>
+<li><a href="../../../about/">About</a></li>
+</ul>
+</nav>
+<nav class="designs" aria-label="Design of this site">
+<span aria-hidden="true">Design</span>
+<ul>
+<li><a href="../../../../notes/sports-schedules/explained/"><svg class="ball" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6" d="M5 50a45 45 0 1 0 90 0a45 45 0 1 0-90 0z"/><path fill="none" stroke="currentColor" stroke-width="5.5" d="M21 20Q50 34 79 20M8 37Q50 60 92 37M6 55Q50 82 94 55M15 75Q50 96 85 75"/></svg>
+Engraving</a></li>
+<li><a href="./" aria-current="true"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<button class="lamp" type="button" aria-label="Dark colours" aria-pressed="false" title="Light or dark colours" hidden></button>
+</header>
+<main id="main" class="paper explained">
+<div class="note">
+<header class="title">
+<p class="no"><span>No. 3</span> <a href="../">Explained with pictures</a></p>
+<h1>League schedules with the fewest trips</h1>
+<p class="friendly">This page explains the note <a href="../">A better lower bound and optimal schedules for the constant-distance Travelling Tournament Problem</a>.</p>
+</header>
+<div class="side">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fw" fill="#FFFFFF" d="M100 260l1800 0 0 1700-1800 0z"/><path class="fB" fill="#A6C3D8" d="M1700 560l100 0 0 50-100 0zM1800 1310l100 0 0 50-100 0z"/><path class="fb" fill="#2F6690" d="M100 360l100 0 0 100-100 0zM200 660l100 0 0 100-100 0zM300 1010l100 0 0 100-100 0zM400 410l100 0 0 100-100 0zM500 1860l100 0 0 100-100 0zM600 710l100 0 0 100-100 0zM700 1860l100 0 0 100-100 0zM800 1410l100 0 0 100-100 0zM900 710l100 0 0 100-100 0zM1000 260l100 0 0 100-100 0zM1100 560l100 0 0 100-100 0zM1200 1110l100 0 0 100-100 0zM1300 1410l100 0 0 100-100 0zM1400 1460l100 0 0 100-100 0zM1500 1710l100 0 0 100-100 0zM1600 1760l100 0 0 100-100 0zM1700 1060l100 0 0 100-100 0zM1700 1310l100 0 0 100-100 0zM1800 810l100 0 0 100-100 0zM1800 1060l100 0 0 100-100 0zM100 610l100 0 0 150-100 0zM100 910l100 0 0 150-100 0zM100 1210l100 0 0 150-100 0zM100 1510l100 0 0 150-100 0zM100 1810l100 0 0 150-100 0zM200 410l100 0 0 150-100 0zM200 910l100 0 0 150-100 0zM200 1210l100 0 0 150-100 0zM200 1510l100 0 0 150-100 0zM200 1810l100 0 0 150-100 0zM300 410l100 0 0 150-100 0zM300 710l100 0 0 150-100 0zM300 1210l100 0 0 150-100 0zM300 1510l100 0 0 150-100 0zM300 1810l100 0 0 150-100 0zM400 660l100 0 0 150-100 0zM400 960l100 0 0 150-100 0zM400 1260l100 0 0 150-100 0zM400 1510l100 0 0 150-100 0zM400 1810l100 0 0 150-100 0zM500 410l100 0 0 150-100 0zM500 710l100 0 0 150-100 0zM500 1010l100 0 0 150-100 0zM500 1310l100 0 0 150-100 0zM500 1560l100 0 0 150-100 0zM600 410l100 0 0 150-100 0zM600 960l100 0 0 150-100 0zM600 1260l100 0 0 150-100 0zM600 1560l100 0 0 150-100 0zM600 1810l100 0 0 150-100 0zM700 410l100 0 0 150-100 0zM700 710l100 0 0 150-100 0zM700 1010l100 0 0 150-100 0zM700 1310l100 0 0 150-100 0zM700 1610l100 0 0 150-100 0zM800 410l100 0 0 150-100 0zM800 610l100 0 0 150-100 0zM800 910l100 0 0 150-100 0zM800 1160l100 0 0 150-100 0zM800 1660l100 0 0 150-100 0zM900 410l100 0 0 150-100 0zM900 910l100 0 0 150-100 0zM900 1160l100 0 0 150-100 0zM900 1360l100 0 0 150-100 0zM900 1660l100 0 0 150-100 0zM1000 460l100 0 0 150-100 0zM1000 760l100 0 0 150-100 0zM1000 1060l100 0 0 150-100 0zM1000 1360l100 0 0 150-100 0zM1000 1660l100 0 0 150-100 0zM1100 260l100 0 0 150-100 0zM1100 760l100 0 0 150-100 0zM1100 1060l100 0 0 150-100 0zM1100 1360l100 0 0 150-100 0zM1100 1660l100 0 0 150-100 0zM1200 260l100 0 0 150-100 0zM1200 560l100 0 0 150-100 0zM1200 860l100 0 0 150-100 0zM1200 1360l100 0 0 150-100 0zM1200 1660l100 0 0 150-100 0zM1300 260l100 0 0 150-100 0zM1300 510l100 0 0 150-100 0zM1300 810l100 0 0 150-100 0zM1300 1110l100 0 0 150-100 0zM1300 1660l100 0 0 150-100 0zM1400 260l100 0 0 150-100 0zM1400 560l100 0 0 150-100 0zM1400 860l100 0 0 150-100 0zM1400 1160l100 0 0 150-100 0zM1400 1710l100 0 0 150-100 0zM1500 260l100 0 0 150-100 0zM1500 560l100 0 0 150-100 0zM1500 810l100 0 0 150-100 0zM1500 1110l100 0 0 150-100 0zM1500 1410l100 0 0 150-100 0zM1600 260l100 0 0 150-100 0zM1600 560l100 0 0 150-100 0zM1600 860l100 0 0 150-100 0zM1600 1160l100 0 0 150-100 0zM1600 1460l100 0 0 150-100 0zM1700 260l100 0 0 150-100 0zM1700 760l100 0 0 150-100 0zM1700 1510l100 0 0 150-100 0zM1700 1810l100 0 0 150-100 0zM1800 260l100 0 0 150-100 0zM1800 560l100 0 0 150-100 0zM1800 1510l100 0 0 150-100 0zM1800 1810l100 0 0 150-100 0z"/><path class="t" fill="none" stroke="#1B1B1A" stroke-width="0.8" vector-effect="non-scaling-stroke" d="M200 260l0 1700M300 260l0 1700M400 260l0 1700M500 260l0 1700M600 260l0 1700M700 260l0 1700M800 260l0 1700M900 260l0 1700M1000 260l0 1700M1100 260l0 1700M1200 260l0 1700M1300 260l0 1700M1400 260l0 1700M1500 260l0 1700M1600 260l0 1700M1700 260l0 1700M1800 260l0 1700M1700 560l100 0 0 50-100 0M1800 1310l100 0 0 50-100 0M100 360l100 0 0 100-100 0M200 660l100 0 0 100-100 0M300 1010l100 0 0 100-100 0M400 410l100 0 0 100-100 0M500 1860l100 0 0 100-100 0M600 710l100 0 0 100-100 0M700 1860l100 0 0 100-100 0M800 1410l100 0 0 100-100 0M900 710l100 0 0 100-100 0M1000 260l100 0 0 100-100 0M1100 560l100 0 0 100-100 0M1200 1110l100 0 0 100-100 0M1300 1410l100 0 0 100-100 0M1400 1460l100 0 0 100-100 0M1500 1710l100 0 0 100-100 0M1600 1760l100 0 0 100-100 0M1700 1060l100 0 0 100-100 0M1700 1310l100 0 0 100-100 0M1800 810l100 0 0 100-100 0M1800 1060l100 0 0 100-100 0M100 610l100 0 0 150-100 0M100 910l100 0 0 150-100 0M100 1210l100 0 0 150-100 0M100 1510l100 0 0 150-100 0M100 1810l100 0 0 150-100 0M200 410l100 0 0 150-100 0M200 910l100 0 0 150-100 0M200 1210l100 0 0 150-100 0M200 1510l100 0 0 150-100 0M200 1810l100 0 0 150-100 0M300 410l100 0 0 150-100 0M300 710l100 0 0 150-100 0M300 1210l100 0 0 150-100 0M300 1510l100 0 0 150-100 0M300 1810l100 0 0 150-100 0M400 660l100 0 0 150-100 0M400 960l100 0 0 150-100 0M400 1260l100 0 0 150-100 0M400 1510l100 0 0 150-100 0M400 1810l100 0 0 150-100 0M500 410l100 0 0 150-100 0M500 710l100 0 0 150-100 0M500 1010l100 0 0 150-100 0M500 1310l100 0 0 150-100 0M500 1560l100 0 0 150-100 0M600 410l100 0 0 150-100 0M600 960l100 0 0 150-100 0M600 1260l100 0 0 150-100 0M600 1560l100 0 0 150-100 0M600 1810l100 0 0 150-100 0M700 410l100 0 0 150-100 0M700 710l100 0 0 150-100 0M700 1010l100 0 0 150-100 0M700 1310l100 0 0 150-100 0M700 1610l100 0 0 150-100 0M800 410l100 0 0 150-100 0M800 610l100 0 0 150-100 0M800 910l100 0 0 150-100 0M800 1160l100 0 0 150-100 0M800 1660l100 0 0 150-100 0M900 410l100 0 0 150-100 0M900 910l100 0 0 150-100 0M900 1160l100 0 0 150-100 0M900 1360l100 0 0 150-100 0M900 1660l100 0 0 150-100 0M1000 460l100 0 0 150-100 0M1000 760l100 0 0 150-100 0M1000 1060l100 0 0 150-100 0M1000 1360l100 0 0 150-100 0M1000 1660l100 0 0 150-100 0M1100 260l100 0 0 150-100 0M1100 760l100 0 0 150-100 0M1100 1060l100 0 0 150-100 0M1100 1360l100 0 0 150-100 0M1100 1660l100 0 0 150-100 0M1200 260l100 0 0 150-100 0M1200 560l100 0 0 150-100 0M1200 860l100 0 0 150-100 0M1200 1360l100 0 0 150-100 0M1200 1660l100 0 0 150-100 0M1300 260l100 0 0 150-100 0M1300 510l100 0 0 150-100 0M1300 810l100 0 0 150-100 0M1300 1110l100 0 0 150-100 0M1300 1660l100 0 0 150-100 0M1400 260l100 0 0 150-100 0M1400 560l100 0 0 150-100 0M1400 860l100 0 0 150-100 0M1400 1160l100 0 0 150-100 0M1400 1710l100 0 0 150-100 0M1500 260l100 0 0 150-100 0M1500 560l100 0 0 150-100 0M1500 810l100 0 0 150-100 0M1500 1110l100 0 0 150-100 0M1500 1410l100 0 0 150-100 0M1600 260l100 0 0 150-100 0M1600 560l100 0 0 150-100 0M1600 860l100 0 0 150-100 0M1600 1160l100 0 0 150-100 0M1600 1460l100 0 0 150-100 0M1700 260l100 0 0 150-100 0M1700 760l100 0 0 150-100 0M1700 1510l100 0 0 150-100 0M1700 1810l100 0 0 150-100 0M1800 260l100 0 0 150-100 0M1800 560l100 0 0 150-100 0M1800 1510l100 0 0 150-100 0M1800 1810l100 0 0 150-100 0"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M100 260l1800 0 0 1700-1800 0z"/></svg>
+
+</div>
+<div class="label">
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+<p class="go"><a class="button" href="../">The page of the note</a></p>
+<p class="go"><a href="../../../../notes/sports-schedules/sports-schedules.pdf">PDF, 8 pages</a></p>
+</div>
+</div>
+<figure class="abstract screen">
+<video controls muted loop playsinline preload="none" width="1280" height="720" poster="../../../../notes/sports-schedules/still.jpg" aria-label="Animation without sound. 18 teams travel between 18 cities on a circle, round by round, and every trip puts one brick on the column of the team. At 414 trips all 18 columns reach a white line marked 23, but two teams are still away. Their trips home put two gold bricks above the line: 416 trips.">
+<source src="../../../../notes/sports-schedules/animation.mp4" type="video/mp4">
+</video>
+<figcaption><p>The note’s schedule for 18 teams, trip by trip. A dot is a team, an oval is a city, and every trip puts one brick on the column of the team: bright for a visit, dark for a trip home. One team is gold so that you can follow it. The white line marks 23 trips, the least that a single team needs. At the end, gold marks the two extra trips and the two teams that make them. Simplified: the places on the circle, the travel times and the order of the trips within a round mean nothing. The picture illustrates the result; it does not prove it.</p></figcaption>
+</figure>
+</div>
+<div class="text long">
+<h2 id="the-question">The question</h2>
+<p>A league has 18 teams, each in its own city. In every round every team plays one game, and by the end each team has visited every other team exactly once. A team with several away games in a row goes straight from one city to the next. All teams start at home and end at home.</p>
+<p>There are two rules. No team may play more than three games in a row at home, or more than three in a row away. And the same two teams may not meet in two rounds in a row.</p>
+<p>We do not ask how far the teams travel: every trip from one city to another counts as one, the trip home too. <strong>What is the smallest possible number of trips for the whole league?</strong></p>
+<p>This is a standard test problem for sports schedules, called the constant-distance Travelling Tournament Problem. It also has a <em>mirrored</em> version, in which the second half of the season repeats the first half with home and away exchanged.</p>
+<h2 id="the-result">The result</h2>
+<p>For 18 teams the note’s answer is <strong>416 trips</strong>. One team alone needs at least 23 trips: 17 visits and 6 trips home, because it has to go home after at most three visits. For the whole league this simple count, known since 2006, gives <span class="nb">18 × 23 = 414</span>. According to the note 414 cannot be reached: at least two more trips are needed, and there is a schedule with 416.</p>
+<p>The note answers the question for seven leagues that were still open in the benchmark collection <a href="https://robinxval.ugent.be/RobinX/travelRepo.php">RobinX</a> on 24 December 2026:</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Teams</th><th scope="col">Fewest trips</th><th scope="col">Simple count + extra</th><th scope="col">Best earlier schedule we&nbsp;found</th></tr></thead>
+<tbody>
+<tr><td>18</td><td><strong>416</strong></td><td>18&nbsp;×&nbsp;23&nbsp;+&nbsp;2</td><td>416</td></tr>
+<tr><td>24</td><td><strong>746</strong></td><td>24&nbsp;×&nbsp;31&nbsp;+&nbsp;2</td><td>747</td></tr>
+<tr><td>30</td><td><strong>1173</strong></td><td>30&nbsp;×&nbsp;39&nbsp;+&nbsp;3</td><td>1175</td></tr>
+<tr><td>36</td><td><strong>1695</strong></td><td>36&nbsp;×&nbsp;47&nbsp;+&nbsp;3</td><td>1699</td></tr>
+<tr><td>26,&nbsp;mirrored</td><td><strong>886</strong></td><td>26&nbsp;×&nbsp;34&nbsp;+&nbsp;2</td><td>886</td></tr>
+<tr><td>32,&nbsp;mirrored</td><td><strong>1346</strong></td><td>32&nbsp;×&nbsp;42&nbsp;+&nbsp;2</td><td>1348</td></tr>
+<tr><td>38,&nbsp;mirrored</td><td><strong>1903</strong></td><td>38&nbsp;×&nbsp;50&nbsp;+&nbsp;3</td><td>1912</td></tr>
+</tbody>
+</table></div>
+<p>For each league the note gives a schedule with this number of trips and a proof that no schedule needs fewer. For 18 teams and for 26 teams (mirrored), schedules with the same number of trips were known before; there the note only adds the proof.</p>
+<p>If the note is right, then together with earlier work the answer is known for every even number of teams from 4 to 40, mirrored or not. For 32 and 38 teams (not mirrored), still open in RobinX, this uses two schedules by <a href="https://github.com/elder-plinius/V3R1T4S/pull/1338">OrenSleepwalker</a> (2 December 2026): with 1344 and 1900 trips they reach the bound of 2006.</p>
+<p>The note also proves a <em>lower bound</em> (a number of trips that no schedule can go below) for infinitely many sizes. If the number n of teams is divisible by 6, every schedule has at least <span class="nb">4n<sup>2</sup>/3 − n + ⌊n/12⌋</span> trips, where the last fraction is rounded down. Every mirrored schedule for <span class="nb">n = 8</span>, 14, 20, 26, … teams has at least <span class="nb">(4n<sup>2</sup> − 2n)/3 + ⌊(n − 2)/12⌋</span> trips. Without the last term these are the bounds of 2006. For 18 and 30 teams the formula gives one trip less than the table (415 and 1172); there the note has an extra argument.</p>
+<h2 id="the-main-idea">The main idea</h2>
+<p>Why can 414 not be reached? For 414 trips, every team would need a simple rhythm: three games at home, three away, and so on, in twelve blocks, of which one at home and one away have only two games. If such a team starts at home, the places of its two short blocks describe the whole rhythm, so the team is a point in the plane. For example, a team whose 2nd and 9th blocks are the short ones is the point (2, 9).</p>
+<p>Two teams can only meet in a round in which one is at home and the other is away, and the number of these rounds is exactly the distance between their two points, counted in steps sideways and up. If many points lie close together, these teams do not have enough rounds for the games among themselves. Linear programming gives a limit for the number of points, with a certificate that can be checked by hand: a short list of numbers. For 18 teams this limit is 8, which is only enough to prove 415 trips; the note rules out 8 with one more written argument (Section 6).</p>
+<p>So at most 7 teams with the simple rhythm start at home, and for the same reason at most 7 start away. At least four teams are left, and each of them has an extra block, at home or away. The whole league has equally many extra blocks of both kinds, because in every round half of the teams are at home. So there are at least two extra away blocks, each costs one more trip home, and <span class="nb">414 + 2 = 416</span>.</p>
+<h2 id="written-argument--checked-by-programs">Written argument / checked by programs</h2>
+<p>Written argument, in the note:</p>
+<ul>
+<li>the lower bound for infinitely many sizes (Theorem 1);</li>
+<li>the lower bounds for the seven leagues, with a longer argument for 18 and 30 teams (Section 6).</li>
+</ul>
+<p>Checked by programs:</p>
+<ul>
+<li>The schedules were found by a search (with a SAT solver, for three of them also with an integer programming solver). They are complete lists of games, so you can check them without trusting the search.</li>
+<li>The certificates were found by linear programming. Checking them needs only simple arithmetic, and two programs repeat it with exact numbers.</li>
+</ul>
+<h2 id="check-it-yourself">Check it yourself</h2>
+<p>You need Python 3 and nothing else. First download the repository (green button <em>Code</em> on its main page, then <em>Download ZIP</em>) and unpack it. Then open a terminal in the folder <code>notes/sports-schedules</code> and run:</p>
+<pre><code>python3 zenodo/check_schedules.py &amp;&amp;
+python3 zenodo/lower_bounds.py &amp;&amp;
+python3 zenodo/second_check.py</code></pre>
+<p>This takes 3 seconds on an Apple M1 Max (tested with Python 3.9 and 3.12 on macOS). The output, shortened (a leg is a trip):</p>
+<pre><code>CON18           valid,  416 legs = lower bound of the note; ...
+CON24           valid,  746 legs = lower bound of the note; ...
+...
+CON38_Mirrored  valid, 1903 legs = lower bound of the note; ...
+ALL 7 SCHEDULES VALID
+...
+ALL LOWER BOUNDS CHECKED
+...
+SECOND CHECK PASSED</code></pre>
+<p>The first program tests all rules and follows every team from home through all cities and back. The second one repeats the proof step by step. The third one was written separately; for 18 and 30 teams it makes a complete search instead of following the note.</p>
+<h2 id="what-is-not-claimed">What is not claimed</h2>
+<ul>
+<li><strong>Real distances.</strong> Only the number of trips counts here, not the kilometres.</li>
+<li><strong>All sizes.</strong> The note has schedules only for the seven leagues in the table. For large numbers of teams divisible by 6, there is still a gap between the lower bound and the best general construction we know.</li>
+<li><strong>Priority.</strong> We know of no earlier proof of the general formulas or of the lower bounds for the seven leagues, but our search may have missed something. For 12 teams and, mirrored, for 14 and 20 teams the same bounds were known.</li>
+<li><strong>Verification.</strong> Programs have checked the schedules and the calculations, and two AI systems have read the note (one of them wrote it); no human expert has.</li>
+</ul>
+<h2 id="earlier-work-and-credit">Earlier work and credit</h2>
+<ul>
+<li><strong>The problem, and the simple count for mirrored schedules:</strong> <a href="https://doi.org/10.1016/j.dam.2006.03.030">S. Urrutia and C. C. Ribeiro (2006)</a>.</li>
+<li><strong>The simple count for 6, 12, 18, ... teams:</strong> <a href="https://doi.org/10.1007/978-3-540-77345-0_9">N. Fujiwara, S. Imahori, T. Matsui and R. Miyashiro (2006, printed 2007)</a>.</li>
+<li><strong>Better bounds for single sizes:</strong> <a href="https://doi.org/10.1016/j.ejor.2005.10.063">R. V. Rasmussen and M. A. Trick (2007)</a>, for example 181 trips for 12 teams and 253 for 14 teams (mirrored), and <a href="https://doi.org/10.1016/j.ejor.2022.10.044">D. Van Bulck and D. Goossens (2023)</a>, 521 trips for 20 teams (mirrored).</li>
+<li><strong>The rule that a group of teams needs enough rounds to meet:</strong> <a href="https://doi.org/10.1007/978-3-540-45157-0_5">R. Miyashiro, H. Iwasaki and T. Matsui (2003)</a>. <a href="https://doi.org/10.1016/j.orl.2024.107200">F. Xue, H. Ma and M. Shigeno (2024)</a> already used it to count the teams with a best possible rhythm, for another kind of tournament.</li>
+<li><strong>The best earlier schedules:</strong> <a href="https://doi.org/10.1016/j.ejor.2022.10.044">D. Van Bulck and D. Goossens (2023)</a> for 18 and 24 teams and for the three mirrored leagues, D. Van Bulck (2024, in RobinX) for 30 teams, and <a href="https://github.com/elder-plinius/V3R1T4S/pull/1338">OrenSleepwalker (2 December 2026)</a> for 32, 36 and 38 teams (not mirrored).</li>
+<li><strong>Teams in opposite pairs:</strong> Van Bulck and Goossens conjecture that there is always a best schedule in which the teams form pairs with exactly opposite patterns of home and away games. The seven schedules of the note are of this kind; in general this is open.</li>
+<li><strong>The collection of test problems:</strong> RobinX, by <a href="https://doi.org/10.1016/j.ejor.2019.07.023">D. Van Bulck, D. Goossens, J. Schönberger and M. Guajardo (2020)</a>. The constant-distance problems were first collected on <a href="https://mat.tepper.cmu.edu/TOURN/">M. Trick’s page</a>.</li>
+<li><strong>An overview of the field:</strong> <a href="https://arxiv.org/abs/2609.03612">D. Van Bulck, F. Yang, D. Goossens and M. Trick (2026)</a>.</li>
+</ul>
+<p>Section 9 of the note says more about earlier work.</p>
+<h2 id="questions-for-an-expert">Questions for an expert</h2>
+<ol>
+<li>Is a lower bound above the one of 2006 already known for infinitely many sizes, or for one of the seven leagues? We found none, and the overview of September 2026 still gives the bound of 2006 (its Proposition 6).</li>
+<li>The core of the proof is three short lemmas in Sections 2 to 4 (less than two pages). Is there a gap in them? For example, Lemma 3(a) is shown for integer points first and then, with medians, for all points.</li>
+<li>Do the seven XML files pass the <a href="https://robinxval.ugent.be/RobinX/validator.php">RobinX validator</a>? We have not tried it, because that means uploading them. Our program tests the same rules, but the same AI system wrote it and found the schedules.</li>
+</ol>
+<p>If you can answer one of them, please <a href="https://github.com/samibbb90/open-problem-notes/issues">open an issue</a>. One sentence is enough.</p>
+</div>
+</main>
+<footer class="foot">
+<div class="cols">
+<div>
+<p><b>Sami Bouchebaba</b><br>Texts, programs and pictures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+</div>
+<ul>
+<li><a href="../../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../../feed.xml">Feed of new notes</a></li>
+</ul>
+<p class="fine">Every model is computed from the data or the statements of its note, or from an example that its caption names. It is an illustration, not a proof. The site sets no cookies and loads nothing from other sites. Typeface: TeX Gyre Schola.</p>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutte's 3-flow conjecture for graphs of treewidth at most five | Open Problems in Mathematics</title>
+<meta name="description" content="Not peer-reviewed. Every 4-edge-connected graph of treewidth at most 5 has a nowhere-zero 3-flow. Tutte’s conjecture of 1972, without a bound on the treewidth, remains open.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/tutte-3-flow/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25775877">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tutte&#x27;s 3-flow conjecture for graphs of treewidth at most five">
+<meta property="og:description" content="Not peer-reviewed. Every 4-edge-connected graph of treewidth at most 5 has a nowhere-zero 3-flow. Tutte’s conjecture of 1972, without a bound on the treewidth, remains open.">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/models/notes/tutte-3-flow/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/models/share/tutte-3-flow.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tutte&#x27;s 3-flow conjecture for graphs of treewidth at most five">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191A" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.className="js";try{var c={print:"light",plate:"dark"}[localStorage.getItem("sheet")];if(c)document.documentElement.dataset.colours=c}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="../../assets/icon.svg">
+<link rel="preload" href="../../assets/fonts/notes-schola-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/notes-schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=a7f2c6d2">
+<script defer src="../../assets/site.js?v=a7f2c6d2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+<a class="name" href="../../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+<span>Open Problems in Mathematics</span></a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../" aria-current="true">Notes</a></li>
+<li><a href="../../how-this-works/">How this works</a></li>
+<li><a href="../../for-experts/">For experts</a></li>
+<li><a href="../../about/">About</a></li>
+</ul>
+</nav>
+<nav class="designs" aria-label="Design of this site">
+<span aria-hidden="true">Design</span>
+<ul>
+<li><a href="../../../notes/tutte-3-flow/"><svg class="ball" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6" d="M5 50a45 45 0 1 0 90 0a45 45 0 1 0-90 0z"/><path fill="none" stroke="currentColor" stroke-width="5.5" d="M21 20Q50 34 79 20M8 37Q50 60 92 37M6 55Q50 82 94 55M15 75Q50 96 85 75"/></svg>
+Engraving</a></li>
+<li><a href="./" aria-current="true"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<button class="lamp" type="button" aria-label="Dark colours" aria-pressed="false" title="Light or dark colours" hidden></button>
+</header>
+<main id="main" class="paper">
+<article>
+<div class="note">
+<header class="title">
+<p class="no"><span>No. 28</span> <a href="../#graphs">Graph theory</a></p>
+<h1>Tutte’s <span class="nb">3-flow</span> conjecture for graphs of treewidth at most five</h1>
+<p class="friendly"><span class="nb">One-way</span> streets with balanced crossings</p>
+<p class="by">Sami Bouchebaba, 30 December 2026, version 1.0</p>
+</header>
+<div class="side">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fy" fill="#E0A526" d="M90 1050a910 910 0 1 0 1820 0a910 910 0 1 0-1820 0z"/><path class="fr" fill="#C4432E" d="M1000 1050l0-400 380 276zM1000 1050l235 324-470 0zM1380 926l381 371-526 77zM765 1374l-526-77 381-371zM620 926l-90-523 470 247z"/><path class="fy" fill="#E0A526" d="M1000 1050l380-124-145 448zM1000 1050l-235 324-145-448zM1000 650l470-247-90 523zM1235 1374l-235 476-235-476z"/><path class="fb" fill="#2F6690" d="M1000 1050l-380-124 380-276zM1470 403l291 894-381-371zM1761 1297l-761 553 235-476zM1000 1850l-761-553 526 77zM239 1297l291-894 90 523zM530 403l940 0-470 247z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M90 1050a910 910 0 1 0 1820 0a910 910 0 1 0-1820 0z"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1000 1050l0-400M1000 650l380 276M1000 1050l380-124M1380 926l-145 448M1000 1050l235 324M1235 1374l-470 0M1000 1050l-235 324M765 1374l-145-448M1000 1050l-380-124M1000 650l-380 276M1000 650l470-247M1380 926l90-523M1380 926l381 371M1235 1374l526-77M1000 1850l235-476M1000 1850l-235-476M239 1297l526 77M239 1297l381-371M530 403l90 523M1000 650l-470-247M1470 403l291 894M1000 1850l761-553M1000 1850l-761-553M239 1297l291-894M530 403l940 0"/><path class="cw q" fill="none" stroke="#FFFFFF" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1000 1050l0-400M1000 650l380 276M1000 1050l380-124M1380 926l-145 448M1000 1050l235 324M1235 1374l-470 0M1000 1050l-235 324M765 1374l-145-448M1000 1050l-380-124M1000 650l-380 276M1000 650l470-247M1380 926l90-523M1380 926l381 371M1235 1374l526-77M1000 1850l235-476M1000 1850l-235-476M239 1297l526 77M239 1297l381-371M530 403l90 523M1000 650l-470-247M1470 403l291 894M1000 1850l761-553M1000 1850l-761-553M239 1297l291-894M530 403l940 0"/><path class="fk" fill="#1B1B1A" d="M1000 910l-46-110 92 0zM1239 823l-116-27 54-74zM1133 1007l91-78 28 87zM1326 1093l10 119-87-29zM1153 1260l-102-62 74-54zM940 1374l110-46 0 92zM918 1163l-28 116-74-54zM711 1207l-78-90 88-29zM867 1007l-119 9 28-87zM858 753l-62 102-54-75zM1288 498l-76 92-43-81zM1415 724l-27-116 91 15zM1528 1070l111 44-65 66zM1557 1327l-102 61-13-91zM1091 1666l7-119 83 40zM856 1558l90 78-83 41zM561 1344l-115 30 13-91zM386 1154l47-110 64 66zM585 724l-64-101 91-15zM712 498l119 11-43 81zM1597 793l78 90-88 29zM1429 1538l-62 102-54-74zM668 1609l-116-28 54-74zM366 907l-10-119 88 29zM940 403l110-46 0 92z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M944 1050a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM944 650a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM1414 403a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM1324 926a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM1705 1297a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM1179 1374a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM944 1850a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM709 1374a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM183 1297a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM564 926a56 56 0 1 0 112 0a56 56 0 1 0-112 0zM474 403a56 56 0 1 0 112 0a56 56 0 1 0-112 0z"/></svg>
+
+</div>
+<div class="label">
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+<p class="go"><a class="button" href="../../../notes/tutte-3-flow/tutte-3-flow.pdf">Read the note <span>PDF, 5 pages</span></a></p>
+<p class="go"><a href="#plain">In plain words</a></p>
+<p class="q"><i>The claim.</i> Every <span class="nb">4-edge-connected</span> graph of treewidth at most 5 has a <span class="nb">nowhere-zero</span> <span class="nb">3-flow</span>. Tutte’s conjecture of 1972, without a bound on the treewidth, remains open.</p>
+</div>
+</div>
+<section class="abstract" aria-labelledby="abstract">
+<h2 id="abstract">Abstract</h2>
+<p>Tutte conjectured in 1972 that every <span class="nb">4-edge-connected</span> graph has a <span class="nb">nowhere-zero</span> <span class="nb">3-flow</span>. In other words: if a street map stays connected whenever any three streets are closed, then all streets can be made <span class="nb">one-way</span> so that at every crossing the number of streets going in and the number of streets going out differ by a multiple of three. This note proves the conjecture for all graphs of treewidth at most 5, with parallel edges allowed.</p>
+<p>For treewidth at most 4 the usual reductions suffice. They fail at a vertex with exactly five edges to five different neighbours, and so they do not settle treewidth 5. The proof cuts a graph into parts and compares parts by an order: a part is worse than another one if it admits fewer flows and is at least as hard to cut. All parts that can occur are at least as good as parts that are glued from 16 small graphs. The proof is by hand except for one finite statement, which two separately written programs check.</p>
+<p>The case of bounded treewidth is much easier than the full conjecture, and nothing follows for typical graphs of large treewidth. That each fixed treewidth is a finite problem in principle was known (de Oliveira Oliveira and Urmian); related results for another width are in the public repository 1337isnot1337/solved-conjectures. See the note for references.</p>
+</section>
+<div class="caption">
+<p><i>The model.</i> A network of treewidth 5 as a street map. At every crossing the numbers of streets going in and going out differ by a multiple of three. In a flat map this is possible exactly if three colours are enough for the regions, so that neighbours differ. An illustration, not a proof.</p>
+<p><i>Official version.</i> <a href="https://doi.org/10.5281/zenodo.25775877">doi.org/10.5281/zenodo.25775877</a></p>
+</div>
+</div>
+
+<section class="plain" aria-labelledby="plain">
+<h2 id="plain">In plain words</h2>
+<dl class="four">
+<div><dt>The question</dt><dd>A street map stays connected whenever any three streets are closed. Can all streets be made <span class="nb">one-way</span> so that at every crossing the numbers of streets going in and going out differ by a multiple of three?</dd></div>
+<div><dt>The claim</dt><dd>Yes, if the network has treewidth at most 5. Such a network can be very long, but it must be narrow. In other words: every <span class="nb">4-edge-connected</span> graph of treewidth at most 5 has a <span class="nb">nowhere-zero</span> <span class="nb">3-flow</span>.</dd></div>
+<div><dt>What stays open</dt><dd>W. T. Tutte’s conjecture of 1972 for all such networks. For treewidth 6, a first short computer search did not come to an end.</dd></div>
+<div><dt>Evidence</dt><dd>Written proof, except for one finite statement, which two separately written programs check.<p class="tags"><a href="../../how-this-works/#kinds" title="The argument is written out in full, by AI systems.">written proof</a> <a href="../../how-this-works/#kinds" title="Programs check a finite part of the argument or the data.">computer check</a> </p></dd></div>
+</dl>
+</section>
+
+
+
+
+<section class="pair" aria-labelledby="made">
+<h2 id="made">How it was made and checked</h2>
+<div class="text">
+<p>The proof was found and the note was written by an AI system (Anthropic’s Claude) working under the author’s direction. Another instance of Claude and an AI system from another company (OpenAI’s GPT-6.3 Astra) refereed an earlier manuscript and found the theorem to be correct; a further instance of Claude read the final text. The author is not a mathematician; no human expert has checked the proof, and the note is not <span class="nb">peer-reviewed</span>. Reports of errors are welcome.</p>
+<p>Files: the note (PDF), the certificate with the 16 small graphs and two lists, and two programs (Python, C++) that check it; see README.txt.</p>
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="versions">
+<h2 id="versions">Versions and files</h2>
+<div class="text">
+<ul class="plainlist">
+<li>Version 1.0, 30 December 2026: <a href="https://doi.org/10.5281/zenodo.25775877">10.5281/zenodo.25775877</a>, with all files</li>
+</ul>
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="cite">
+<h2 id="cite">How to cite</h2>
+<div class="text">
+<p>Sami Bouchebaba, <cite>Tutte’s <span class="nb">3-flow</span> conjecture for graphs of treewidth at most five</cite>, version 1.0, Zenodo, 30 December 2026, <a href="https://doi.org/10.5281/zenodo.25775877">https://doi.org/10.5281/zenodo.25775877</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@misc{bouchebaba2026tutte-3-flow,
+  author    = {Bouchebaba, Sami},
+  title     = {{Tutte&#x27;s 3-flow conjecture for graphs of treewidth at most five}},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25775877},
+  url       = {https://doi.org/10.5281/zenodo.25775877},
+  note      = {Preprint, not peer-reviewed}
+}
+</code></pre>
+<p><a href="../../../notes/tutte-3-flow/tutte-3-flow.bib">Download the file</a></p>
+</details>
+<p class="keys"><i>Keywords.</i> nowhere-zero flows, Tutte’s 3-flow conjecture, treewidth, graph theory</p>
+</div>
+</section>
+</article>
+
+<section class="near" aria-labelledby="near">
+<h2 id="near">Beside it on the shelf</h2>
+<ul class="shelf">
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fY" fill="#F3D793" d="M1920 788l-399-9 202 456z"/><path class="fy" fill="#E0A526" d="M1723 1235l-202-456-810 835z"/><path class="fr" fill="#C4432E" d="M1723 1235l-1012 379-232 346z"/><path class="fb" fill="#2F6690" d="M1521 779l-1244 725 434 110z"/><path class="fB" fill="#A6C3D8" d="M80 1951l631-337-434-110z"/><path class="fR" fill="#EDAC9E" d="M80 1951l399 9 232-346z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1920 788l-399-9 202 456zM1723 1235l-202-456-810 835zM1723 1235l-1012 379-232 346zM1521 779l-1244 725 434 110zM80 1951l631-337-434-110zM80 1951l399 9 232-346z"/></svg>
+
+</div>
+<p class="no"><span>No. 27</span> <span>30 December 2026</span></p>
+<h3><a href="../angular-spread-dimension-three/">Twelve triangles that beat the cube</a></h3>
+<p class="q"><i>The claim.</i> Gromov’s angular spread conjecture (2022) fails in every dimension from 3 on, as printed in the main text. In dimension 3 a polytope with 12 triangular faces is a counterexample. For simple polytopes, dimensions 3 to 116 remain open, and so does the version suggested by a footnote.</p>
+</li>
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fb e" fill="#2F6690" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M56 650a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM446 650a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM836 650a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1226 650a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1616 650a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM56 1030a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM446 1030a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM836 1030a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1226 1030a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1616 1030a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM446 1410a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM836 1410a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1226 1410a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1616 1410a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM56 1790a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM446 1790a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM836 1790a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1226 1790a164 164 0 1 0 328 0a164 164 0 1 0-328 0zM1616 1790a164 164 0 1 0 328 0a164 164 0 1 0-328 0z"/><path class="l" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M56 1410a164 164 0 1 0 328 0a164 164 0 1 0-328 0z"/><text class="num" x="220" y="1484" font-size="205" font-weight="700" text-anchor="middle" fill="#C4432E" font-family="Schola,&quot;Century Schoolbook&quot;,Georgia,serif">11</text></svg>
+
+</div>
+<p class="no"><span>No. 6</span> <span>26 December 2026</span></p>
+<h3><a href="../matroid-bases/">Which numbers of bases are possible?</a></h3>
+<p class="q"><i>The claim.</i> For every size and rank, each number from 1 up to the maximum is the number of bases of some matroid, with a single exception. This is Welsh’s conjecture (1969) as corrected by Mayhew and Royle. A complete formal proof in Lean is included.</p>
+</li>
+</ul>
+</section>
+<nav class="onward" aria-label="More notes">
+<p>Newer: <a href="../angular-spread-dimension-three/">Twelve triangles that beat the cube</a></p>
+<p>Older: <a href="../matroid-bases/">Which numbers of bases are possible?</a></p>
+<p><a href="../">All 35 notes</a></p>
+</nav>
+</main>
+<footer class="foot">
+<div class="cols">
+<div>
+<p><b>Sami Bouchebaba</b><br>Texts, programs and pictures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+</div>
+<ul>
+<li><a href="../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../feed.xml">Feed of new notes</a></li>
+</ul>
+<p class="fine">Every model is computed from the data or the statements of its note, or from an example that its caption names. It is an illustration, not a proof. The site sets no cookies and loads nothing from other sites. Typeface: TeX Gyre Schola.</p>
+</div>
+</footer>
+</body>
+</html>

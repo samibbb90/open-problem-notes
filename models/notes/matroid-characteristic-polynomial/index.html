@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A matroid whose characteristic polynomial is not that of any representable matroid | Open Problems in Mathematics</title>
+<meta name="description" content="Not peer-reviewed. There is a matroid of rank 3 with 13 points whose characteristic polynomial is not that of any matroid representable over a field, and there is one, the Steiner system S(3,6,22), that is not representable over any field but is determined, among simple matroids, by its …">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://samibbb90.github.io/open-problem-notes/notes/matroid-characteristic-polynomial/">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; img-src &#x27;self&#x27; data:; media-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25789512">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="alternate" type="application/atom+xml" title="New notes" href="../../../feed.xml">
+<meta property="og:site_name" content="Open Problems in Mathematics">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A matroid whose characteristic polynomial is not that of any representable matroid">
+<meta property="og:description" content="Not peer-reviewed. There is a matroid of rank 3 with 13 points whose characteristic polynomial is not that of any matroid representable over a field, and there is one, the Steiner system S(3,6,22), that is not representable over any field but is determined, among simple matroids, by its …">
+<meta property="og:url" content="https://samibbb90.github.io/open-problem-notes/models/notes/matroid-characteristic-polynomial/">
+<meta property="og:image" content="https://samibbb90.github.io/open-problem-notes/models/share/matroid-characteristic-polynomial.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A matroid whose characteristic polynomial is not that of any representable matroid">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191A" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.className="js";try{var c={print:"light",plate:"dark"}[localStorage.getItem("sheet")];if(c)document.documentElement.dataset.colours=c}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="../../assets/icon.svg">
+<link rel="preload" href="../../assets/fonts/notes-schola-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/notes-schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=a7f2c6d2">
+<script defer src="../../assets/site.js?v=a7f2c6d2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+<a class="name" href="../../"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+<span>Open Problems in Mathematics</span></a>
+<nav class="menu" aria-label="Main menu">
+<ul>
+<li><a href="../" aria-current="true">Notes</a></li>
+<li><a href="../../how-this-works/">How this works</a></li>
+<li><a href="../../for-experts/">For experts</a></li>
+<li><a href="../../about/">About</a></li>
+</ul>
+</nav>
+<nav class="designs" aria-label="Design of this site">
+<span aria-hidden="true">Design</span>
+<ul>
+<li><a href="../../../notes/matroid-characteristic-polynomial/"><svg class="ball" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6" d="M5 50a45 45 0 1 0 90 0a45 45 0 1 0-90 0z"/><path fill="none" stroke="currentColor" stroke-width="5.5" d="M21 20Q50 34 79 20M8 37Q50 60 92 37M6 55Q50 82 94 55M15 75Q50 96 85 75"/></svg>
+Engraving</a></li>
+<li><a href="./" aria-current="true"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M50.0 50.0L50.0 4.0L10.2 73.0z"/><path class="fY" fill="#F3D793" d="M50.0 50.0L89.8 73.0L50.0 4.0z"/><path class="fR" fill="#EDAC9E" d="M50.0 50.0L10.2 73.0L89.8 73.0z"/><path class="fb" fill="#2F6690" d="M50.0 4.0L10.2 27.0L10.2 73.0z"/><path class="fy" fill="#E0A526" d="M50.0 4.0L89.8 73.0L89.8 27.0z"/><path class="fr" fill="#C4432E" d="M10.2 73.0L50.0 96.0L89.8 73.0z"/></svg>
+Model room</a></li>
+</ul>
+</nav>
+<button class="lamp" type="button" aria-label="Dark colours" aria-pressed="false" title="Light or dark colours" hidden></button>
+</header>
+<main id="main" class="paper">
+<article>
+<div class="note">
+<header class="title">
+<p class="no"><span>No. 34</span> <a href="../#combinatorics">Combinatorics and scheduling</a></p>
+<h1>A matroid whose characteristic polynomial is not that of any representable matroid</h1>
+<p class="friendly">Thirteen points that no drawing can imitate</p>
+<p class="by">Sami Bouchebaba, 30 December 2026, version 1.0</p>
+</header>
+<div class="side">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="a" fill="none" stroke="#1B1B1A" stroke-width="0.8" vector-effect="non-scaling-stroke" d="M770 347l-470 1433M770 347l-470 963M770 347l-470 493"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1240 1921l0-1081-2-53-7-51-10-48-15-45-18-42-22-39-26-36-29-33-33-30-35-27-39-23-42-20-44-17-47-13-49-10-52-6M770 1921l0-1574"/><path class="cb q" fill="none" stroke="#2F6690" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1240 1921l0-1081-2-53-7-51-10-48-15-45-18-42-22-39-26-36-29-33-33-30-35-27-39-23-42-20-44-17-47-13-49-10-52-6M770 1921l0-1574"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M300 1921l0-1372"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M300 1921l0-1372"/><path class="a" fill="none" stroke="#1B1B1A" stroke-width="0.8" vector-effect="non-scaling-stroke" d="M1734 1310l-1434 470M1734 1310l-964 470M1734 1310l-494 470"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M159 840l1081 0 53 2 51 7 48 10 45 15 42 18 39 22 36 26 33 29 30 33 27 35 23 39 20 42 17 44 13 47 10 49 7 52M159 1310l1575 0"/><path class="cy q" fill="none" stroke="#E0A526" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M159 840l1081 0 53 2 51 7 48 10 45 15 42 18 39 22 36 26 33 29 30 33 27 35 23 39 20 42 17 44 13 47 10 49 7 52M159 1310l1575 0"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M159 1780l1372 0"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M159 1780l1372 0"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M236 1780a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM236 1310a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM236 840a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM706 1780a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM706 1310a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM706 840a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1176 1780a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1176 1310a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1176 840a64 64 0 1 0 128 0a64 64 0 1 0-128 0z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M686 347a84 84 0 1 0 168 0a84 84 0 1 0-168 0zM1650 1310a84 84 0 1 0 168 0a84 84 0 1 0-168 0z"/></svg>
+
+</div>
+<div class="label">
+<p class="status">This is a claim. It is not <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked it. The work was done by AI systems, directed by Sami Bouchebaba, who is not a mathematician.</p>
+<p class="go"><a class="button" href="../../../notes/matroid-characteristic-polynomial/matroid-characteristic-polynomial.pdf">Read the note <span>PDF, 8 pages</span></a></p>
+<p class="go"><a href="#plain">In plain words</a></p>
+<p class="q"><i>The claim.</i> There is a matroid of rank 3 with 13 points whose characteristic polynomial is not that of any matroid representable over a field, and there is one, the Steiner system S(3,6,22), that is not representable over any field but is determined, among simple matroids, by its characteristic polynomial. This answers two questions of Huh (2014).</p>
+</div>
+</div>
+<section class="abstract" aria-labelledby="abstract">
+<h2 id="abstract">Abstract</h2>
+<p>A matroid is a finite set of points with lines, planes and so on that behave as in geometry; it is representable if it can be drawn in a projective space over some field. The characteristic polynomial of a matroid generalizes the chromatic polynomial of a graph. In 2014 June Huh asked (Oberwolfach Report 01/2014, p. 82): Is there a matroid whose characteristic polynomial is not that of any representable matroid? Is there a matroid that is not representable over any field, but is determined by its characteristic polynomial? How small can such matroids be? If the answer to the first question had been no, then the <span class="nb">log-concavity</span> of the coefficients, which was known for representable matroids (Huh 2012; Huh and Katz 2012) and was proved for all matroids by Adiprasito, Huh and Katz (2018), would have followed at once in general.</p>
+<p>We show that the answer to the first two questions is yes. The first example has 13 points and rank 3: take the projective plane of order 3 and take one point off each of two lines, so that these two lines miss a point where they should arrive. The characteristic polynomial is <span class="nb">t<sup>3</sup> − 13t<sup>2</sup> + 43t − 31</span>. No set of points in a projective plane over a field has this polynomial. In rank 3 this is the only such polynomial with at most 13 points, and by adding isthmuses one gets examples in all higher ranks. The proof takes about one page and is elementary: 13 points that come close to a projective plane of order 3 form such a plane, because eight lines of a certain kind force the ninth. The second example is the Steiner system S(3,6,22), a matroid of rank 4 with 22 points. It is not representable over any field (this was proved by W. M. Kantor in 1974), and we show that it is determined by its characteristic polynomial. Both statements remain true if one point is deleted.</p>
+<p>The first example also answers a question of E. Mannino (<a href="https://arxiv.org/abs/2310.01956">arXiv:2310.01956</a>, Question 1.7): there are two Chern numbers of a simple matroid of rank 3 that are not those of a representable matroid.</p>
+<p>We do not know whether there are examples with fewer than 13 points in rank 4 or higher for the first question, or with fewer than 21 points for the second one.</p>
+<p>The proofs do not use a computer. A small Python program that tests the <span class="nb">13-point</span> result for all fields with at most 11 elements, with two negative controls, is attached; see README.txt.</p>
+</section>
+<div class="caption">
+<p><i>The model.</i> Nine points of a grid, and two of the four points in which its lines should meet, larger. In the projective plane of order 3 all lines arrive; here one line of each family, red, misses its point. Not drawn: the two diagonal families, and the line through the four larger points. An illustration, not a proof.</p>
+<p><i>Official version.</i> <a href="https://doi.org/10.5281/zenodo.25789512">doi.org/10.5281/zenodo.25789512</a></p>
+</div>
+</div>
+
+<section class="plain" aria-labelledby="plain">
+<h2 id="plain">In plain words</h2>
+<dl class="four">
+<div><dt>The question</dt><dd>Points and lines, any two points on exactly one line: not every such pattern can be drawn with straight lines. A polynomial sums up each pattern. Does each of these polynomials also belong to a pattern that can be drawn?</dd></div>
+<div><dt>The claim</dt><dd>No. Such a pattern is a matroid. One with 13 points has a polynomial that belongs to no drawable pattern, whatever field the coordinates come from. Another with 22 points cannot be drawn, but is determined by its polynomial. J. Huh asked for both (2014).</dd></div>
+<div><dt>What stays open</dt><dd>Whether fewer points are enough: fewer than 13 for the first question in higher dimensions (for points and lines alone, 13 is the minimum), fewer than 21 for the second.</dd></div>
+<div><dt>Evidence</dt><dd>Written proofs without a computer. A small program tests the first example for all fields with at most 11 elements.<p class="tags"><a href="../../how-this-works/#kinds" title="The argument is written out in full, by AI systems.">written proof</a> <a href="../../how-this-works/#kinds" title="The files contain the objects themselves, so anyone can check them.">explicit examples</a> </p></dd></div>
+</dl>
+</section>
+
+<section class="how" aria-labelledby="how">
+<h2 id="how">Thirteen points, four families of lines</h2>
+<p class="lead">Nine points form a grid. Each of its four families of parallel lines has one more point, drawn larger. In the projective plane of order 3 all lines of a family arrive at this point.</p>
+<ol class="shelf four-up">
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="a" fill="none" stroke="#1B1B1A" stroke-width="0.8" vector-effect="non-scaling-stroke" d="M1010 367l-470 1433M1010 367l-470 963M1010 367l-470 493"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1480 1941l0-1081-2-53-7-51-10-48-15-45-18-42-22-39-26-36-29-33-33-30-35-27-39-23-42-20-44-17-47-13-49-10-52-6M1010 1941l0-1574"/><path class="cb q" fill="none" stroke="#2F6690" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1480 1941l0-1081-2-53-7-51-10-48-15-45-18-42-22-39-26-36-29-33-33-30-35-27-39-23-42-20-44-17-47-13-49-10-52-6M1010 1941l0-1574"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M540 1941l0-1372"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M540 1941l0-1372"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M476 1800a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM476 1330a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM476 860a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM946 1800a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM946 1330a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM946 860a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1416 1800a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1416 1330a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1416 860a64 64 0 1 0 128 0a64 64 0 1 0-128 0z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M926 367a84 84 0 1 0 168 0a84 84 0 1 0-168 0z"/></svg></div>
+<h3>Upwards</h3>
+<p>Two lines arrive, and the red one misses the point. Thin lines with only two points join the larger point to the three points of the red line.</p>
+</li>
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="a" fill="none" stroke="#1B1B1A" stroke-width="0.8" vector-effect="non-scaling-stroke" d="M1734 1310l-1434 470M1734 1310l-964 470M1734 1310l-494 470"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M159 840l1081 0 53 2 51 7 48 10 45 15 42 18 39 22 36 26 33 29 30 33 27 35 23 39 20 42 17 44 13 47 10 49 7 52M159 1310l1575 0"/><path class="cy q" fill="none" stroke="#E0A526" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M159 840l1081 0 53 2 51 7 48 10 45 15 42 18 39 22 36 26 33 29 30 33 27 35 23 39 20 42 17 44 13 47 10 49 7 52M159 1310l1575 0"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M159 1780l1372 0"/><path class="cr q" fill="none" stroke="#C4432E" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M159 1780l1372 0"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M236 1780a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM236 1310a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM236 840a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM706 1780a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM706 1310a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM706 840a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1176 1780a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1176 1310a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1176 840a64 64 0 1 0 128 0a64 64 0 1 0-128 0z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1650 1310a84 84 0 1 0 168 0a84 84 0 1 0-168 0z"/></svg></div>
+<h3>Sideways</h3>
+<p>Here, too, one line misses its point.</p>
+</li>
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M520 1680l1300-1300"/><path class="cb q" fill="none" stroke="#2F6690" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M520 1680l1300-1300"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1520 1480l-100 100-85 72-95 58-101 44-106 31-106 17-103 5-98-9-88-20-77-34-62-45-44-58-22-69 2-81 30-93 60-103 95-115 400-400 42-41 42-39 44-37 45-35 46-34 46-32 48-30 49-27 51-25 51-23 53-20 54-17 55-15 57-11 58-9 59-5"/><path class="cb q" fill="none" stroke="#2F6690" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1520 1480l-100 100-85 72-95 58-101 44-106 31-106 17-103 5-98-9-88-20-77-34-62-45-44-58-22-69 2-81 30-93 60-103 95-115 400-400 42-41 42-39 44-37 45-35 46-34 46-32 48-30 49-27 51-25 51-23 53-20 54-17 55-15 57-11 58-9 59-5"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M720 680l-100 100-72 85-58 95-44 101-31 106-17 106-5 103 9 98 20 88 34 77 45 62 58 44 69 22 81-2 93-30 103-60 115-95 400-400 41-42 39-42 37-44 35-45 34-46 32-46 30-48 27-49 25-51 23-51 20-53 17-54 15-55 11-57 9-58 5-59"/><path class="cb q" fill="none" stroke="#2F6690" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M720 680l-100 100-72 85-58 95-44 101-31 106-17 106-5 103 9 98 20 88 34 77 45 62 58 44 69 22 81-2 93-30 103-60 115-95 400-400 41-42 39-42 37-44 35-45 34-46 32-46 30-48 27-49 25-51 23-51 20-53 17-54 15-55 11-57 9-58 5-59"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M556 1580a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM556 1180a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM556 780a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM956 1580a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM956 1180a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM956 780a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1356 1580a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1356 1180a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1356 780a64 64 0 1 0 128 0a64 64 0 1 0-128 0z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1736 380a84 84 0 1 0 168 0a84 84 0 1 0-168 0z"/></svg></div>
+<h3>One diagonal</h3>
+<p>A diagonal that leaves the grid on one side comes back on the other. All three lines arrive.</p>
+</li>
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1480 1680l-1300-1300"/><path class="cy q" fill="none" stroke="#E0A526" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1480 1680l-1300-1300"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M480 1480l100 100 85 72 95 58 101 44 106 31 106 17 103 5 98-9 88-20 77-34 62-45 44-58 22-69-2-81-30-93-60-103-95-115-400-400-42-41-42-39-44-37-45-35-46-34-46-32-48-30-49-27-51-25-51-23-53-20-54-17-55-15-57-11-58-9-59-5"/><path class="cy q" fill="none" stroke="#E0A526" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M480 1480l100 100 85 72 95 58 101 44 106 31 106 17 103 5 98-9 88-20 77-34 62-45 44-58 22-69-2-81-30-93-60-103-95-115-400-400-42-41-42-39-44-37-45-35-46-34-46-32-48-30-49-27-51-25-51-23-53-20-54-17-55-15-57-11-58-9-59-5"/><path class="o q" fill="none" stroke="#1B1B1A" stroke-width="7.199999999999999" vector-effect="non-scaling-stroke" d="M1280 680l100 100 72 85 58 95 44 101 31 106 17 106 5 103-9 98-20 88-34 77-45 62-58 44-69 22-81-2-93-30-103-60-115-95-400-400-41-42-39-42-37-44-35-45-34-46-32-46-30-48-27-49-25-51-23-51-20-53-17-54-15-55-11-57-9-58-5-59"/><path class="cy q" fill="none" stroke="#E0A526" stroke-width="4.6" vector-effect="non-scaling-stroke" d="M1280 680l100 100 72 85 58 95 44 101 31 106 17 106 5 103-9 98-20 88-34 77-45 62-58 44-69 22-81-2-93-30-103-60-115-95-400-400-41-42-39-42-37-44-35-45-34-46-32-46-30-48-27-49-25-51-23-51-20-53-17-54-15-55-11-57-9-58-5-59"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M516 1580a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM516 1180a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM516 780a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM916 1580a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM916 1180a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM916 780a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1316 1580a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1316 1180a64 64 0 1 0 128 0a64 64 0 1 0-128 0zM1316 780a64 64 0 1 0 128 0a64 64 0 1 0-128 0z"/><path class="fw e" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M96 380a84 84 0 1 0 168 0a84 84 0 1 0-168 0z"/></svg></div>
+<h3>The other diagonal</h3>
+<p>All three arrive. With coordinates from a field the two gaps are impossible: according to the note, 13 points that come so close to the complete pattern are the complete pattern.</p>
+</li>
+</ol>
+</section>
+
+
+
+<section class="pair" aria-labelledby="made">
+<h2 id="made">How it was made and checked</h2>
+<div class="text">
+<p>The proofs were found and the note was written by AI systems (instances of Anthropic’s Claude) working under the author’s direction. Two further AI readers, another instance of Claude and OpenAI’s GPT-6.3 Astra, derived all steps again and found no gap in the proofs of the main results; one of them confirmed the main results by programs of its own and added credits to earlier work. The author is not a mathematician; no human expert has checked the proofs, and the note is not <span class="nb">peer-reviewed</span>. Reports of errors are welcome.</p>
+
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="versions">
+<h2 id="versions">Versions and files</h2>
+<div class="text">
+<ul class="plainlist">
+<li>Version 1.0, 30 December 2026: <a href="https://doi.org/10.5281/zenodo.25789512">10.5281/zenodo.25789512</a>, with all files</li>
+</ul>
+
+</div>
+</section>
+
+<section class="pair" aria-labelledby="cite">
+<h2 id="cite">How to cite</h2>
+<div class="text">
+<p>Sami Bouchebaba, <cite>A matroid whose characteristic polynomial is not that of any representable matroid</cite>, version 1.0, Zenodo, 30 December 2026, <a href="https://doi.org/10.5281/zenodo.25789512">https://doi.org/10.5281/zenodo.25789512</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@misc{bouchebaba2026matroid-characteristic-polynomial,
+  author    = {Bouchebaba, Sami},
+  title     = {{A matroid whose characteristic polynomial is not that of any representable matroid}},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.25789512},
+  url       = {https://doi.org/10.5281/zenodo.25789512},
+  note      = {Preprint, not peer-reviewed}
+}
+</code></pre>
+<p><a href="../../../notes/matroid-characteristic-polynomial/matroid-characteristic-polynomial.bib">Download the file</a></p>
+</details>
+<p class="keys"><i>Keywords.</i> matroids, characteristic polynomial, representable matroids, projective planes, Steiner systems</p>
+</div>
+</section>
+</article>
+
+<section class="near" aria-labelledby="near">
+<h2 id="near">Beside it on the shelf</h2>
+<ul class="shelf">
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fB" fill="#A6C3D8" d="M100 1060a900 900 0 1 0 1800 0a900 900 0 1 0-1800 0z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M100 1060a900 900 0 1 0 1800 0a900 900 0 1 0-1800 0z"/><path fill-rule="evenodd" class="fy" fill="#E0A526" d="M1820 1060l-2-26-5-26-9-26-12-26-16-25-18-24-23-24-25-23-28-22-31-22-34-20-37-19-39-18-42-16-43-16-46-14-47-12-49-11-50-9-52-7-52-6-53-5-53-2-54-1-54 1-53 2-53 5-52 6-52 7-50 9-49 11-47 12-46 14-43 16-42 16-39 18-37 19-34 20-31 22-28 22-25 23-23 24-18 24-16 25-12 26-9 26-5 26-2 26 2 26 5 26 9 26 12 26 16 25 18 24 23 24 25 23 28 22 31 22 34 20 37 19 39 18 42 16 43 16 46 14 47 12 49 11 50 9 52 7 52 6 53 5 53 2 54 1 54-1 53-2 53-5 52-6 52-7 50-9 49-11 47-12 46-14 43-16 42-16 39-18 37-19 34-20 31-22 28-22 25-23 23-24 18-24 16-25 12-26 9-26 5-26zM1410 350l-24-12-25-8-26-6-29-2-29 1-31 4-32 8-32 10-34 13-34 17-34 19-35 22-35 25-35 28-35 30-35 33-34 34-34 37-33 39-33 41-31 42-30 44-29 45-28 46-26 47-24 47-23 48-21 49-19 48-17 48-15 48-13 47-11 46-8 46-7 44-4 43-2 41 1 40 3 37 5 36 7 33 10 32 11 28 14 26 16 23 18 21 20 18 22 14 24 12 25 8 26 6 29 2 29-1 31-4 32-8 32-10 34-13 34-17 34-19 35-22 35-25 35-28 35-30 35-33 34-34 34-37 33-39 33-41 31-42 30-44 29-45 28-46 26-47 24-47 23-48 21-49 19-48 17-48 15-48 13-47 11-46 8-46 7-44 4-43 2-41-1-40-3-37-5-36-7-33-10-32-11-28-14-26-16-23-18-21-20-18zM590 350l-22 14-20 18-18 21-16 23-14 26-11 28-10 32-7 33-5 36-3 37-1 40 2 41 4 43 7 44 8 46 11 46 13 47 15 48 17 48 19 48 21 49 23 48 24 47 26 47 28 46 29 45 30 44 31 42 33 41 33 39 34 37 34 34 35 33 35 30 35 28 35 25 35 22 34 19 34 17 34 13 32 10 32 8 31 4 29 1 29-2 26-6 25-8 24-12 22-14 20-18 18-21 16-23 14-26 11-28 10-32 7-33 5-36 3-37 1-40-2-41-4-43-7-44-8-46-11-46-13-47-15-48-17-48-19-48-21-49-23-48-24-47-26-47-28-46-29-45-30-44-31-42-33-41-33-39-34-37-34-34-35-33-35-30-35-28-35-25-35-22-34-19-34-17-34-13-32-10-32-8-31-4-29-1-29 2-26 6-25 8z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1820 1060l-2-26-5-26-9-26-12-26-16-25-18-24-23-24-25-23-28-22-31-22-34-20-37-19-39-18-42-16-43-16-46-14-47-12-49-11-50-9-52-7-52-6-53-5-53-2-54-1-54 1-53 2-53 5-52 6-52 7-50 9-49 11-47 12-46 14-43 16-42 16-39 18-37 19-34 20-31 22-28 22-25 23-23 24-18 24-16 25-12 26-9 26-5 26-2 26 2 26 5 26 9 26 12 26 16 25 18 24 23 24 25 23 28 22 31 22 34 20 37 19 39 18 42 16 43 16 46 14 47 12 49 11 50 9 52 7 52 6 53 5 53 2 54 1 54-1 53-2 53-5 52-6 52-7 50-9 49-11 47-12 46-14 43-16 42-16 39-18 37-19 34-20 31-22 28-22 25-23 23-24 18-24 16-25 12-26 9-26 5-26zM1410 350l-24-12-25-8-26-6-29-2-29 1-31 4-32 8-32 10-34 13-34 17-34 19-35 22-35 25-35 28-35 30-35 33-34 34-34 37-33 39-33 41-31 42-30 44-29 45-28 46-26 47-24 47-23 48-21 49-19 48-17 48-15 48-13 47-11 46-8 46-7 44-4 43-2 41 1 40 3 37 5 36 7 33 10 32 11 28 14 26 16 23 18 21 20 18 22 14 24 12 25 8 26 6 29 2 29-1 31-4 32-8 32-10 34-13 34-17 34-19 35-22 35-25 35-28 35-30 35-33 34-34 34-37 33-39 33-41 31-42 30-44 29-45 28-46 26-47 24-47 23-48 21-49 19-48 17-48 15-48 13-47 11-46 8-46 7-44 4-43 2-41-1-40-3-37-5-36-7-33-10-32-11-28-14-26-16-23-18-21-20-18zM590 350l-22 14-20 18-18 21-16 23-14 26-11 28-10 32-7 33-5 36-3 37-1 40 2 41 4 43 7 44 8 46 11 46 13 47 15 48 17 48 19 48 21 49 23 48 24 47 26 47 28 46 29 45 30 44 31 42 33 41 33 39 34 37 34 34 35 33 35 30 35 28 35 25 35 22 34 19 34 17 34 13 32 10 32 8 31 4 29 1 29-2 26-6 25-8 24-12 22-14 20-18 18-21 16-23 14-26 11-28 10-32 7-33 5-36 3-37 1-40-2-41-4-43-7-44-8-46-11-46-13-47-15-48-17-48-19-48-21-49-23-48-24-47-26-47-28-46-29-45-30-44-31-42-33-41-33-39-34-37-34-34-35-33-35-30-35-28-35-25-35-22-34-19-34-17-34-13-32-10-32-8-31-4-29-1-29 2-26 6-25 8z"/><path class="fr e" fill="#C4432E" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M1178 675a44 44 0 1 0 88 0a44 44 0 1 0-88 0zM734 675a44 44 0 1 0 88 0a44 44 0 1 0-88 0zM511 1060a44 44 0 1 0 88 0a44 44 0 1 0-88 0zM734 1445a44 44 0 1 0 88 0a44 44 0 1 0-88 0zM1178 1445a44 44 0 1 0 88 0a44 44 0 1 0-88 0zM1401 1060a44 44 0 1 0 88 0a44 44 0 1 0-88 0zM1485 754a44 44 0 1 0 88 0a44 44 0 1 0-88 0zM956 449a44 44 0 1 0 88 0a44 44 0 1 0-88 0zM427 754a44 44 0 1 0 88 0a44 44 0 1 0-88 0zM427 1366a44 44 0 1 0 88 0a44 44 0 1 0-88 0zM956 1671a44 44 0 1 0 88 0a44 44 0 1 0-88 0zM1485 1366a44 44 0 1 0 88 0a44 44 0 1 0-88 0z"/></svg>
+
+</div>
+<p class="no"><span>No. 35</span> <span>30 December 2026</span></p>
+<h3><a href="../polynomial-landscapes/">How many landscapes come from polynomials?</a></h3>
+<p class="q"><i>The claim.</i> Among the topological types of Morse functions on the sphere with <span class="nb">T = 2k(k − 1)</span> saddles, the share that is realised by polynomials of degree 2k tends to 0 as k grows, as Arnold expected in 2010. Up to factors that are exponential in T, the number of polynomial types is the square root of the number of all types.</p>
+</li>
+<li class="item">
+<div class="ob"><svg class="m" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="fw" fill="#FFFFFF" d="M100 1060a900 900 0 1 0 1800 0a900 900 0 1 0-1800 0z"/><path class="fR" fill="#EDAC9E" d="M860 1060L600 1060A400 400 0 0 0 1400 1060L1140 1060A140 140 0 0 1 860 1060z"/><path class="fr" fill="#C4432E" d="M1140 1060L1400 1060A400 400 0 0 0 600 1060L860 1060A140 140 0 0 1 1140 1060z"/><path class="fY" fill="#F3D793" d="M1000 660L1000 410A650 650 0 0 0 350 1060L600 1060A400 400 0 0 1 1000 660zM1000 1460L1000 1710A650 650 0 0 0 1650 1060L1400 1060A400 400 0 0 1 1000 1460z"/><path class="fy" fill="#E0A526" d="M1400 1060L1650 1060A650 650 0 0 0 1000 410L1000 660A400 400 0 0 1 1400 1060zM600 1060L350 1060A650 650 0 0 0 1000 1710L1000 1460A400 400 0 0 1 600 1060z"/><path class="fB" fill="#A6C3D8" d="M1325 497L1450 281A900 900 0 0 0 550 281L675 497A650 650 0 0 1 1325 497zM350 1060L100 1060A900 900 0 0 0 550 1839L675 1623A650 650 0 0 1 350 1060zM1325 1623L1450 1839A900 900 0 0 0 1900 1060L1650 1060A650 650 0 0 1 1325 1623z"/><path class="fb" fill="#2F6690" d="M1650 1060L1900 1060A900 900 0 0 0 1450 281L1325 497A650 650 0 0 1 1650 1060zM675 497L550 281A900 900 0 0 0 100 1060L350 1060A650 650 0 0 1 675 497zM675 1623L550 1839A900 900 0 0 0 1450 1839L1325 1623A650 650 0 0 1 675 1623z"/><path class="e" fill="none" stroke="#1B1B1A" stroke-width="1.4" vector-effect="non-scaling-stroke" d="M860 1060a140 140 0 1 0 280 0a140 140 0 1 0-280 0zM600 1060a400 400 0 1 0 800 0a400 400 0 1 0-800 0zM350 1060a650 650 0 1 0 1300 0a650 650 0 1 0-1300 0zM100 1060a900 900 0 1 0 1800 0a900 900 0 1 0-1800 0z"/><path class="fw t" fill="#FFFFFF" stroke="#1B1B1A" stroke-width="0.8" vector-effect="non-scaling-stroke" d="M1321 927l-128 95 0-42-30-30zM1133 739l-23 158-30-30-42 0zM867 739l95 128-42 0-30 30zM679 927l158 23-30 30 0 42zM679 1193l128-95 0 42 30 30zM867 1381l23-158 30 30 42 0zM1133 1381l-95-128 42 0 30-30zM1321 1193l-158-23 30-30 0-42zM1587 928l-129 95 0-42-30-30zM1466 697l-23 158-30-30-42 0zM1262 552l95 128-42 0-30 30zM1031 515l158 24-30 29 0 43zM826 575l128-96 0 43 30 29zM679 695l23-158 30 30 42 0zM593 840l-95-128 42 0 30-30zM557 987l-158-23 30-30-1-42zM557 1133l-129 95 1-42-30-30zM593 1280l-23 158-30-30-42 0zM679 1425l95 128-42 0-30 30zM826 1545l158 24-30 29 0 43zM1031 1605l128-96 0 43 30 29zM1262 1568l23-158 30 30 42 0zM1466 1423l-95-128 42 0 30-30zM1587 1192l-159-23 30-30 0-42zM1840 929l-128 96 0-43-30-30zM1746 692l-24 158-29-30-43 0zM1585 517l96 128-43 0-30 30zM1400 415l158 24-30 30 0 42zM1225 374l128-96 0 43 30 29zM1071 363l24-158 30 30 42 0zM929 363l-96-128 42 0 30-30zM775 374l-158-24 30-29 0-43zM600 415l-128 96 0-42-30-30zM415 517l-23 158-30-30-43 0zM254 692l96 128-43 0-29 30zM160 929l158 23-30 30 0 43zM160 1191l128-96 0 43 30 30zM254 1428l24-158 29 30 43 0zM415 1603l-96-128 43 0 30-30zM600 1705l-158-24 30-30 0-42zM775 1746l-128 96 0-43-30-29zM929 1757l-24 158-30-30-42 0zM1071 1757l96 128-42 0-30 30zM1225 1746l158 24-30 29 0 43zM1400 1705l128-96 0 42 30 30zM1585 1603l23-158 30 30 43 0zM1746 1428l-96-128 43 0 29-30zM1840 1191l-158-23 30-30 0-43z"/><path class="fk" fill="#1B1B1A" d="M966 1060a34 34 0 1 0 68 0a34 34 0 1 0-68 0z"/></svg>
+
+</div>
+<p class="no"><span>No. 33</span> <span>30 December 2026</span></p>
+<h3><a href="../loewner-index-conjecture/">How often can the arrows turn?</a></h3>
+<p class="q"><i>The claim.</i> If f is a <span class="nb">real-valued</span> <span class="nb">real-analytic</span> function of two variables and <span class="nb">∂<sup>n</sup>f/∂z̄<sup>n</sup></span> has an isolated zero, then the index of this zero is at most n, as Loewner conjectured around 1950; the case <span class="nb">n = 2</span> is Hamburger’s theorem on umbilic points. According to the note, one step of the proof that Titus published in 1973 is not correct in general.</p>
+</li>
+</ul>
+</section>
+<nav class="onward" aria-label="More notes">
+<p>Newer: <a href="../polynomial-landscapes/">How many landscapes come from polynomials?</a></p>
+<p>Older: <a href="../loewner-index-conjecture/">How often can the arrows turn?</a></p>
+<p><a href="../">All 35 notes</a></p>
+</nav>
+</main>
+<footer class="foot">
+<div class="cols">
+<div>
+<p><b>Sami Bouchebaba</b><br>Texts, programs and pictures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>None of the notes has been <span class="nb">peer-reviewed</span>, and as far as we know, no human expert has checked any of the proofs: every result here is a claim.</p>
+</div>
+<ul>
+<li><a href="../">All 35 notes</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/issues">Report a mistake</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes/blob/main/AI-DISCLOSURE.md">AI disclosure</a></li>
+<li><a href="https://github.com/samibbb90/open-problem-notes">Repository</a></li>
+<li><a href="../../../feed.xml">Feed of new notes</a></li>
+</ul>
+<p class="fine">Every model is computed from the data or the statements of its note, or from an example that its caption names. It is an illustration, not a proof. The site sets no cookies and loads nothing from other sites. Typeface: TeX Gyre Schola.</p>
+</div>
+</footer>
+</body>
+</html>
