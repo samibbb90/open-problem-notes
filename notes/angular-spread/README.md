@@ -2,7 +2,7 @@
 
 This page explains the note [*The angular spread of a convex polytope can exceed π: counterexamples to a conjecture of Gromov*](zenodo/angular_spread_of_polytopes.pdf) (PDF, 10 pages). The official version is on [Zenodo](https://doi.org/10.5281/zenodo.25610877). As far as we know, no human expert has read the note.
 
-**Claim.** In every dimension from 6 on, a conjecture of M. Gromov (2022) is false as it is printed in the main text of the paper on arXiv. The dimensions 3, 4 and 5 are open, and so is a weaker version that Gromov may have meant later ([see below](#what-is-not-claimed)).
+**Claim.** In every dimension from 6 on, a conjecture of M. Gromov (2022) is false as it is printed in the main text of the paper on arXiv. The dimensions 3, 4 and 5 are treated in [a later note](https://doi.org/10.5281/zenodo.25776495): the conjecture fails there, too. A weaker version that Gromov may have meant later is open ([see below](#what-is-not-claimed)).
 
 [![Animation: an arrow stands upright on a cube and walks over the top to the opposite side. It turns by 90 degrees at each of two edges, 180 degrees in total. Then every face of the cube is bent into a low pyramid, and the arrow walks back. The two big turns are smaller now, and it makes two small turns on a zigzag around the tip: 173.30 degrees in total. At the end four bars show the totals for the dimensions 3, 4, 5 and 6: 173.30, 176.92, 179.45 and 180.39 degrees. Only the last bar passes the line at 180 degrees.](media/animation.gif)](media/animation.mp4)
 
@@ -91,9 +91,9 @@ Each program ends with `PASS`. The first one knows only the seven lists and comp
 
 ## What is not claimed
 
-- **Dimensions 3, 4 and 5** are open. Opposite sides of the bent cubes in the table are less than 180° apart there, and Section 9 of the note explains why small bends of a cube do not help for *n* ≤ 5, at least in first order.
-- **The other version of the conjecture** is open, too. A footnote in version 2 of Gromov's paper on arXiv seems to replace the conjecture by a weaker one: the smallest turn at an edge, times the spread counted in steps, is at most π.
-- **All dimensions together:** we do not know whether one number bounds the angular spread in every dimension.
+- **Dimensions 3, 4 and 5** are not covered by this note. [A later note](https://doi.org/10.5281/zenodo.25776495) (30 December 2026) shows that the conjecture fails there, too; in dimension 3 a polytope with 12 triangular faces is a counterexample. For simple polytopes, dimensions 3 to 116 remain open. Opposite sides of the bent cubes in the table are less than 180° apart there, and Section 9 of the note explains why small bends of a cube do not help for *n* ≤ 5, at least in first order.
+- **The other version of the conjecture** is open. A footnote in version 2 of Gromov's paper on arXiv seems to replace the conjecture by a weaker one: the smallest turn at an edge, times the spread counted in steps, is at most π.
+- **All dimensions together:** the note does not say whether one number bounds the angular spread in every dimension. Adiprasito and Mecenero ([December 2026](https://kaguprasetya.com/wp-content/uploads/2026/12/Gromov_s_Angular_Spread_Theorem-1.pdf)) also give counterexamples from dimension 6 on, and show that no single bound works for all dimensions.
 - **Priority:** we know of no earlier counterexample (searched on 24 December 2026).
 
 ## Earlier work and credit
