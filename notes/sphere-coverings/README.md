@@ -1,6 +1,6 @@
 # Covering a sphere with equal caps
 
-How small can 62 equal round caps be if they cover a whole ball? For six numbers of caps between 62 and 96, this note gives an arrangement with slightly smaller caps than the best one that the standard [record table](https://cohn.mit.edu/sloane/) listed before. On 24 December 2026 the table listed all six. Five were still listed on 26 December 2026; for 67 caps, somebody else has a better arrangement now.
+How small can 62 equal round caps be if they cover a whole ball? For six numbers of caps between 62 and 96, this note gives an arrangement with slightly smaller caps than the best one that the standard [record table](https://cohn.mit.edu/sloane/) listed before. On 24 December 2026 the table listed all six. Four of them, for 62, 63, 81 and 96 caps, were still listed on 30 December 2026. For 65 and 67 caps, the table now lists better arrangements by Arun Kishore Ramakrishnan.
 
 [The note](zenodo/NOTE.md) (a text file) · [official version on Zenodo](https://doi.org/10.5281/zenodo.25584157) · As far as we know, no human expert has checked it yet.
 
@@ -35,7 +35,7 @@ For six numbers of points, the note gives an arrangement with a smaller covering
 
 The radii are rounded up, as in the table. **The gains are tiny**, less than 0.04 % of the radius. On a ball as big as the Earth, each of the 62 caps would have a radius of about 1833 km, and the gain would be about 650 metres.
 
-Four of the six old values had stood since 1994. The new ones are records, not final answers: a better arrangement may exist for each of the six numbers. This has already happened for 67: on 26 December 2026 the table listed 15.8529825°, found by [Arun Kishore Ramakrishnan](https://github.com/arunkishore/sphere-coverings). The other five were still listed. A listing is not a peer review (see [Status](#status-version-files-citation)).
+Four of the six old values had stood since 1994. The new ones are records, not final answers: a better arrangement may exist for each of the six numbers. This has already happened for 65 and 67: on 30 December 2026 the table listed 16.1091204° and 15.8529825°, both found by [Arun Kishore Ramakrishnan](https://github.com/arunkishore/sphere-coverings). The other four were still listed. A listing is not a peer review (see [Status](#status-version-files-citation)).
 
 ## The main idea
 
@@ -125,7 +125,7 @@ If you can answer one of them, please [open an issue](../../../../issues). One s
 
 **Status (24 December 2026).** The note is not peer-reviewed, and as far as we know, no human expert has checked the proof or the programs. AI systems (Anthropic's Claude) made the search, the programs and the text; Sami Bouchebaba, who is not a mathematician, directed the work. One of the AI agents that reviewed the result wrote a third exact program, which does not use step 4. GPT-6.3 Astra, an AI system of another company (OpenAI), checked all six arrangements with two programs of its own, written without reading ours; both agree with the values above. These three programs are not published. More is in Sections 5 to 7 of the note and in [AI-DISCLOSURE.md](../../AI-DISCLOSURE.md).
 
-**The record table.** On 24 December 2026 (20:45 UTC) [the table](https://cohn.mit.edu/sloane/) listed all six values of this note, credited to "Sami Bouchebaba, 2026", with a link to the Zenodo record, and its [data set](https://hdl.handle.net/1721.1/147004) contained our six files with 40 decimals, byte for byte. On 26 December 2026 it still listed five of them; the row for 67 points had a smaller value by Arun Kishore Ramakrishnan. A listing is not a peer review: we do not know what was checked before the values were entered.
+**The record table.** On 24 December 2026 (20:45 UTC) [the table](https://cohn.mit.edu/sloane/) listed all six values of this note, credited to "Sami Bouchebaba, 2026", with a link to the Zenodo record, and its [data set](https://hdl.handle.net/1721.1/147004) contained our six files with 40 decimals, byte for byte. On 30 December 2026 it still listed four of them; the rows for 65 and 67 points had smaller values by Arun Kishore Ramakrishnan. A listing is not a peer review: we do not know what was checked before the values were entered.
 
 **Version.** 1.0 of 24 December 2026, [10.5281/zenodo.25584157](https://doi.org/10.5281/zenodo.25584157). There are no older versions.
 

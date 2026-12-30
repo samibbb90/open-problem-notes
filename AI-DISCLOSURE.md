@@ -26,7 +26,7 @@
 
 Each note says this in more detail, mostly in the part "How this was produced".
 
-One result has been taken up outside: on 24 December 2026 the [record table](https://cohn.mit.edu/sloane/) of sphere coverings, maintained by the mathematician Henry Cohn, listed the six arrangements of the first note. On 26 December 2026 five of them were still listed; for 67 points a better one by Arun Kishore Ramakrishnan had replaced ours. We do not know what was checked before they were entered, so we do not count this as a review.
+One result has been taken up outside: on 24 December 2026 the [record table](https://cohn.mit.edu/sloane/) of sphere coverings, maintained by the mathematician Henry Cohn, listed the six arrangements of the first note. Four of them, for 62, 63, 81 and 96 caps, were still listed on 30 December 2026. For 65 and 67 caps, the tables now list better arrangements by Arun Kishore Ramakrishnan. We do not know what was checked before they were entered, so we do not count this as a review.
 
 ## What this means
 
